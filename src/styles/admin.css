@@ -214,6 +214,74 @@
   font-size: 11px;
 }
 
+.admin-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.admin-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  font-size: 16px;
+  border: 1px solid #d8d0c6;
+  background: #ffffff;
+  color: #2b2b2b;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.admin-icon-btn-view:hover {
+  border-color: #9a705d;
+  color: #9a705d;
+  background: #fbf8f5;
+}
+
+.admin-icon-btn-edit:hover {
+  border-color: #222222;
+  background: #222222;
+  color: #ffffff;
+}
+
+.admin-icon-btn-delete {
+  color: #b42318;
+  border-color: #f5c2c0;
+  background: #fff8f8;
+}
+
+.admin-icon-btn-delete:hover {
+  background: #b42318;
+  border-color: #b42318;
+  color: #ffffff;
+}
+
+.admin-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 400;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.admin-modal-card {
+  width: 100%;
+  max-width: 560px;
+  background: #ffffff;
+  border: 1px solid #e5dfd7;
+  border-radius: 6px;
+  padding: 24px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
 .admin-table-wrap {
   overflow-x: auto;
 }

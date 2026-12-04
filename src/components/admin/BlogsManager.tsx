@@ -642,29 +642,35 @@ export function BlogsManager() {
                     </td>
                     <td>{post.dateLong}</td>
                     <td>
-                      <div style={{ display: 'flex', gap: '8px' }}>
-                        <button
-                          type="button"
-                          className="admin-btn admin-btn-outline admin-btn-sm"
-                          onClick={() => setEditing(post)}
-                        >
-                          Edit
-                        </button>
+                      <div className="admin-actions">
                         <a
                           href={`/blog/${post.slug}`}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="admin-btn admin-btn-outline admin-btn-sm"
+                          className="admin-icon-btn admin-icon-btn-view"
+                          title="View Live Post"
+                          aria-label={`View ${post.title}`}
                         >
-                          View
+                          <i className="ph ph-eye" />
                         </a>
+                        <button
+                          type="button"
+                          className="admin-icon-btn admin-icon-btn-edit"
+                          title="Edit Post"
+                          aria-label={`Edit ${post.title}`}
+                          onClick={() => setEditing(post)}
+                        >
+                          <i className="ph ph-pencil-simple" />
+                        </button>
                         {post.id && (
                           <button
                             type="button"
-                            className="admin-btn admin-btn-danger admin-btn-sm"
+                            className="admin-icon-btn admin-icon-btn-delete"
+                            title="Delete Post"
+                            aria-label={`Delete ${post.title}`}
                             onClick={() => handleDelete(post.id!, post.title)}
                           >
-                            Delete
+                            <i className="ph ph-trash" />
                           </button>
                         )}
                       </div>

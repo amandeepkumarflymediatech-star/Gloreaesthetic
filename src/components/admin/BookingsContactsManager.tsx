@@ -47,6 +47,7 @@ export function BookingsManager() {
   const [loading, setLoading] = useState(true);
   const [notice, setNotice] = useState<{ ok: boolean; text: string } | null>(null);
   const [editing, setEditing] = useState<BookingFormState | null>(null);
+  const [viewing, setViewing] = useState<AdminBookingRow | null>(null);
   const [saving, setSaving] = useState(false);
 
   const [search, setSearch] = useState('');
@@ -442,10 +443,21 @@ export function BookingsManager() {
                       </select>
                     </td>
                     <td>
-                      <div style={{ display: 'flex', gap: '8px' }}>
+                      <div className="admin-actions">
                         <button
                           type="button"
-                          className="admin-btn admin-btn-outline admin-btn-sm"
+                          className="admin-icon-btn admin-icon-btn-view"
+                          title="View Booking Details"
+                          aria-label={`View booking ${b.referenceCode}`}
+                          onClick={() => setViewing(b)}
+                        >
+                          <i className="ph ph-eye" />
+                        </button>
+                        <button
+                          type="button"
+                          className="admin-icon-btn admin-icon-btn-edit"
+                          title="Edit Booking"
+                          aria-label={`Edit booking ${b.referenceCode}`}
                           onClick={() => {
                             setEditing({
                               id: b.id,
@@ -461,14 +473,16 @@ export function BookingsManager() {
                             setNotice(null);
                           }}
                         >
-                          Edit
+                          <i className="ph ph-pencil-simple" />
                         </button>
                         <button
                           type="button"
-                          className="admin-btn admin-btn-danger admin-btn-sm"
+                          className="admin-icon-btn admin-icon-btn-delete"
+                          title="Delete Booking"
+                          aria-label={`Delete booking ${b.referenceCode}`}
                           onClick={() => handleDeleteBooking(b.id, b.referenceCode)}
                         >
-                          Delete
+                          <i className="ph ph-trash" />
                         </button>
                       </div>
                     </td>
@@ -490,6 +504,43 @@ export function BookingsManager() {
             }}
           />
         </>
+      )}
+
+      {viewing && (
+        <div
+          className="admin-modal-overlay"
+          role="dialog"
+          aria-modal="true"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setViewing(null);
+          }}
+        >
+          <div className="admin-modal-card">
+            <div className="admin-topbar" style={{ marginBottom: '16px' }}>
+              <h2 style={{ fontSize: '24px' }}>Booking {viewing.referenceCode}</h2>
+              <button
+                type="button"
+                className="admin-icon-btn"
+                aria-label="Close"
+                onClick={() => setViewing(null)}
+              >
+                <i className="ph ph-x" />
+              </button>
+            </div>
+            <div style={{ display: 'grid', gap: '10px', fontSize: '14px' }}>
+              <div><strong>Client:</strong> {viewing.customerName}</div>
+              <div><strong>Email:</strong> {viewing.customerEmail}</div>
+              <div><strong>Phone:</strong> {viewing.customerPhone || '—'}</div>
+              <div><strong>Services:</strong> {viewing.services || '—'}</div>
+              <div><strong>Date &amp; Time:</strong> {viewing.appointmentDate} at {viewing.appointmentTime}</div>
+              <div><strong>Duration:</strong> {viewing.totalDuration} min</div>
+              <div><strong>Total:</strong> ${viewing.totalPrice} CAD</div>
+              <div><strong>Status:</strong> <span className={`admin-badge admin-badge-${viewing.status}`}>{viewing.status}</span></div>
+              <div><strong>Source:</strong> {viewing.source}</div>
+              <div><strong>Notes:</strong> {viewing.notes || 'None'}</div>
+            </div>
+          </div>
+        </div>
       )}
     </div>
   );
@@ -517,6 +568,7 @@ export function ContactsManager() {
   const [loading, setLoading] = useState(true);
   const [notice, setNotice] = useState<{ ok: boolean; text: string } | null>(null);
   const [editing, setEditing] = useState<ContactFormState | null>(null);
+  const [viewing, setViewing] = useState<AdminContactRow | null>(null);
   const [saving, setSaving] = useState(false);
 
   const [search, setSearch] = useState('');
@@ -759,10 +811,21 @@ export function ContactsManager() {
                       {c.createdAt ? new Date(c.createdAt).toLocaleString() : ''}
                     </td>
                     <td>
-                      <div style={{ display: 'flex', gap: '8px' }}>
+                      <div className="admin-actions">
                         <button
                           type="button"
-                          className="admin-btn admin-btn-outline admin-btn-sm"
+                          className="admin-icon-btn admin-icon-btn-view"
+                          title="View Inquiry"
+                          aria-label={`View inquiry from ${c.name}`}
+                          onClick={() => setViewing(c)}
+                        >
+                          <i className="ph ph-eye" />
+                        </button>
+                        <button
+                          type="button"
+                          className="admin-icon-btn admin-icon-btn-edit"
+                          title="Edit Inquiry"
+                          aria-label={`Edit inquiry from ${c.name}`}
                           onClick={() => {
                             setEditing({
                               id: c.id,
@@ -775,14 +838,16 @@ export function ContactsManager() {
                             setNotice(null);
                           }}
                         >
-                          Edit
+                          <i className="ph ph-pencil-simple" />
                         </button>
                         <button
                           type="button"
-                          className="admin-btn admin-btn-danger admin-btn-sm"
+                          className="admin-icon-btn admin-icon-btn-delete"
+                          title="Delete Inquiry"
+                          aria-label={`Delete inquiry from ${c.name}`}
                           onClick={() => handleDeleteContact(c.id, c.name)}
                         >
-                          Delete
+                          <i className="ph ph-trash" />
                         </button>
                       </div>
                     </td>
@@ -804,6 +869,44 @@ export function ContactsManager() {
             }}
           />
         </>
+      )}
+
+      {viewing && (
+        <div
+          className="admin-modal-overlay"
+          role="dialog"
+          aria-modal="true"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setViewing(null);
+          }}
+        >
+          <div className="admin-modal-card">
+            <div className="admin-topbar" style={{ marginBottom: '16px' }}>
+              <h2 style={{ fontSize: '24px' }}>Inquiry from {viewing.name}</h2>
+              <button
+                type="button"
+                className="admin-icon-btn"
+                aria-label="Close"
+                onClick={() => setViewing(null)}
+              >
+                <i className="ph ph-x" />
+              </button>
+            </div>
+            <div style={{ display: 'grid', gap: '10px', fontSize: '14px' }}>
+              <div><strong>Name:</strong> {viewing.name}</div>
+              <div><strong>Email:</strong> {viewing.email}</div>
+              <div><strong>Phone:</strong> {viewing.phone || '—'}</div>
+              <div><strong>Source:</strong> {viewing.source}</div>
+              <div><strong>Received:</strong> {viewing.createdAt ? new Date(viewing.createdAt).toLocaleString() : '—'}</div>
+              <div>
+                <strong>Message:</strong>
+                <p style={{ marginTop: '6px', whiteSpace: 'pre-line', color: '#55504c', background: '#faf8f5', padding: '12px', borderRadius: '4px', border: '1px solid #ece6de' }}>
+                  {viewing.message}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
       )}
     </div>
   );

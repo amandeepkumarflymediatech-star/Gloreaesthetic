@@ -364,24 +364,38 @@ export function SeoManager() {
                     </td>
                     <td>{p.robots}</td>
                     <td>
-                      <div style={{ display: 'flex', gap: '8px' }}>
+                      <div className="admin-actions">
+                        <a
+                          href={p.pagePath}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="admin-icon-btn admin-icon-btn-view"
+                          title="View Page"
+                          aria-label={`View ${p.pagePath}`}
+                        >
+                          <i className="ph ph-eye" />
+                        </a>
                         <button
                           type="button"
-                          className="admin-btn admin-btn-outline admin-btn-sm"
+                          className="admin-icon-btn admin-icon-btn-edit"
+                          title="Edit SEO"
+                          aria-label={`Edit SEO for ${p.pagePath}`}
                           onClick={() => {
                             setSelected(p);
                             setNotice(null);
                           }}
                         >
-                          Edit SEO
+                          <i className="ph ph-pencil-simple" />
                         </button>
                         {p.id && (
                           <button
                             type="button"
-                            className="admin-btn admin-btn-danger admin-btn-sm"
+                            className="admin-icon-btn admin-icon-btn-delete"
+                            title="Delete SEO"
+                            aria-label={`Delete SEO for ${p.pagePath}`}
                             onClick={() => handleDelete(p.id!, p.pagePath)}
                           >
-                            Delete
+                            <i className="ph ph-trash" />
                           </button>
                         )}
                       </div>
