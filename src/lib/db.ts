@@ -421,9 +421,15 @@ export async function ensureDatabaseReady(): Promise<void> {
       );
     }
 
-    // Ensure global script setting keys exist
+    // Ensure global script and email notification setting keys exist
     await pool.query(
-      `INSERT IGNORE INTO site_settings (setting_key, setting_value) VALUES ('global_header_scripts', ''), ('global_footer_scripts', '')`
+      `INSERT IGNORE INTO site_settings (setting_key, setting_value)
+       VALUES
+         ('global_header_scripts', ''),
+         ('global_footer_scripts', ''),
+         ('notification_to_emails', ''),
+         ('notification_cc_emails', ''),
+         ('notification_bcc_emails', '')`
     );
   })().catch((err) => {
     globalThis.__gloreSchemaReady = undefined;
@@ -988,6 +994,46 @@ export async function saveSiteGlobalScripts(settings: GlobalScriptsSettings): Pr
      VALUES ('global_header_scripts', ?), ('global_footer_scripts', ?)
      ON DUPLICATE KEY UPDATE setting_value = VALUES(setting_value)`,
     [settings.headerScripts, settings.footerScripts]
+  );
+}
+
+export interface EmailNotificationSettings {
+  toEmails: string;
+  ccEmails: string;
+  bccEmails: string;
+}
+
+export async function getEmailNotificationSettings(): Promise<EmailNotificationSettings> {
+  if (!isDbConfigured()) {
+    return { toEmails: '', ccEmails: '', bccEmails: '' };
+  }
+  await ensureDatabaseReady();
+  const pool = getPool();
+  const [rows] = await pool.query<RowDataPacket[]>(
+    `SELECT setting_key, setting_value FROM site_settings
+     WHERE setting_key IN ('notification_to_emails', 'notification_cc_emails', 'notification_bcc_emails')`
+  );
+  const map = new Map(rows.map((r) => [String(r.setting_key), String(r.setting_value || '')]));
+  return {
+    toEmails: map.get('notification_to_emails') || '',
+    ccEmails: map.get('notification_cc_emails') || '',
+    bccEmails: map.get('notification_bcc_emails') || '',
+  };
+}
+
+export async function saveEmailNotificationSettings(
+  settings: EmailNotificationSettings
+): Promise<void> {
+  await ensureDatabaseReady();
+  const pool = getPool();
+  await pool.query(
+    `INSERT INTO site_settings (setting_key, setting_value)
+     VALUES
+       ('notification_to_emails', ?),
+       ('notification_cc_emails', ?),
+       ('notification_bcc_emails', ?)
+     ON DUPLICATE KEY UPDATE setting_value = VALUES(setting_value)`,
+    [settings.toEmails, settings.ccEmails, settings.bccEmails]
   );
 }
 

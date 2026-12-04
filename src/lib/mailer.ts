@@ -1,5 +1,7 @@
 import nodemailer from 'nodemailer';
 import { BUSINESS_INFO } from '@/data/site';
+import { getEmailNotificationSettings, isDbConfigured } from '@/lib/db';
+import { normalizeEmailKey, parseEmailRecipients } from '@/lib/email-recipients';
 
 export function escapeHtml(input: string): string {
   return input
@@ -79,6 +81,65 @@ export function renderEmailTable(heading: string, rows: EmailRow[], footerNote?:
   </div>`;
 }
 
+export interface ResolvedNotificationRecipients {
+  to: string[];
+  cc: string[];
+  bcc: string[];
+  replyTo: string;
+}
+
+export function getEnvNotificationRecipients() {
+  return {
+    to: parseEmailRecipients(process.env.CONTACT_TO_EMAIL),
+    cc: parseEmailRecipients(process.env.CONTACT_CC_EMAIL),
+    bcc: parseEmailRecipients(process.env.CONTACT_BCC_EMAIL),
+  };
+}
+
+function excludeDuplicates(list: string[], alreadyIncluded: Set<string>): string[] {
+  const result: string[] = [];
+  for (const entry of list) {
+    const key = normalizeEmailKey(entry);
+    if (!alreadyIncluded.has(key)) {
+      alreadyIncluded.add(key);
+      result.push(entry);
+    }
+  }
+  return result;
+}
+
+export async function resolveNotificationRecipients(): Promise<ResolvedNotificationRecipients> {
+  const envRecipients = getEnvNotificationRecipients();
+  let dbTo: string[] = [];
+  let dbCc: string[] = [];
+  let dbBcc: string[] = [];
+
+  if (isDbConfigured()) {
+    try {
+      const saved = await getEmailNotificationSettings();
+      dbTo = parseEmailRecipients(saved.toEmails);
+      dbCc = parseEmailRecipients(saved.ccEmails);
+      dbBcc = parseEmailRecipients(saved.bccEmails);
+    } catch (err) {
+      console.error('Failed to read notification recipients from DB, falling back to env:', err);
+    }
+  }
+
+  const rawTo = dbTo.length > 0 ? dbTo : envRecipients.to;
+  const to = rawTo.length > 0 ? rawTo : [BUSINESS_INFO.email];
+  const seen = new Set(to.map(normalizeEmailKey));
+
+  const cc = excludeDuplicates(dbCc.length > 0 ? dbCc : envRecipients.cc, seen);
+  const bcc = excludeDuplicates(dbBcc.length > 0 ? dbBcc : envRecipients.bcc, seen);
+
+  return {
+    to,
+    cc,
+    bcc,
+    replyTo: to[0] || BUSINESS_INFO.email,
+  };
+}
+
 export async function sendNotificationAndConfirmation({
   adminSubject,
   adminHtml,
@@ -101,11 +162,13 @@ export async function sendNotificationAndConfirmation({
   const transporter = createTransporter();
   const fromAddress =
     process.env.SMTP_FROM || `"${BUSINESS_INFO.name}" <${process.env.SMTP_USER}>`;
-  const salonTo = process.env.CONTACT_TO_EMAIL || BUSINESS_INFO.email;
+  const recipients = await resolveNotificationRecipients();
 
   await transporter.sendMail({
     from: fromAddress,
-    to: salonTo,
+    to: recipients.to,
+    ...(recipients.cc.length > 0 ? { cc: recipients.cc } : {}),
+    ...(recipients.bcc.length > 0 ? { bcc: recipients.bcc } : {}),
     replyTo,
     subject: adminSubject,
     text: adminText,
@@ -116,7 +179,7 @@ export async function sendNotificationAndConfirmation({
     await transporter.sendMail({
       from: fromAddress,
       to: customerEmail,
-      replyTo: salonTo,
+      replyTo: recipients.replyTo,
       subject: customerSubject,
       text: customerText,
       html: customerHtml,

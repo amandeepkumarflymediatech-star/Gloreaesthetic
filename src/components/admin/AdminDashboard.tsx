@@ -5,10 +5,11 @@ import { useState } from 'react';
 import { AdminLoginForm } from './AdminLoginForm';
 import { BlogsManager } from './BlogsManager';
 import { BookingsManager, ContactsManager } from './BookingsContactsManager';
+import { EmailSettingsManager } from './EmailSettingsManager';
 import { GlobalScriptsManager } from './GlobalScriptsManager';
 import { SeoManager } from './SeoManager';
 
-type AdminTab = 'blogs' | 'seo' | 'scripts' | 'bookings' | 'contacts';
+type AdminTab = 'blogs' | 'seo' | 'scripts' | 'bookings' | 'contacts' | 'email';
 
 const TAB_TITLES: Record<AdminTab, string> = {
   blogs: 'Blog Posts Manager',
@@ -16,6 +17,7 @@ const TAB_TITLES: Record<AdminTab, string> = {
   scripts: 'Global Header & Footer Scripts',
   bookings: 'Appointments & Bookings',
   contacts: 'Contact Inquiries',
+  email: 'Email Notification Recipients',
 };
 
 export function AdminDashboard({
@@ -90,6 +92,13 @@ export function AdminDashboard({
             >
               <i className="ph ph-envelope-simple" /> Contacts
             </button>
+            <button
+              type="button"
+              className={`admin-nav-btn${tab === 'email' ? ' active' : ''}`}
+              onClick={() => setTab('email')}
+            >
+              <i className="ph ph-at" /> Email Recipients
+            </button>
           </nav>
         </div>
 
@@ -128,6 +137,7 @@ export function AdminDashboard({
         {tab === 'scripts' && <GlobalScriptsManager />}
         {tab === 'bookings' && <BookingsManager />}
         {tab === 'contacts' && <ContactsManager />}
+        {tab === 'email' && <EmailSettingsManager />}
       </main>
     </div>
   );
