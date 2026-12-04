@@ -623,6 +623,20 @@ function mapBlogRow(row: RowDataPacket): DbBlogRecord {
   };
 }
 
+export interface PaginatedResult<T> {
+  items: T[];
+  total: number;
+  page: number;
+  limit: number;
+  totalPages: number;
+}
+
+export function normalizePagination(rawPage?: number, rawLimit?: number) {
+  const limit = Math.min(100, Math.max(1, Number(rawLimit) || 10));
+  const page = Math.max(1, Number(rawPage) || 1);
+  return { page, limit, offset: (page - 1) * limit };
+}
+
 export async function listDbBlogs({ includeDrafts = false } = {}): Promise<DbBlogRecord[]> {
   await ensureDatabaseReady();
   const pool = getPool();
@@ -631,6 +645,58 @@ export async function listDbBlogs({ includeDrafts = false } = {}): Promise<DbBlo
     : `SELECT * FROM blog_posts WHERE status = 'published' ORDER BY id DESC`;
   const [rows] = await pool.query<RowDataPacket[]>(sql);
   return rows.map(mapBlogRow);
+}
+
+export async function listDbBlogsPaginated({
+  page = 1,
+  limit = 10,
+  search = '',
+  status = 'all',
+}: {
+  page?: number;
+  limit?: number;
+  search?: string;
+  status?: string;
+} = {}): Promise<PaginatedResult<DbBlogRecord>> {
+  await ensureDatabaseReady();
+  const pool = getPool();
+  const pg = normalizePagination(page, limit);
+
+  const conditions: string[] = [];
+  const params: (string | number)[] = [];
+
+  if (status === 'published' || status === 'draft') {
+    conditions.push('status = ?');
+    params.push(status);
+  }
+  if (search.trim()) {
+    const like = `%${search.trim()}%`;
+    conditions.push('(title LIKE ? OR category LIKE ? OR slug LIKE ?)');
+    params.push(like, like, like);
+  }
+
+  const where = conditions.length ? `WHERE ${conditions.join(' AND ')}` : '';
+  const [countRows] = await pool.query<RowDataPacket[]>(
+    `SELECT COUNT(*) AS cnt FROM blog_posts ${where}`,
+    params
+  );
+  const total = Number(countRows[0]?.cnt || 0);
+  const totalPages = Math.max(1, Math.ceil(total / pg.limit));
+  const safePage = Math.min(pg.page, totalPages);
+  const safeOffset = (safePage - 1) * pg.limit;
+
+  const [rows] = await pool.query<RowDataPacket[]>(
+    `SELECT * FROM blog_posts ${where} ORDER BY id DESC LIMIT ? OFFSET ?`,
+    [...params, pg.limit, safeOffset]
+  );
+
+  return {
+    items: rows.map(mapBlogRow),
+    total,
+    page: safePage,
+    limit: pg.limit,
+    totalPages,
+  };
 }
 
 export async function getDbBlogBySlug(
@@ -793,6 +859,51 @@ export async function listPageSeo(): Promise<PageSeoRecord[]> {
   return rows.map(mapPageSeoRow);
 }
 
+export async function listPageSeoPaginated({
+  page = 1,
+  limit = 10,
+  search = '',
+}: {
+  page?: number;
+  limit?: number;
+  search?: string;
+} = {}): Promise<PaginatedResult<PageSeoRecord>> {
+  await ensureDatabaseReady();
+  const pool = getPool();
+  const pg = normalizePagination(page, limit);
+
+  const conditions: string[] = [];
+  const params: (string | number)[] = [];
+  if (search.trim()) {
+    const like = `%${search.trim()}%`;
+    conditions.push('(page_label LIKE ? OR page_path LIKE ? OR seo_title LIKE ?)');
+    params.push(like, like, like);
+  }
+  const where = conditions.length ? `WHERE ${conditions.join(' AND ')}` : '';
+
+  const [countRows] = await pool.query<RowDataPacket[]>(
+    `SELECT COUNT(*) AS cnt FROM page_seo ${where}`,
+    params
+  );
+  const total = Number(countRows[0]?.cnt || 0);
+  const totalPages = Math.max(1, Math.ceil(total / pg.limit));
+  const safePage = Math.min(pg.page, totalPages);
+  const safeOffset = (safePage - 1) * pg.limit;
+
+  const [rows] = await pool.query<RowDataPacket[]>(
+    `SELECT * FROM page_seo ${where} ORDER BY id ASC LIMIT ? OFFSET ?`,
+    [...params, pg.limit, safeOffset]
+  );
+
+  return {
+    items: rows.map(mapPageSeoRow),
+    total,
+    page: safePage,
+    limit: pg.limit,
+    totalPages,
+  };
+}
+
 export async function getPageSeoByPath(pagePath: string): Promise<PageSeoRecord | null> {
   await ensureDatabaseReady();
   const pool = getPool();
@@ -897,38 +1008,84 @@ export interface AdminBookingRow {
   createdAt: string;
 }
 
-export async function listAdminBookings(): Promise<AdminBookingRow[]> {
+export async function listAdminBookingsPaginated({
+  page = 1,
+  limit = 10,
+  status = 'all',
+  search = '',
+}: {
+  page?: number;
+  limit?: number;
+  status?: string;
+  search?: string;
+} = {}): Promise<PaginatedResult<AdminBookingRow>> {
   await ensureDatabaseReady();
   const pool = getPool();
-  const [rows] = await pool.query<RowDataPacket[]>(`
-    SELECT b.*,
+  const pg = normalizePagination(page, limit);
+
+  const conditions: string[] = [];
+  const params: (string | number)[] = [];
+
+  if (status === 'pending' || status === 'confirmed' || status === 'cancelled') {
+    conditions.push('b.status = ?');
+    params.push(status);
+  }
+  if (search.trim()) {
+    const like = `%${search.trim()}%`;
+    conditions.push(
+      '(b.reference_code LIKE ? OR b.customer_name LIKE ? OR b.customer_email LIKE ? OR b.customer_phone LIKE ?)'
+    );
+    params.push(like, like, like, like);
+  }
+
+  const where = conditions.length ? `WHERE ${conditions.join(' AND ')}` : '';
+  const [countRows] = await pool.query<RowDataPacket[]>(
+    `SELECT COUNT(*) AS cnt FROM bookings b ${where}`,
+    params
+  );
+  const total = Number(countRows[0]?.cnt || 0);
+  const totalPages = Math.max(1, Math.ceil(total / pg.limit));
+  const safePage = Math.min(pg.page, totalPages);
+  const safeOffset = (safePage - 1) * pg.limit;
+
+  const [rows] = await pool.query<RowDataPacket[]>(
+    `SELECT b.*,
       GROUP_CONCAT(bs.service_name SEPARATOR ', ') AS services_list
     FROM bookings b
     LEFT JOIN booking_services bs ON bs.booking_id = b.id
+    ${where}
     GROUP BY b.id
     ORDER BY b.created_at DESC
-    LIMIT 100
-  `);
-  return rows.map((r) => ({
-    id: Number(r.id),
-    referenceCode: String(r.reference_code),
-    customerName: String(r.customer_name),
-    customerEmail: String(r.customer_email),
-    customerPhone: String(r.customer_phone || ''),
-    appointmentDate:
-      r.appointment_date instanceof Date
-        ? r.appointment_date.toISOString().split('T')[0]
-        : String(r.appointment_date),
-    appointmentTime: String(r.appointment_time),
-    totalPrice: Number(r.total_price || 0),
-    totalDuration: Number(r.total_duration || 60),
-    notes: String(r.notes || ''),
-    status: (r.status as 'pending' | 'confirmed' | 'cancelled') || 'pending',
-    source: String(r.source || 'modal'),
-    services: String(r.services_list || ''),
-    createdAt:
-      r.created_at instanceof Date ? r.created_at.toISOString() : String(r.created_at || ''),
-  }));
+    LIMIT ? OFFSET ?`,
+    [...params, pg.limit, safeOffset]
+  );
+
+  return {
+    items: rows.map((r) => ({
+      id: Number(r.id),
+      referenceCode: String(r.reference_code),
+      customerName: String(r.customer_name),
+      customerEmail: String(r.customer_email),
+      customerPhone: String(r.customer_phone || ''),
+      appointmentDate:
+        r.appointment_date instanceof Date
+          ? r.appointment_date.toISOString().split('T')[0]
+          : String(r.appointment_date),
+      appointmentTime: String(r.appointment_time),
+      totalPrice: Number(r.total_price || 0),
+      totalDuration: Number(r.total_duration || 60),
+      notes: String(r.notes || ''),
+      status: (r.status as 'pending' | 'confirmed' | 'cancelled') || 'pending',
+      source: String(r.source || 'modal'),
+      services: String(r.services_list || ''),
+      createdAt:
+        r.created_at instanceof Date ? r.created_at.toISOString() : String(r.created_at || ''),
+    })),
+    total,
+    page: safePage,
+    limit: pg.limit,
+    totalPages,
+  };
 }
 
 export async function updateBookingStatus(
@@ -950,20 +1107,56 @@ export interface AdminContactRow {
   createdAt: string;
 }
 
-export async function listAdminContacts(): Promise<AdminContactRow[]> {
+export async function listAdminContactsPaginated({
+  page = 1,
+  limit = 10,
+  search = '',
+}: {
+  page?: number;
+  limit?: number;
+  search?: string;
+} = {}): Promise<PaginatedResult<AdminContactRow>> {
   await ensureDatabaseReady();
   const pool = getPool();
-  const [rows] = await pool.query<RowDataPacket[]>(
-    `SELECT * FROM contact_messages ORDER BY created_at DESC LIMIT 100`
+  const pg = normalizePagination(page, limit);
+
+  const conditions: string[] = [];
+  const params: (string | number)[] = [];
+  if (search.trim()) {
+    const like = `%${search.trim()}%`;
+    conditions.push('(name LIKE ? OR email LIKE ? OR phone LIKE ? OR message LIKE ?)');
+    params.push(like, like, like, like);
+  }
+  const where = conditions.length ? `WHERE ${conditions.join(' AND ')}` : '';
+
+  const [countRows] = await pool.query<RowDataPacket[]>(
+    `SELECT COUNT(*) AS cnt FROM contact_messages ${where}`,
+    params
   );
-  return rows.map((r) => ({
-    id: Number(r.id),
-    name: String(r.name),
-    email: String(r.email),
-    phone: String(r.phone || ''),
-    message: String(r.message),
-    source: String(r.source || 'contact-page'),
-    createdAt:
-      r.created_at instanceof Date ? r.created_at.toISOString() : String(r.created_at || ''),
-  }));
+  const total = Number(countRows[0]?.cnt || 0);
+  const totalPages = Math.max(1, Math.ceil(total / pg.limit));
+  const safePage = Math.min(pg.page, totalPages);
+  const safeOffset = (safePage - 1) * pg.limit;
+
+  const [rows] = await pool.query<RowDataPacket[]>(
+    `SELECT * FROM contact_messages ${where} ORDER BY created_at DESC LIMIT ? OFFSET ?`,
+    [...params, pg.limit, safeOffset]
+  );
+
+  return {
+    items: rows.map((r) => ({
+      id: Number(r.id),
+      name: String(r.name),
+      email: String(r.email),
+      phone: String(r.phone || ''),
+      message: String(r.message),
+      source: String(r.source || 'contact-page'),
+      createdAt:
+        r.created_at instanceof Date ? r.created_at.toISOString() : String(r.created_at || ''),
+    })),
+    total,
+    page: safePage,
+    limit: pg.limit,
+    totalPages,
+  };
 }

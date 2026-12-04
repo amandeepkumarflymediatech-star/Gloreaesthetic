@@ -1,7 +1,12 @@
 import { revalidatePath } from 'next/cache';
 import { NextResponse } from 'next/server';
 import { requireAdminApi } from '@/lib/admin-auth';
-import { deleteDbBlog, isDbConfigured, listDbBlogs, upsertDbBlog } from '@/lib/db';
+import {
+  deleteDbBlog,
+  isDbConfigured,
+  listDbBlogsPaginated,
+  upsertDbBlog,
+} from '@/lib/db';
 
 function slugify(text: string): string {
   return text
@@ -11,7 +16,7 @@ function slugify(text: string): string {
     .replace(/^-+|-+$/g, '');
 }
 
-export async function GET() {
+export async function GET(req: Request) {
   const unauth = await requireAdminApi();
   if (unauth) return unauth;
 
@@ -23,8 +28,14 @@ export async function GET() {
   }
 
   try {
-    const posts = await listDbBlogs({ includeDrafts: true });
-    return NextResponse.json({ success: true, posts });
+    const { searchParams } = new URL(req.url);
+    const result = await listDbBlogsPaginated({
+      page: Number(searchParams.get('page') || 1),
+      limit: Number(searchParams.get('limit') || 10),
+      search: searchParams.get('search') || '',
+      status: searchParams.get('status') || 'all',
+    });
+    return NextResponse.json({ success: true, posts: result.items, ...result });
   } catch (err) {
     console.error('Admin list blogs error:', err);
     return NextResponse.json({ success: false, error: 'Failed to load blogs.' }, { status: 500 });

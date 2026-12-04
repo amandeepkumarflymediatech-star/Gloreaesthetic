@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type FormEvent } from 'react';
 import type { BlogFaq } from '@/data/blog';
+import { Pagination } from './Pagination';
 
 export interface AdminBlogItem {
   id?: number;
@@ -68,14 +69,28 @@ export function BlogsManager() {
   const [saving, setSaving] = useState(false);
   const [notice, setNotice] = useState<{ ok: boolean; text: string } | null>(null);
   const [search, setSearch] = useState('');
+  const [statusFilter, setStatusFilter] = useState('all');
+  const [page, setPage] = useState(1);
+  const [limit, setLimit] = useState(10);
+  const [total, setTotal] = useState(0);
+  const [totalPages, setTotalPages] = useState(1);
 
-  async function loadPosts() {
+  async function loadPosts(nextPage = page, nextLimit = limit, nextSearch = search, nextStatus = statusFilter) {
     setLoading(true);
     try {
-      const res = await fetch('/api/admin/blogs');
+      const qs = new URLSearchParams({
+        page: String(nextPage),
+        limit: String(nextLimit),
+        search: nextSearch,
+        status: nextStatus,
+      });
+      const res = await fetch(`/api/admin/blogs?${qs.toString()}`);
       const data = await res.json();
       if (data.success) {
         setPosts(data.posts || []);
+        setTotal(Number(data.total || 0));
+        setTotalPages(Number(data.totalPages || 1));
+        setPage(Number(data.page || nextPage));
       } else {
         setNotice({ ok: false, text: data.error || 'Could not load blog posts.' });
       }
@@ -87,8 +102,12 @@ export function BlogsManager() {
   }
 
   useEffect(() => {
-    loadPosts();
-  }, []);
+    const timer = setTimeout(() => {
+      loadPosts(page, limit, search, statusFilter);
+    }, 150);
+    return () => clearTimeout(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [page, limit, search, statusFilter]);
 
   function startNew() {
     const today = new Date().toLocaleDateString('en-US', {
@@ -165,12 +184,6 @@ export function BlogsManager() {
     if (!editing) return;
     setEditing({ ...editing, contentHtml: `${editing.contentHtml}\n${snippet}` });
   }
-
-  const filtered = posts.filter(
-    (p) =>
-      p.title.toLowerCase().includes(search.toLowerCase()) ||
-      p.category.toLowerCase().includes(search.toLowerCase())
-  );
 
   if (editing) {
     return (
@@ -560,14 +573,32 @@ export function BlogsManager() {
   return (
     <div className="admin-card">
       <div className="admin-topbar" style={{ marginBottom: '16px' }}>
-        <input
-          type="search"
-          className="admin-input"
-          placeholder="Search blogs by title or category…"
-          style={{ maxWidth: '340px' }}
-          value={search}
-          onChange={(e) => setSearch(e.target.value)}
-        />
+        <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', flex: 1 }}>
+          <input
+            type="search"
+            className="admin-input"
+            placeholder="Search blogs by title, slug, or category…"
+            style={{ maxWidth: '320px' }}
+            value={search}
+            onChange={(e) => {
+              setSearch(e.target.value);
+              setPage(1);
+            }}
+          />
+          <select
+            className="admin-select"
+            style={{ maxWidth: '160px' }}
+            value={statusFilter}
+            onChange={(e) => {
+              setStatusFilter(e.target.value);
+              setPage(1);
+            }}
+          >
+            <option value="all">All Statuses</option>
+            <option value="published">Published</option>
+            <option value="draft">Draft</option>
+          </select>
+        </div>
         <button type="button" className="admin-btn admin-btn-primary" onClick={startNew}>
           <i className="ph ph-plus" /> Add New Blog
         </button>
@@ -581,65 +612,81 @@ export function BlogsManager() {
 
       {loading ? (
         <p>Loading blog posts…</p>
+      ) : posts.length === 0 ? (
+        <p style={{ color: '#6e6a66' }}>No matching blog posts found.</p>
       ) : (
-        <div className="admin-table-wrap">
-          <table className="admin-table">
-            <thead>
-              <tr>
-                <th>Title</th>
-                <th>Category</th>
-                <th>Status</th>
-                <th>Date</th>
-                <th>Actions</th>
-              </tr>
-            </thead>
-            <tbody>
-              {filtered.map((post) => (
-                <tr key={post.slug}>
-                  <td>
-                    <strong>{post.title}</strong>
-                    <div style={{ fontSize: '12px', color: '#6e6a66' }}>/blog/{post.slug}</div>
-                  </td>
-                  <td>{post.category}</td>
-                  <td>
-                    <span className={`admin-badge admin-badge-${post.status}`}>
-                      {post.status}
-                    </span>
-                  </td>
-                  <td>{post.dateLong}</td>
-                  <td>
-                    <div style={{ display: 'flex', gap: '8px' }}>
-                      <button
-                        type="button"
-                        className="admin-btn admin-btn-outline admin-btn-sm"
-                        onClick={() => setEditing(post)}
-                      >
-                        Edit
-                      </button>
-                      <a
-                        href={`/blog/${post.slug}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="admin-btn admin-btn-outline admin-btn-sm"
-                      >
-                        View
-                      </a>
-                      {post.id && (
+        <>
+          <div className="admin-table-wrap">
+            <table className="admin-table">
+              <thead>
+                <tr>
+                  <th>Title</th>
+                  <th>Category</th>
+                  <th>Status</th>
+                  <th>Date</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                {posts.map((post) => (
+                  <tr key={post.slug}>
+                    <td>
+                      <strong>{post.title}</strong>
+                      <div style={{ fontSize: '12px', color: '#6e6a66' }}>/blog/{post.slug}</div>
+                    </td>
+                    <td>{post.category}</td>
+                    <td>
+                      <span className={`admin-badge admin-badge-${post.status}`}>
+                        {post.status}
+                      </span>
+                    </td>
+                    <td>{post.dateLong}</td>
+                    <td>
+                      <div style={{ display: 'flex', gap: '8px' }}>
                         <button
                           type="button"
-                          className="admin-btn admin-btn-danger admin-btn-sm"
-                          onClick={() => handleDelete(post.id!, post.title)}
+                          className="admin-btn admin-btn-outline admin-btn-sm"
+                          onClick={() => setEditing(post)}
                         >
-                          Delete
+                          Edit
                         </button>
-                      )}
-                    </div>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+                        <a
+                          href={`/blog/${post.slug}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="admin-btn admin-btn-outline admin-btn-sm"
+                        >
+                          View
+                        </a>
+                        {post.id && (
+                          <button
+                            type="button"
+                            className="admin-btn admin-btn-danger admin-btn-sm"
+                            onClick={() => handleDelete(post.id!, post.title)}
+                          >
+                            Delete
+                          </button>
+                        )}
+                      </div>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <Pagination
+            page={page}
+            totalPages={totalPages}
+            total={total}
+            limit={limit}
+            onPageChange={setPage}
+            onLimitChange={(nextLimit) => {
+              setLimit(nextLimit);
+              setPage(1);
+            }}
+          />
+        </>
       )}
     </div>
   );

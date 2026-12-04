@@ -1,8 +1,12 @@
 import { NextResponse } from 'next/server';
 import { requireAdminApi } from '@/lib/admin-auth';
-import { isDbConfigured, listAdminBookings, updateBookingStatus } from '@/lib/db';
+import {
+  isDbConfigured,
+  listAdminBookingsPaginated,
+  updateBookingStatus,
+} from '@/lib/db';
 
-export async function GET() {
+export async function GET(req: Request) {
   const unauth = await requireAdminApi();
   if (unauth) return unauth;
 
@@ -14,8 +18,14 @@ export async function GET() {
   }
 
   try {
-    const bookings = await listAdminBookings();
-    return NextResponse.json({ success: true, bookings });
+    const { searchParams } = new URL(req.url);
+    const result = await listAdminBookingsPaginated({
+      page: Number(searchParams.get('page') || 1),
+      limit: Number(searchParams.get('limit') || 10),
+      status: searchParams.get('status') || 'all',
+      search: searchParams.get('search') || '',
+    });
+    return NextResponse.json({ success: true, bookings: result.items, ...result });
   } catch (err) {
     console.error('Admin bookings error:', err);
     return NextResponse.json({ success: false, error: 'Failed to load bookings.' }, { status: 500 });

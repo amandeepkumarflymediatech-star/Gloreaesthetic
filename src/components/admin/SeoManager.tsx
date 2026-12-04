@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type FormEvent } from 'react';
 import type { PageSeoRecord } from '@/lib/db';
+import { Pagination } from './Pagination';
 
 const EMPTY_SEO: PageSeoRecord = {
   pagePath: '',
@@ -26,20 +27,27 @@ export function SeoManager() {
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [notice, setNotice] = useState<{ ok: boolean; text: string } | null>(null);
+  const [search, setSearch] = useState('');
+  const [page, setPage] = useState(1);
+  const [limit, setLimit] = useState(10);
+  const [total, setTotal] = useState(0);
+  const [totalPages, setTotalPages] = useState(1);
 
-  async function loadSeo(selectPath?: string) {
+  async function loadSeo(nextPage = page, nextLimit = limit, nextSearch = search) {
     setLoading(true);
     try {
-      const res = await fetch('/api/admin/seo');
+      const qs = new URLSearchParams({
+        page: String(nextPage),
+        limit: String(nextLimit),
+        search: nextSearch,
+      });
+      const res = await fetch(`/api/admin/seo?${qs.toString()}`);
       const data = await res.json();
       if (data.success) {
-        const list: PageSeoRecord[] = data.pages || [];
-        setPages(list);
-        if (selectPath) {
-          setSelected(list.find((p) => p.pagePath === selectPath) || list[0] || null);
-        } else if (!selected && list.length > 0) {
-          setSelected(list[0]);
-        }
+        setPages(data.pages || []);
+        setTotal(Number(data.total || 0));
+        setTotalPages(Number(data.totalPages || 1));
+        setPage(Number(data.page || nextPage));
       } else {
         setNotice({ ok: false, text: data.error || 'Could not load SEO settings.' });
       }
@@ -51,9 +59,12 @@ export function SeoManager() {
   }
 
   useEffect(() => {
-    loadSeo();
+    const timer = setTimeout(() => {
+      loadSeo(page, limit, search);
+    }, 150);
+    return () => clearTimeout(timer);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [page, limit, search]);
 
   async function handleSave(e: FormEvent) {
     e.preventDefault();
@@ -70,7 +81,8 @@ export function SeoManager() {
       const data = await res.json();
       if (data.success) {
         setNotice({ ok: true, text: `SEO updated for ${data.pagePath}.` });
-        await loadSeo(data.pagePath);
+        setSelected(null);
+        await loadSeo(page, limit, search);
       } else {
         setNotice({ ok: false, text: data.error || 'Failed to save SEO.' });
       }
@@ -81,50 +93,28 @@ export function SeoManager() {
     }
   }
 
-  return (
-    <div className="admin-card">
-      <div className="admin-topbar" style={{ marginBottom: '18px' }}>
-        <div style={{ display: 'flex', gap: '12px', alignItems: 'center', flexWrap: 'wrap', flex: 1 }}>
-          <select
-            className="admin-select"
-            style={{ maxWidth: '380px' }}
-            value={selected?.pagePath || ''}
-            onChange={(e) => {
-              const found = pages.find((p) => p.pagePath === e.target.value);
-              if (found) {
-                setSelected(found);
-                setNotice(null);
-              }
-            }}
-          >
-            {pages.map((p) => (
-              <option key={p.pagePath} value={p.pagePath}>
-                {p.pageLabel} ({p.pagePath})
-              </option>
-            ))}
-          </select>
+  if (selected) {
+    return (
+      <div className="admin-card">
+        <div className="admin-topbar" style={{ marginBottom: '18px' }}>
+          <h2 style={{ fontSize: '24px' }}>
+            {selected.pagePath ? `Edit SEO: ${selected.pagePath}` : 'Add Custom Route SEO'}
+          </h2>
           <button
             type="button"
             className="admin-btn admin-btn-outline admin-btn-sm"
-            onClick={() => {
-              setSelected({ ...EMPTY_SEO });
-              setNotice(null);
-            }}
+            onClick={() => setSelected(null)}
           >
-            + Custom Route Path
+            ← Back to Pages
           </button>
         </div>
-      </div>
 
-      {notice && (
-        <div className={`admin-alert ${notice.ok ? 'admin-alert-ok' : 'admin-alert-err'}`}>
-          {notice.text}
-        </div>
-      )}
+        {notice && (
+          <div className={`admin-alert ${notice.ok ? 'admin-alert-ok' : 'admin-alert-err'}`}>
+            {notice.text}
+          </div>
+        )}
 
-      {loading ? (
-        <p>Loading SEO pages…</p>
-      ) : selected ? (
         <form onSubmit={handleSave}>
           <div className="admin-grid-2">
             <div className="admin-field">
@@ -280,11 +270,117 @@ export function SeoManager() {
             />
           </div>
 
-          <button type="submit" disabled={saving} className="admin-btn admin-btn-primary">
-            {saving ? 'Saving SEO…' : 'Save Page SEO'}
-          </button>
+          <div style={{ display: 'flex', gap: '12px' }}>
+            <button type="submit" disabled={saving} className="admin-btn admin-btn-primary">
+              {saving ? 'Saving SEO…' : 'Save Page SEO'}
+            </button>
+            <button
+              type="button"
+              className="admin-btn admin-btn-outline"
+              onClick={() => setSelected(null)}
+            >
+              Cancel
+            </button>
+          </div>
         </form>
-      ) : null}
+      </div>
+    );
+  }
+
+  return (
+    <div className="admin-card">
+      <div className="admin-topbar" style={{ marginBottom: '16px' }}>
+        <input
+          type="search"
+          className="admin-input"
+          placeholder="Search pages by route, label, or title…"
+          style={{ maxWidth: '340px' }}
+          value={search}
+          onChange={(e) => {
+            setSearch(e.target.value);
+            setPage(1);
+          }}
+        />
+        <button
+          type="button"
+          className="admin-btn admin-btn-primary"
+          onClick={() => {
+            setSelected({ ...EMPTY_SEO });
+            setNotice(null);
+          }}
+        >
+          <i className="ph ph-plus" /> Add Custom Route SEO
+        </button>
+      </div>
+
+      {notice && (
+        <div className={`admin-alert ${notice.ok ? 'admin-alert-ok' : 'admin-alert-err'}`}>
+          {notice.text}
+        </div>
+      )}
+
+      {loading ? (
+        <p>Loading SEO pages…</p>
+      ) : pages.length === 0 ? (
+        <p style={{ color: '#6e6a66' }}>No SEO pages found.</p>
+      ) : (
+        <>
+          <div className="admin-table-wrap">
+            <table className="admin-table">
+              <thead>
+                <tr>
+                  <th>Page</th>
+                  <th>SEO Title</th>
+                  <th>Robots</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                {pages.map((p) => (
+                  <tr key={p.pagePath}>
+                    <td>
+                      <strong>{p.pageLabel}</strong>
+                      <div style={{ fontSize: '12px', color: '#6e6a66' }}>{p.pagePath}</div>
+                    </td>
+                    <td style={{ maxWidth: '400px' }}>
+                      <div>{p.seoTitle}</div>
+                      <div style={{ fontSize: '12px', color: '#6e6a66', marginTop: '3px' }}>
+                        {p.seoDescription.slice(0, 95)}
+                        {p.seoDescription.length > 95 ? '…' : ''}
+                      </div>
+                    </td>
+                    <td>{p.robots}</td>
+                    <td>
+                      <button
+                        type="button"
+                        className="admin-btn admin-btn-outline admin-btn-sm"
+                        onClick={() => {
+                          setSelected(p);
+                          setNotice(null);
+                        }}
+                      >
+                        Edit SEO
+                      </button>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <Pagination
+            page={page}
+            totalPages={totalPages}
+            total={total}
+            limit={limit}
+            onPageChange={setPage}
+            onLimitChange={(nextLimit) => {
+              setLimit(nextLimit);
+              setPage(1);
+            }}
+          />
+        </>
+      )}
     </div>
   );
 }
