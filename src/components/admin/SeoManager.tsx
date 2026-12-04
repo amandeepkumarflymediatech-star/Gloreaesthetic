@@ -93,6 +93,19 @@ export function SeoManager() {
     }
   }
 
+  async function handleDelete(id: number, path: string) {
+    if (!confirm(`Delete SEO record for "${path}"?`)) return;
+    setNotice(null);
+    const res = await fetch(`/api/admin/seo?id=${id}`, { method: 'DELETE' });
+    const data = await res.json();
+    if (data.success) {
+      setNotice({ ok: true, text: `Deleted SEO record for ${path}.` });
+      await loadSeo(page, limit, search);
+    } else {
+      setNotice({ ok: false, text: data.error || 'Delete failed.' });
+    }
+  }
+
   if (selected) {
     return (
       <div className="admin-card">
@@ -351,16 +364,27 @@ export function SeoManager() {
                     </td>
                     <td>{p.robots}</td>
                     <td>
-                      <button
-                        type="button"
-                        className="admin-btn admin-btn-outline admin-btn-sm"
-                        onClick={() => {
-                          setSelected(p);
-                          setNotice(null);
-                        }}
-                      >
-                        Edit SEO
-                      </button>
+                      <div style={{ display: 'flex', gap: '8px' }}>
+                        <button
+                          type="button"
+                          className="admin-btn admin-btn-outline admin-btn-sm"
+                          onClick={() => {
+                            setSelected(p);
+                            setNotice(null);
+                          }}
+                        >
+                          Edit SEO
+                        </button>
+                        {p.id && (
+                          <button
+                            type="button"
+                            className="admin-btn admin-btn-danger admin-btn-sm"
+                            onClick={() => handleDelete(p.id!, p.pagePath)}
+                          >
+                            Delete
+                          </button>
+                        )}
+                      </div>
                     </td>
                   </tr>
                 ))}

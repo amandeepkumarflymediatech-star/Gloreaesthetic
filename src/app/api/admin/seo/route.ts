@@ -1,7 +1,7 @@
 import { revalidatePath } from 'next/cache';
 import { NextResponse } from 'next/server';
 import { requireAdminApi } from '@/lib/admin-auth';
-import { isDbConfigured, listPageSeoPaginated, upsertPageSeo } from '@/lib/db';
+import { deletePageSeo, isDbConfigured, listPageSeoPaginated, upsertPageSeo } from '@/lib/db';
 
 export async function GET(req: Request) {
   const unauth = await requireAdminApi();
@@ -26,6 +26,10 @@ export async function GET(req: Request) {
     console.error('Admin list SEO error:', err);
     return NextResponse.json({ success: false, error: 'Failed to load SEO records.' }, { status: 500 });
   }
+}
+
+export async function POST(req: Request) {
+  return PUT(req);
 }
 
 export async function PUT(req: Request) {
@@ -87,5 +91,30 @@ export async function PUT(req: Request) {
   } catch (err) {
     console.error('Admin update SEO error:', err);
     return NextResponse.json({ success: false, error: 'Failed to save SEO data.' }, { status: 500 });
+  }
+}
+
+export async function DELETE(req: Request) {
+  const unauth = await requireAdminApi();
+  if (unauth) return unauth;
+
+  if (!isDbConfigured()) {
+    return NextResponse.json(
+      { success: false, error: 'MySQL is not configured in .env.local.' },
+      { status: 500 }
+    );
+  }
+
+  try {
+    const { searchParams } = new URL(req.url);
+    const id = Number(searchParams.get('id') || 0);
+    if (!id) {
+      return NextResponse.json({ success: false, error: 'Missing SEO record id.' }, { status: 400 });
+    }
+    await deletePageSeo(id);
+    return NextResponse.json({ success: true });
+  } catch (err) {
+    console.error('Admin delete SEO error:', err);
+    return NextResponse.json({ success: false, error: 'Failed to delete SEO record.' }, { status: 500 });
   }
 }

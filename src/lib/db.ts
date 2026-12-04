@@ -957,7 +957,11 @@ export async function upsertPageSeo(input: PageSeoRecord): Promise<void> {
   );
 }
 
-/* ─── Global Header / Footer Scripts & Admin List Helpers ────────────────────── */
+export async function deletePageSeo(id: number): Promise<void> {
+  await ensureDatabaseReady();
+  const pool = getPool();
+  await pool.query(`DELETE FROM page_seo WHERE id = ?`, [id]);
+}
 
 export interface GlobalScriptsSettings {
   headerScripts: string;
@@ -1005,6 +1009,7 @@ export interface AdminBookingRow {
   status: 'pending' | 'confirmed' | 'cancelled';
   source: string;
   services: string;
+  serviceIds: number[];
   createdAt: string;
 }
 
@@ -1050,7 +1055,8 @@ export async function listAdminBookingsPaginated({
 
   const [rows] = await pool.query<RowDataPacket[]>(
     `SELECT b.*,
-      GROUP_CONCAT(bs.service_name SEPARATOR ', ') AS services_list
+      GROUP_CONCAT(bs.service_name SEPARATOR ', ') AS services_list,
+      GROUP_CONCAT(bs.service_id SEPARATOR ',') AS service_ids_list
     FROM bookings b
     LEFT JOIN booking_services bs ON bs.booking_id = b.id
     ${where}
@@ -1078,6 +1084,12 @@ export async function listAdminBookingsPaginated({
       status: (r.status as 'pending' | 'confirmed' | 'cancelled') || 'pending',
       source: String(r.source || 'modal'),
       services: String(r.services_list || ''),
+      serviceIds: r.service_ids_list
+        ? String(r.service_ids_list)
+            .split(',')
+            .map(Number)
+            .filter(Boolean)
+        : [],
       createdAt:
         r.created_at instanceof Date ? r.created_at.toISOString() : String(r.created_at || ''),
     })),
@@ -1095,6 +1107,78 @@ export async function updateBookingStatus(
   await ensureDatabaseReady();
   const pool = getPool();
   await pool.query(`UPDATE bookings SET status = ? WHERE id = ?`, [status, id]);
+}
+
+export async function adminUpdateBooking({
+  id,
+  customerName,
+  customerEmail,
+  customerPhone,
+  appointmentDate,
+  appointmentTime,
+  totalPrice,
+  totalDuration,
+  notes,
+  status,
+  services,
+}: {
+  id: number;
+  customerName: string;
+  customerEmail: string;
+  customerPhone: string;
+  appointmentDate: string;
+  appointmentTime: string;
+  totalPrice: number;
+  totalDuration: number;
+  notes: string;
+  status: 'pending' | 'confirmed' | 'cancelled';
+  services: BookingServiceLine[];
+}): Promise<void> {
+  await ensureDatabaseReady();
+  const pool = getPool();
+  const conn = await pool.getConnection();
+  try {
+    await conn.beginTransaction();
+    await conn.query(
+      `UPDATE bookings SET
+        customer_name = ?, customer_email = ?, customer_phone = ?,
+        appointment_date = ?, appointment_time = ?, total_price = ?,
+        total_duration = ?, notes = ?, status = ?
+      WHERE id = ?`,
+      [
+        customerName,
+        customerEmail,
+        customerPhone || null,
+        appointmentDate,
+        appointmentTime,
+        totalPrice,
+        totalDuration,
+        notes || null,
+        status,
+        id,
+      ]
+    );
+    await conn.query(`DELETE FROM booking_services WHERE booking_id = ?`, [id]);
+    for (const item of services) {
+      await conn.query(
+        `INSERT INTO booking_services (booking_id, service_id, service_name, price, duration_minutes)
+         VALUES (?, ?, ?, ?, ?)`,
+        [id, item.serviceId, item.serviceName, item.price, item.durationMinutes]
+      );
+    }
+    await conn.commit();
+  } catch (err) {
+    await conn.rollback();
+    throw err;
+  } finally {
+    conn.release();
+  }
+}
+
+export async function adminDeleteBooking(id: number): Promise<void> {
+  await ensureDatabaseReady();
+  const pool = getPool();
+  await pool.query(`DELETE FROM bookings WHERE id = ?`, [id]);
 }
 
 export interface AdminContactRow {
@@ -1158,5 +1242,67 @@ export async function listAdminContactsPaginated({
     page: safePage,
     limit: pg.limit,
     totalPages,
+  };
+}
+
+export async function adminUpdateContact({
+  id,
+  name,
+  email,
+  phone,
+  message,
+  source,
+}: {
+  id: number;
+  name: string;
+  email: string;
+  phone: string;
+  message: string;
+  source: string;
+}): Promise<void> {
+  await ensureDatabaseReady();
+  const pool = getPool();
+  await pool.query(
+    `UPDATE contact_messages SET name = ?, email = ?, phone = ?, message = ?, source = ? WHERE id = ?`,
+    [name, email, phone || null, message, source || 'contact-page', id]
+  );
+}
+
+export async function adminDeleteContact(id: number): Promise<void> {
+  await ensureDatabaseReady();
+  const pool = getPool();
+  await pool.query(`DELETE FROM contact_messages WHERE id = ?`, [id]);
+}
+
+export interface AdminDashboardStats {
+  blogsTotal: number;
+  blogsPublished: number;
+  seoPagesTotal: number;
+  bookingsTotal: number;
+  bookingsPending: number;
+  contactsTotal: number;
+}
+
+export async function getAdminDashboardStats(): Promise<AdminDashboardStats> {
+  await ensureDatabaseReady();
+  const pool = getPool();
+  const [[blogs]] = await pool.query<RowDataPacket[]>(
+    `SELECT COUNT(*) AS total, SUM(CASE WHEN status = 'published' THEN 1 ELSE 0 END) AS published FROM blog_posts`
+  );
+  const [[seo]] = await pool.query<RowDataPacket[]>(`SELECT COUNT(*) AS total FROM page_seo`);
+  const [[bookings]] = await pool.query<RowDataPacket[]>(
+    `SELECT COUNT(*) AS total, SUM(CASE WHEN status = 'pending' THEN 1 ELSE 0 END) AS pending FROM bookings`
+  );
+  const [[contacts]] = await pool.query<RowDataPacket[]>(
+    `SELECT COUNT(*) AS total FROM contact_messages`
+  );
+
+  return {
+    blogsTotal: Number(blogs?.total || 0),
+    blogsPublished: Number(blogs?.published || 0),
+    seoPagesTotal: Number(seo?.total || 0),
+    bookingsTotal: Number(bookings?.total || 0),
+    bookingsPending: Number(bookings?.pending || 0),
+    contactsTotal: Number(contacts?.total || 0),
   };
 }
