@@ -8,6 +8,11 @@
 }
 
 .admin-sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  align-self: start;
+  overflow-y: auto;
   background: #1f1d1b;
   color: #f8f6f3;
   padding: 24px 18px;
@@ -399,6 +404,9 @@
     grid-template-columns: 1fr;
   }
   .admin-sidebar {
+    position: static;
+    height: auto;
+    overflow-y: visible;
     padding: 16px;
   }
   .admin-main {
