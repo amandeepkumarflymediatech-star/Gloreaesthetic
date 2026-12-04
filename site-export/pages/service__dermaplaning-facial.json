@@ -1,0 +1,587 @@
+{
+  "url": "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+  "finalUrl": "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+  "pathname": "/service/dermaplaning-facial/",
+  "slug": "service__dermaplaning-facial",
+  "status": 200,
+  "seo": {
+    "title": "Dermaplaning Facial Chestermere | Smooth Skin Facial $90",
+    "description": "Book a $90 dermaplaning facial in Chestermere to remove dead skin buildup and fine facial hair while revealing smoother, brighter-looking skin.",
+    "keywords": "",
+    "robots": "index, follow",
+    "canonical": "",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Glore Aesthetic",
+      "og:title": "Dermaplaning Facial in Chestermere | Glore Aesthetic",
+      "og:description": "Combine professional dermaplaning with facial care for smoother texture, brighter-looking skin and improved product absorption. Price: $90.",
+      "og:image": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Dermaplaning Facial in Chestermere | Glore Aesthetic",
+      "twitter:description": "Combine professional dermaplaning with facial care for smoother texture, brighter-looking skin and improved product absorption. Price: $90.",
+      "twitter:image": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/assets/images/favicon.svg",
+        "type": "image/svg+xml",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "icon",
+        "href": "/assets/images/logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "alternates": [],
+    "stylesheets": [
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/style.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/animations.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "otherMeta": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "UTF-8",
+        "content": ""
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Book a $90 dermaplaning facial in Chestermere to remove dead skin buildup and fine facial hair while revealing smoother, brighter-looking skin."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      }
+    ],
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/assets/images/favicon.svg",
+        "type": "image/svg+xml",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "icon",
+        "href": "/assets/images/logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/style.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/animations.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Glore Aesthetic",
+        "url": "https://gloreaesthetic.ca",
+        "telephone": "+14039713842",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "214 West Creek Mews",
+          "addressLocality": "Chestermere",
+          "addressRegion": "AB",
+          "postalCode": "T1X1S1",
+          "addressCountry": "CA"
+        },
+        "image": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg",
+        "description": "Book a $90 dermaplaning facial in Chestermere to remove dead skin buildup and fine facial hair while revealing smoother, brighter-looking skin."
+      }
+    ]
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Dermaplaning Facial"
+    },
+    {
+      "level": 2,
+      "text": "You Might Also Like"
+    },
+    {
+      "level": 3,
+      "text": "Oxygen Facial"
+    },
+    {
+      "level": 3,
+      "text": "Hydrating Glow Facial"
+    },
+    {
+      "level": 3,
+      "text": "Age Defying Facial"
+    },
+    {
+      "level": 4,
+      "text": "Quick Links"
+    },
+    {
+      "level": 4,
+      "text": "Services"
+    },
+    {
+      "level": 4,
+      "text": "Contact Us"
+    },
+    {
+      "level": 3,
+      "text": "Booking Confirmed!"
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "tag": "div",
+      "id": null,
+      "className": "topbar",
+      "headings": [],
+      "text": "214 West Creek Mews, Chestermere AB Confidence, Beauty & You (403) 971-3842",
+      "images": [],
+      "links": [
+        {
+          "text": "(403) 971-3842",
+          "href": "tel:+14039713842"
+        },
+        {
+          "text": "",
+          "href": "https://www.instagram.com/gloreaesthetic"
+        },
+        {
+          "text": "",
+          "href": "https://www.facebook.com/gloreaesthetic333"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "tag": "div",
+      "id": "mobile-drawer",
+      "className": "mobile-drawer",
+      "headings": [],
+      "text": "Home About Services Gallery Contact Book Appointment",
+      "images": [],
+      "links": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about-us/"
+        },
+        {
+          "text": "Services",
+          "href": "/skin-treatments/"
+        },
+        {
+          "text": "Gallery",
+          "href": "/gallery/"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact-us/"
+        },
+        {
+          "text": "Book Appointment",
+          "href": "/book-appointment/"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "section",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Dermaplaning Facial"
+        },
+        {
+          "level": 2,
+          "text": "You Might Also Like"
+        },
+        {
+          "level": 3,
+          "text": "Oxygen Facial"
+        },
+        {
+          "level": 3,
+          "text": "Hydrating Glow Facial"
+        },
+        {
+          "level": 3,
+          "text": "Age Defying Facial"
+        }
+      ],
+      "text": "Home Services Dermaplaning Facial Skin Treatments Dermaplaning Facial $90 Reveals a smoother, brighter complexion by removing dead skin cells and fine facial hair, improving skin texture while enhancing product absorption. Book This Service Ask a Question Safe, professional-grade products and techniques Personalized to your skin type and concerns Available Mon–Sun, 9:00 AM – 7:00 PM More Skin Treatments You Might Also Like View All Skin Treatments Oxygen Facial $90 Revitalize dull, tired-looking skin with this refreshing oxygen-infused facial. Learn More Skin Treatments Hydrating Glow Facial $90 Restore moisture and radiance with this deeply nourishing facial. Learn More Skin Treatments Age Defying Facial $90 Targets signs of aging through firming massage and lymphatic drainage. Learn More",
+      "images": [
+        {
+          "src": "/assets/images/services/dermaplaning-facial.jpg",
+          "alt": "Dermaplaning Facial"
+        },
+        {
+          "src": "/assets/images/services/oxygen-facial.jpg",
+          "alt": "Oxygen Facial"
+        },
+        {
+          "src": "/assets/images/services/hydrating-facial.jpg",
+          "alt": "Hydrating Glow Facial"
+        },
+        {
+          "src": "/assets/images/services/age-defying.png",
+          "alt": "Age Defying Facial"
+        }
+      ],
+      "links": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "Services",
+          "href": "/skin-treatments/"
+        },
+        {
+          "text": "Book This Service",
+          "href": "#"
+        },
+        {
+          "text": "Ask a Question",
+          "href": "/contact-us/"
+        },
+        {
+          "text": "View All",
+          "href": "services.php?cat=Skin+Treatments"
+        },
+        {
+          "text": "Learn More",
+          "href": "/service/oxygen-facial/"
+        },
+        {
+          "text": "Learn More",
+          "href": "/service/hydrating-glow-facial/"
+        },
+        {
+          "text": "Learn More",
+          "href": "/service/age-defying-facial/"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "tag": "div",
+      "id": "bookingModal",
+      "className": "bm-overlay",
+      "headings": [
+        {
+          "level": 3,
+          "text": "Booking Confirmed!"
+        }
+      ],
+      "text": "GLORE AESTHETIC 1 Service 2 Date & Time 3 Details 4 Confirm Select up to 2 services for your appointment. Maximum 2 services per appointment. Remove one to add another. has been pre-selected. + Add more services Continue with just this → All Services Skin Treatments Brow Services Waxing Loading services… Questions? Call (403) 971-3842 Select a date to see available times New Customer Already have an account? First Name * Last Name * Phone Number * +1 Email Address * Send Verification Code 6-Digit Verification Code * Verify Code Resend code (60s) Comments (optional) Enter your email and verify — we'll auto-fill your saved details. Email Address * Send Verification Code 6-Digit Verification Code * Verify Code Resend code (60s) Comments (optional) Almost done! Review your appointment. Booking Confirmed! We'll send a reminder 24 hours before your appointment.Questions? Call (403) 971-3842 Book Another Receipt Close Back Continue",
+      "images": [],
+      "links": [
+        {
+          "text": "(403) 971-3842",
+          "href": "tel:+14039713842"
+        },
+        {
+          "text": "(403) 971-3842",
+          "href": "tel:+14039713842"
+        }
+      ]
+    }
+  ],
+  "forms": [],
+  "media": [
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/images/logo.png",
+      "localPublicPath": "/assets/images/logo.png",
+      "alt": "Glore Aesthetic",
+      "title": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/images/services/dermaplaning-facial.jpg",
+      "localPublicPath": "/assets/images/services/dermaplaning-facial.jpg",
+      "alt": "Dermaplaning Facial",
+      "title": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/images/services/oxygen-facial.jpg",
+      "localPublicPath": "/assets/images/services/oxygen-facial.jpg",
+      "alt": "Oxygen Facial",
+      "title": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/images/services/hydrating-facial.jpg",
+      "localPublicPath": "/assets/images/services/hydrating-facial.jpg",
+      "alt": "Hydrating Glow Facial",
+      "title": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/images/services/age-defying.png",
+      "localPublicPath": "/assets/images/services/age-defying.png",
+      "alt": "Age Defying Facial",
+      "title": null,
+      "width": null,
+      "height": null
+    }
+  ],
+  "internalLinks": [
+    {
+      "text": "GLORE AESTHETIC",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Blog",
+      "href": "/blog/",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Ask a Question",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "View All",
+      "href": "services.php?cat=Skin+Treatments",
+      "resolvedUrl": "https://gloreaesthetic.ca/service/dermaplaning-facial/services.php?cat=Skin+Treatments"
+    },
+    {
+      "text": "Learn More",
+      "href": "/service/oxygen-facial/",
+      "resolvedUrl": "https://gloreaesthetic.ca/service/oxygen-facial/"
+    },
+    {
+      "text": "Learn More",
+      "href": "/service/hydrating-glow-facial/",
+      "resolvedUrl": "https://gloreaesthetic.ca/service/hydrating-glow-facial/"
+    },
+    {
+      "text": "Learn More",
+      "href": "/service/age-defying-facial/",
+      "resolvedUrl": "https://gloreaesthetic.ca/service/age-defying-facial/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Skin Treatments",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "/privacy-policy/",
+      "resolvedUrl": "https://gloreaesthetic.ca/privacy-policy/"
+    },
+    {
+      "text": "Terms & Conditions",
+      "href": "/terms-conditions/",
+      "resolvedUrl": "https://gloreaesthetic.ca/terms-conditions/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "text": "",
+      "href": "https://www.instagram.com/gloreaesthetic",
+      "resolvedUrl": "https://www.instagram.com/gloreaesthetic"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/gloreaesthetic333",
+      "resolvedUrl": "https://www.facebook.com/gloreaesthetic333"
+    },
+    {
+      "text": "",
+      "href": "https://www.instagram.com/gloreaesthetic",
+      "resolvedUrl": "https://www.instagram.com/gloreaesthetic"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/gloreaesthetic333",
+      "resolvedUrl": "https://www.facebook.com/gloreaesthetic333"
+    },
+    {
+      "text": "Flymedia Technology",
+      "href": "https://flymediatech.com/",
+      "resolvedUrl": "https://flymediatech.com/"
+    }
+  ],
+  "contentMarkdown": "214 West Creek Mews, Chestermere AB\n\n_Confidence, Beauty & You_\n\n[(403) 971-3842](tel:+14039713842)\n\n[](https://www.instagram.com/gloreaesthetic)[](https://www.facebook.com/gloreaesthetic333)\n\n[Home](/) [Services](/skin-treatments/) Dermaplaning Facial\n\n![Dermaplaning Facial](/assets/images/services/dermaplaning-facial.jpg)\n\nSkin Treatments\n\n# Dermaplaning Facial\n\n$90\n\nReveals a smoother, brighter complexion by removing dead skin cells and fine facial hair, improving skin texture while enhancing product absorption.\n\n[Book This Service](#) [Ask a Question](/contact-us/)\n\nSafe, professional-grade products and techniques\n\nPersonalized to your skin type and concerns\n\nAvailable Mon–Sun, 9:00 AM – 7:00 PM\n\nMore Skin Treatments\n\n## You Might Also _Like_\n\n[View All](services.php?cat=Skin+Treatments)\n\n![Oxygen Facial](/assets/images/services/oxygen-facial.jpg)\n\nSkin Treatments\n\n### Oxygen Facial\n\n$90\n\nRevitalize dull, tired-looking skin with this refreshing oxygen-infused facial.\n\n[Learn More](/service/oxygen-facial/)\n\n![Hydrating Glow Facial](/assets/images/services/hydrating-facial.jpg)\n\nSkin Treatments\n\n### Hydrating Glow Facial\n\n$90\n\nRestore moisture and radiance with this deeply nourishing facial.\n\n[Learn More](/service/hydrating-glow-facial/)\n\n![Age Defying Facial](/assets/images/services/age-defying.png)\n\nSkin Treatments\n\n### Age Defying Facial\n\n$90\n\nTargets signs of aging through firming massage and lymphatic drainage.\n\n[Learn More](/service/age-defying-facial/)\n\n  Book Appointment\n\nGLORE AESTHETIC\n\n1\n\nService\n\n2\n\nDate & Time\n\n3\n\nDetails\n\n4\n\nConfirm\n\nSelect up to 2 services for your appointment.\n\nMaximum 2 services per appointment. Remove one to add another.\n\nhas been pre-selected.\n\n\\+ Add more services Continue with just this →\n\nAll Services Skin Treatments Brow Services Waxing\n\nLoading services…\n\nQuestions? Call [(403) 971-3842](tel:+14039713842)\n\nSelect a date to see available times\n\nNew Customer Already have an account?\n\nFirst Name \\* \n\nLast Name \\* \n\nPhone Number \\*\n\n+1 \n\nEmail Address \\*\n\nSend Verification Code\n\n6-Digit Verification Code \\* \n\nVerify Code Resend code (60s)\n\nComments (optional)\n\nEnter your email and verify — we'll auto-fill your saved details.\n\nEmail Address \\*\n\nSend Verification Code\n\n6-Digit Verification Code \\* \n\nVerify Code Resend code (60s)\n\nComments (optional)\n\nAlmost done! Review your appointment.\n\n### Booking Confirmed!\n\nWe'll send a reminder 24 hours before your appointment.  \nQuestions? Call [(403) 971-3842](tel:+14039713842)\n\nBook Another Receipt Close\n\nBack\n\nContinue",
+  "contentHtml": "<div class=\"topbar\">\n    <div class=\"topbar-inner\">\n        <div class=\"topbar-left\">\n            <i class=\"ph ph-map-pin\"></i>\n            <span>214 West Creek Mews, Chestermere AB</span>\n        </div>\n        <div class=\"topbar-center\">\n            <em>Confidence, Beauty &amp; You</em>\n        </div>\n        <div class=\"topbar-right\">\n            <a href=\"tel:+14039713842\" class=\"topbar-phone\">\n                <i class=\"ph ph-phone\"></i>\n                <span>(403) 971-3842</span>\n            </a>\n            <div class=\"topbar-socials\">\n                <a href=\"https://www.instagram.com/gloreaesthetic\" target=\"_blank\" rel=\"noopener\" aria-label=\"Instagram\">\n                    <i class=\"ph ph-instagram-logo\"></i>\n                </a>\n                <a href=\"https://www.facebook.com/gloreaesthetic333\" target=\"_blank\" rel=\"noopener\" aria-label=\"Facebook\">\n                    <i class=\"ph ph-facebook-logo\"></i>\n                </a>\n            </div>\n        </div>\n    </div>\n</div>\n\n\n<!-- Mobile Drawer -->\n<div class=\"mobile-drawer\" id=\"mobile-drawer\" aria-hidden=\"true\">\n    <button class=\"drawer-close\" id=\"drawer-close\" aria-label=\"Close menu\">\n        <i class=\"ph ph-x\"></i>\n    </button>\n    \n</div>\n<div class=\"drawer-overlay\" id=\"drawer-overlay\"></div>\n\n<section class=\"section\">\n    <div class=\"container\">\n        <div class=\"breadcrumb\" style=\"justify-content:flex-start;margin-bottom:40px\">\n            <a href=\"/\">Home</a>\n            <i class=\"ph ph-caret-right\" style=\"font-size:12px\"></i>\n            <a href=\"/skin-treatments/\">Services</a>\n            <i class=\"ph ph-caret-right\" style=\"font-size:12px\"></i>\n            <span>Dermaplaning Facial</span>\n        </div>\n\n        <div class=\"service-detail-grid\">\n            <!-- Image -->\n            <div class=\"service-detail-image reveal\">\n                                    <img src=\"/assets/images/services/dermaplaning-facial.jpg\" alt=\"Dermaplaning Facial\">\n                            </div>\n\n            <!-- Content -->\n            <div class=\"reveal reveal-delay-1\">\n                <span class=\"service-badge\">Skin Treatments</span>\n                <h1 style=\"font-size:clamp(36px,4vw,56px);margin-bottom:8px\">Dermaplaning Facial</h1>\n                <div class=\"service-detail-price\">$90</div>\n                <p class=\"service-detail-desc\">Reveals a smoother, brighter complexion by removing dead skin cells and fine facial hair, improving skin texture while enhancing product absorption.</p>\n\n                <div style=\"display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px\">\n                    <a href=\"#\" class=\"btn btn-dark open-booking-modal\" data-service-id=\"6\">\n                        <i class=\"ph ph-calendar-plus\"></i> Book This Service\n                    </a>\n                    <a href=\"/contact-us/\" class=\"btn btn-outline\">Ask a Question</a>\n                </div>\n\n                <!-- Trust Points -->\n                <div style=\"display:flex;flex-direction:column;gap:12px;padding:24px;background:var(--color-bg-secondary);border-radius:2px;border:1px solid var(--color-border)\">\n                    <div style=\"display:flex;align-items:center;gap:10px;font-size:13px;color:var(--color-text-secondary)\">\n                        <i class=\"ph ph-shield-check\" style=\"color:var(--color-accent);font-size:18px\"></i>\n                        Safe, professional-grade products and techniques\n                    </div>\n                    <div style=\"display:flex;align-items:center;gap:10px;font-size:13px;color:var(--color-text-secondary)\">\n                        <i class=\"ph ph-user-circle\" style=\"color:var(--color-accent);font-size:18px\"></i>\n                        Personalized to your skin type and concerns\n                    </div>\n                    <div style=\"display:flex;align-items:center;gap:10px;font-size:13px;color:var(--color-text-secondary)\">\n                        <i class=\"ph ph-clock\" style=\"color:var(--color-accent);font-size:18px\"></i>\n                        Available Mon–Sun, 9:00 AM – 7:00 PM\n                    </div>\n                </div>\n            </div>\n        </div>\n\n        <!-- Related Services -->\n                <div style=\"margin-top:80px\">\n            <div class=\"section-header reveal\" style=\"margin-bottom:36px\">\n                <div>\n                    <span class=\"section-label\">More Skin Treatments</span>\n                    <h2 class=\"section-title\">You Might Also <em>Like</em></h2>\n                </div>\n                <a href=\"services.php?cat=Skin+Treatments\" class=\"view-all\">View All <i class=\"ph ph-arrow-right\"></i></a>\n            </div>\n            <div class=\"services-page-grid\">\n                                <div class=\"service-page-card reveal reveal-delay-0\">\n                    <div class=\"service-page-card-image\">\n                                                    <img src=\"/assets/images/services/oxygen-facial.jpg\" alt=\"Oxygen Facial\" loading=\"lazy\">\n                                            </div>\n                    <div class=\"service-page-card-body\">\n                        <span class=\"service-badge\">Skin Treatments</span>\n                        <h3>Oxygen Facial</h3>\n                        <div class=\"service-price\">$90</div>\n                        <p>Revitalize dull, tired-looking skin with this refreshing oxygen-infused facial.</p>\n                        <a href=\"/service/oxygen-facial/\" class=\"btn btn-dark\" style=\"font-size:11px;padding:10px 22px\">Learn More</a>\n                    </div>\n                </div>\n                                <div class=\"service-page-card reveal reveal-delay-1\">\n                    <div class=\"service-page-card-image\">\n                                                    <img src=\"/assets/images/services/hydrating-facial.jpg\" alt=\"Hydrating Glow Facial\" loading=\"lazy\">\n                                            </div>\n                    <div class=\"service-page-card-body\">\n                        <span class=\"service-badge\">Skin Treatments</span>\n                        <h3>Hydrating Glow Facial</h3>\n                        <div class=\"service-price\">$90</div>\n                        <p>Restore moisture and radiance with this deeply nourishing facial.</p>\n                        <a href=\"/service/hydrating-glow-facial/\" class=\"btn btn-dark\" style=\"font-size:11px;padding:10px 22px\">Learn More</a>\n                    </div>\n                </div>\n                                <div class=\"service-page-card reveal reveal-delay-2\">\n                    <div class=\"service-page-card-image\">\n                                                    <img src=\"/assets/images/services/age-defying.png\" alt=\"Age Defying Facial\" loading=\"lazy\">\n                                            </div>\n                    <div class=\"service-page-card-body\">\n                        <span class=\"service-badge\">Skin Treatments</span>\n                        <h3>Age Defying Facial</h3>\n                        <div class=\"service-price\">$90</div>\n                        <p>Targets signs of aging through firming massage and lymphatic drainage.</p>\n                        <a href=\"/service/age-defying-facial/\" class=\"btn btn-dark\" style=\"font-size:11px;padding:10px 22px\">Learn More</a>\n                    </div>\n                </div>\n                            </div>\n        </div>\n            </div>\n</section>\n\n\n\n\n\n<!-- Booking Modal -->\n<link rel=\"stylesheet\" href=\"/booking-modal/assets/css/booking-modal.css\">\n\n<!-- Floating Book Button -->\n<button class=\"bm-float-btn open-booking-modal\" aria-label=\"Book Appointment\">\n    <i class=\"ph ph-calendar-blank\"></i>\n    <span class=\"bm-float-text\">Book Appointment</span>\n</button>\n\n<!-- Modal Overlay -->\n<div class=\"bm-overlay\" id=\"bookingModal\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Book an Appointment\">\n    <div class=\"bm-modal-wrap\">\n\n        <!-- Customer Sidebar (desktop only — shown after returning customer login) -->\n        <div class=\"bm-customer-sidebar\" id=\"bmCustomerSidebar\" style=\"display:none\" aria-label=\"Your upcoming appointments\"></div>\n\n        <!-- Modal Card -->\n        <div class=\"bm-card\">\n            <!-- Header -->\n            <div class=\"bm-header\">\n                <div class=\"bm-logo\">\n                    <span class=\"bm-logo-glore\">GLORE</span>\n                    <span class=\"bm-logo-sep\"></span>\n                    <span class=\"bm-logo-aesthetic\">AESTHETIC</span>\n                </div>\n                <button class=\"bm-close\" id=\"bmClose\" aria-label=\"Close booking modal\">\n                    <i class=\"ph ph-x\"></i>\n                </button>\n            </div>\n\n            <!-- Mobile welcome pill (hidden until logged in) -->\n            <div class=\"bm-mobile-pill\" id=\"bmMobilePill\" style=\"display:none\"></div>\n\n            <!-- Step Indicator -->\n            <div class=\"bm-steps\" id=\"bmSteps\">\n                <div class=\"bm-step active\" data-step=\"1\">\n                    <div class=\"bm-step-dot\"><span>1</span></div>\n                    <div class=\"bm-step-label\">Service</div>\n                </div>\n                <div class=\"bm-step-line\"></div>\n                <div class=\"bm-step\" data-step=\"2\">\n                    <div class=\"bm-step-dot\"><span>2</span></div>\n                    <div class=\"bm-step-label\">Date &amp; Time</div>\n                </div>\n                <div class=\"bm-step-line\"></div>\n                <div class=\"bm-step\" data-step=\"3\">\n                    <div class=\"bm-step-dot\"><span>3</span></div>\n                    <div class=\"bm-step-label\">Details</div>\n                </div>\n                <div class=\"bm-step-line\"></div>\n                <div class=\"bm-step\" data-step=\"4\">\n                    <div class=\"bm-step-dot\"><span>4</span></div>\n                    <div class=\"bm-step-label\">Confirm</div>\n                </div>\n            </div>\n\n            <!-- Step Content -->\n            <div class=\"bm-body\" id=\"bmBody\">\n\n                <!-- STEP 1: Service Selection -->\n                <div class=\"bm-step-panel active\" id=\"bmStep1\">\n                    <p class=\"bm-step-intro\">Select up to 2 services for your appointment.</p>\n                    <div class=\"bm-max-notice\" id=\"bmMaxServiceNotice\" style=\"display:none\">\n                        <i class=\"ph ph-warning\"></i> Maximum 2 services per appointment. Remove one to add another.\n                    </div>\n\n                    <!-- Pre-select banner (shown when arriving from a service page) -->\n                    <div class=\"bm-preselect-banner\" id=\"bmPreSelectBanner\" style=\"display:none\">\n                        <i class=\"ph ph-check-circle\"></i>\n                        <span><strong class=\"bm-banner-svc-name\"></strong> has been pre-selected.</span>\n                        <div class=\"bm-banner-actions\">\n                            <button class=\"bm-banner-btn\" id=\"bmBannerAddMore\">+ Add more services</button>\n                            <button class=\"bm-banner-btn bm-banner-btn-primary\" id=\"bmBannerContinue\">Continue with just this →</button>\n                        </div>\n                    </div>\n\n                    <!-- Category filter dropdown -->\n                    <div class=\"bm-cat-filter\">\n                        <select class=\"bm-cat-select\" id=\"bmCatSelect\" aria-label=\"Filter by category\">\n                            <option value=\"all\">All Services</option>\n                            <option value=\"Skin Treatments\">Skin Treatments</option>\n                            <option value=\"Brow Services\">Brow Services</option>\n                            <option value=\"Waxing\">Waxing</option>\n                        </select>\n                    </div>\n\n                    <div class=\"bm-services-grid\" id=\"bmServicesGrid\">\n                        <div class=\"bm-loading\"><i class=\"ph ph-circle-notch ph-spin\"></i> Loading services…</div>\n                    </div>\n\n                    <!-- Multi-service selection strip -->\n                    <div class=\"bm-selection-strip\" id=\"bmSelectionStrip\" style=\"display:none\"></div>\n\n                    <p class=\"bm-footer-note\"><i class=\"ph ph-phone\"></i> Questions? Call <a href=\"tel:+14039713842\">(403) 971-3842</a></p>\n                </div>\n\n                <!-- STEP 2: Date & Time -->\n                <div class=\"bm-step-panel\" id=\"bmStep2\">\n                    <div class=\"bm-dt-layout\">\n                        <div class=\"bm-calendar-wrap\">\n                            <div class=\"bm-cal-nav\">\n                                <button class=\"bm-cal-prev\" id=\"bmCalPrev\" aria-label=\"Previous month\"><i class=\"ph ph-caret-left\"></i></button>\n                                <span class=\"bm-cal-title\" id=\"bmCalTitle\"></span>\n                                <button class=\"bm-cal-next\" id=\"bmCalNext\" aria-label=\"Next month\"><i class=\"ph ph-caret-right\"></i></button>\n                            </div>\n                            <div class=\"bm-cal-grid\" id=\"bmCalGrid\"></div>\n                            <!-- Calendar legend -->\n                            <div class=\"bm-cal-legend\" id=\"bmCalLegend\"></div>\n                        </div>\n                        <div class=\"bm-slots-wrap\" id=\"bmSlotsWrap\">\n                            <div class=\"bm-slots-placeholder\">\n                                <i class=\"ph ph-calendar-blank\"></i>\n                                <p>Select a date to see available times</p>\n                            </div>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- STEP 3: Customer Details -->\n                <div class=\"bm-step-panel\" id=\"bmStep3\">\n                    <div class=\"bm-customer-type\" id=\"bmCustomerType\">\n                        <button class=\"bm-type-btn active\" data-type=\"new\">New Customer</button>\n                        <button class=\"bm-type-btn\" data-type=\"returning\">Already have an account?</button>\n                    </div>\n\n                    <!-- New customer form -->\n                    <div id=\"bmNewForm\">\n                        <div class=\"bm-row-2\">\n                            <div class=\"bm-field\">\n                                <label class=\"bm-label\">First Name <span class=\"bm-req\">*</span></label>\n                                <input type=\"text\" class=\"bm-input\" id=\"bmFirstName\" placeholder=\"Sarah\" autocomplete=\"given-name\">\n                            </div>\n                            <div class=\"bm-field\">\n                                <label class=\"bm-label\">Last Name <span class=\"bm-req\">*</span></label>\n                                <input type=\"text\" class=\"bm-input\" id=\"bmLastName\" placeholder=\"Johnson\" autocomplete=\"family-name\">\n                            </div>\n                        </div>\n                        <div class=\"bm-field\">\n                            <label class=\"bm-label\">Phone Number <span class=\"bm-req\">*</span></label>\n                            <div class=\"bm-phone-wrap\">\n                                <span class=\"bm-phone-prefix\"><i class=\"ph ph-device-mobile\"></i> +1</span>\n                                <input type=\"tel\" class=\"bm-input bm-phone-input\" id=\"bmPhone\" placeholder=\"403-555-0123\" autocomplete=\"tel\">\n                            </div>\n                        </div>\n                        <div class=\"bm-field\">\n                            <label class=\"bm-label\">Email Address <span class=\"bm-req\">*</span></label>\n                            <div class=\"bm-email-wrap\">\n                                <i class=\"ph ph-envelope bm-input-icon\"></i>\n                                <input type=\"email\" class=\"bm-input bm-has-icon\" id=\"bmEmail\" placeholder=\"sarah@email.com\" autocomplete=\"email\">\n                            </div>\n                        </div>\n                        <button class=\"bm-btn bm-btn-outline bm-btn-full\" id=\"bmSendOtp\">\n                            <i class=\"ph ph-paper-plane-tilt\"></i> Send Verification Code\n                        </button>\n                        <div class=\"bm-otp-wrap\" id=\"bmOtpWrap\" style=\"display:none\">\n                            <div class=\"bm-field\">\n                                <label class=\"bm-label\">6-Digit Verification Code <span class=\"bm-req\">*</span></label>\n                                <input type=\"text\" class=\"bm-input bm-otp-input\" id=\"bmOtpCode\" placeholder=\"123456\" maxlength=\"6\" inputmode=\"numeric\">\n                            </div>\n                            <div class=\"bm-otp-actions\">\n                                <button class=\"bm-btn bm-btn-primary bm-btn-sm\" id=\"bmVerifyOtp\">Verify Code</button>\n                                <button class=\"bm-resend\" id=\"bmResend\" disabled=\"\">Resend code (<span id=\"bmResendTimer\">60</span>s)</button>\n                            </div>\n                            <div class=\"bm-otp-status\" id=\"bmOtpStatus\"></div>\n                        </div>\n                        <div class=\"bm-field bm-mt\">\n                            <label class=\"bm-label\">Comments (optional)</label>\n                            <textarea class=\"bm-input bm-textarea\" id=\"bmNotes\" placeholder=\"Any special requests or notes…\" rows=\"3\"></textarea>\n                        </div>\n                        <!-- Honeypot -->\n                        <input type=\"text\" name=\"website\" id=\"bmHoneypot\" style=\"display:none\" tabindex=\"-1\" autocomplete=\"off\">\n                    </div>\n\n                    <!-- Returning customer form — OTP based (no password needed) -->\n                    <div id=\"bmReturningForm\" style=\"display:none\">\n                        <p class=\"bm-returning-hint\"><i class=\"ph ph-info\"></i> Enter your email and verify — we'll auto-fill your saved details.</p>\n                        <div class=\"bm-field\">\n                            <label class=\"bm-label\">Email Address <span class=\"bm-req\">*</span></label>\n                            <div class=\"bm-email-wrap\">\n                                <i class=\"ph ph-envelope bm-input-icon\"></i>\n                                <input type=\"email\" class=\"bm-input bm-has-icon\" id=\"bmRetEmail\" placeholder=\"sarah@email.com\" autocomplete=\"email\">\n                            </div>\n                        </div>\n                        <button class=\"bm-btn bm-btn-outline bm-btn-full\" id=\"bmRetSendOtp\">\n                            <i class=\"ph ph-paper-plane-tilt\"></i> Send Verification Code\n                        </button>\n                        <div class=\"bm-otp-wrap\" id=\"bmRetOtpWrap\" style=\"display:none\">\n                            <div class=\"bm-field\">\n                                <label class=\"bm-label\">6-Digit Verification Code <span class=\"bm-req\">*</span></label>\n                                <input type=\"text\" class=\"bm-input bm-otp-input\" id=\"bmRetOtpCode\" placeholder=\"123456\" maxlength=\"6\" inputmode=\"numeric\">\n                            </div>\n                            <div class=\"bm-otp-actions\">\n                                <button class=\"bm-btn bm-btn-primary bm-btn-sm\" id=\"bmRetVerifyOtp\">Verify Code</button>\n                                <button class=\"bm-resend\" id=\"bmRetResend\" disabled=\"\">Resend code (<span id=\"bmRetResendTimer\">60</span>s)</button>\n                            </div>\n                        </div>\n                        <div class=\"bm-otp-status\" id=\"bmLoginStatus\"></div>\n                        <div class=\"bm-field bm-mt\">\n                            <label class=\"bm-label\">Comments (optional)</label>\n                            <textarea class=\"bm-input bm-textarea\" id=\"bmRetNotes\" placeholder=\"Any special requests or notes…\" rows=\"3\"></textarea>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- STEP 4: Confirmation Summary -->\n                <div class=\"bm-step-panel\" id=\"bmStep4\">\n                    <div class=\"bm-confirm-header\">\n                        <i class=\"ph ph-check-circle bm-confirm-icon\"></i>\n                        <p class=\"bm-confirm-title\">Almost done! Review your appointment.</p>\n                    </div>\n                    <div class=\"bm-summary\" id=\"bmSummary\"></div>\n                </div>\n\n                <!-- SUCCESS SCREEN -->\n                <div class=\"bm-step-panel\" id=\"bmSuccess\">\n                    <div class=\"bm-success-wrap\">\n                        <div class=\"bm-success-icon\"><i class=\"ph ph-sparkle\"></i></div>\n                        <h3 class=\"bm-success-title\">Booking Confirmed!</h3>\n                        <p class=\"bm-success-msg\" id=\"bmSuccessMsg\"></p>\n                        <p class=\"bm-success-note\">We'll send a reminder 24 hours before your appointment.<br>Questions? Call <a href=\"tel:+14039713842\">(403) 971-3842</a></p>\n                        <div class=\"bm-success-actions\">\n                            <button class=\"bm-btn bm-btn-outline\" id=\"bmBookAnother\"><i class=\"ph ph-calendar-plus\"></i> Book Another</button>\n                            <button class=\"bm-btn bm-btn-ghost bm-receipt-btn\" id=\"bmDownloadReceipt\"><i class=\"ph ph-download-simple\"></i> Receipt</button>\n                            <button class=\"bm-btn bm-btn-primary\" id=\"bmSuccessClose\">Close</button>\n                        </div>\n                    </div>\n                </div>\n\n            </div><!-- /.bm-body -->\n\n            <!-- Footer Nav -->\n            <div class=\"bm-footer\" id=\"bmFooter\">\n                <button class=\"bm-btn bm-btn-ghost\" id=\"bmBack\" style=\"visibility:hidden\">\n                    <i class=\"ph ph-arrow-left\"></i> Back\n                </button>\n                <div class=\"bm-footer-status\" id=\"bmFooterStatus\"></div>\n                <button class=\"bm-btn bm-btn-primary\" id=\"bmNext\" disabled=\"\">\n                    Continue <i class=\"ph ph-arrow-right\"></i>\n                </button>\n            </div>\n\n        </div><!-- /.bm-card -->\n    </div><!-- /.bm-modal-wrap -->\n</div><!-- /.bm-overlay -->"
+}

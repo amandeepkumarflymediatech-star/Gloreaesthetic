@@ -1,0 +1,149 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 9,
+      "category": "Brow Services",
+      "name": "Brow Mapping & Shaping",
+      "price": 0,
+      "description": "A fully customized brow design tailored to your unique features.",
+      "duration": 60,
+      "image": "/assets/images/services/brow-mapping.jpg"
+    },
+    {
+      "id": 10,
+      "category": "Brow Services",
+      "name": "Brow Lamination",
+      "price": 0,
+      "description": "A smoothing treatment that lifts and sets each brow hair into place.",
+      "duration": 60,
+      "image": "/assets/images/services/brow-lamination.jpg"
+    },
+    {
+      "id": 11,
+      "category": "Brow Services",
+      "name": "Brow Tinting",
+      "price": 0,
+      "description": "Enhances your natural brows with rich, customized color.",
+      "duration": 60,
+      "image": "/assets/images/services/brow-tinting.jpg"
+    },
+    {
+      "id": 12,
+      "category": "Brow Services",
+      "name": "Brow Trio",
+      "price": 0,
+      "description": "Your complete brow experience — lamination, tinting, and shaping.",
+      "duration": 60,
+      "image": "/assets/images/services/brow-trio.jpg"
+    },
+    {
+      "id": 1,
+      "category": "Skin Treatments",
+      "name": "Oxygen Facial",
+      "price": 0,
+      "description": "Revitalize dull, tired-looking skin with this refreshing oxygen-infused facial.",
+      "duration": 60,
+      "image": "/assets/images/services/oxygen-facial.jpg"
+    },
+    {
+      "id": 2,
+      "category": "Skin Treatments",
+      "name": "Hydrating Glow Facial",
+      "price": 0,
+      "description": "Restore moisture and radiance with this deeply nourishing facial.",
+      "duration": 60,
+      "image": "/assets/images/services/hydrating-facial.jpg"
+    },
+    {
+      "id": 3,
+      "category": "Skin Treatments",
+      "name": "Age Defying Facial",
+      "price": 0,
+      "description": "Targets signs of aging through firming massage and lymphatic drainage.",
+      "duration": 60,
+      "image": "/assets/images/services/age-defying.png"
+    },
+    {
+      "id": 4,
+      "category": "Skin Treatments",
+      "name": "Radiance Reset Facial",
+      "price": 0,
+      "description": "An express facial that deeply cleanses, purifies, and revitalizes the skin.",
+      "duration": 60,
+      "image": "/assets/images/services/radiance-reset.jpg"
+    },
+    {
+      "id": 5,
+      "category": "Skin Treatments",
+      "name": "Pregnancy Glow Facial",
+      "price": 0,
+      "description": "A gentle, pregnancy-safe facial designed to deeply hydrate, nourish, and revitalize the skin.",
+      "duration": 60,
+      "image": "/assets/images/services/pregnancy-glow.jpg"
+    },
+    {
+      "id": 6,
+      "category": "Skin Treatments",
+      "name": "Dermaplaning Facial",
+      "price": 0,
+      "description": "Reveals a smoother, brighter complexion by removing dead skin cells and fine facial hair.",
+      "duration": 60,
+      "image": "/assets/images/services/dermaplaning-facial.jpg"
+    },
+    {
+      "id": 7,
+      "category": "Skin Treatments",
+      "name": "Classic Dermaplaning",
+      "price": 0,
+      "description": "Instantly refines and brightens the skin by gently removing built-up dead skin cells and fine facial hair.",
+      "duration": 60,
+      "image": "/assets/images/services/classic-dermaplaning.jpg"
+    },
+    {
+      "id": 8,
+      "category": "Skin Treatments",
+      "name": "Back Facial",
+      "price": 0,
+      "description": "Designed to deeply cleanse, exfoliate, and nourish the back.",
+      "duration": 60,
+      "image": "/assets/images/services/back-facial.jpg"
+    },
+    {
+      "id": 13,
+      "category": "Waxing",
+      "name": "Full Face Wax",
+      "price": 0,
+      "description": "Complete facial waxing for a smooth, hair-free complexion.",
+      "duration": 60,
+      "image": "/assets/images/services/full-face-wax.jpg"
+    },
+    {
+      "id": 14,
+      "category": "Waxing",
+      "name": "Brazilian Wax",
+      "price": 0,
+      "description": "Professional Brazilian waxing for a clean, smooth finish.",
+      "duration": 60,
+      "image": "/assets/images/services/brazilian-wax.jpg"
+    },
+    {
+      "id": 15,
+      "category": "Waxing",
+      "name": "Full Legs",
+      "price": 0,
+      "description": "Full leg waxing from ankles to upper thigh.",
+      "duration": 60,
+      "image": "/assets/images/services/full-legs-wax.jpg"
+    },
+    {
+      "id": 16,
+      "category": "Waxing",
+      "name": "Underarms",
+      "price": 0,
+      "description": "Quick and effective underarm waxing for smooth, clean results.",
+      "duration": 60,
+      "image": "/assets/images/services/underarms-wax.jpg"
+    }
+  ]
+}

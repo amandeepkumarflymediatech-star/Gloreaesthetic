@@ -1,0 +1,294 @@
+{
+  "baseUrl": "https://gloreaesthetic.ca",
+  "crawledAt": "2026-12-04T05:38:36.443Z",
+  "totalPages": 40,
+  "canonicalPagesCount": 36,
+  "queryVariantPagesCount": 4,
+  "brokenLinksCount": 16,
+  "totalDownloadedAssets": 43,
+  "successfulAssetDownloads": 43,
+  "failedAssetDownloads": 0,
+  "externalAssetReferences": 5,
+  "pagesList": [
+    {
+      "pathname": "/",
+      "slug": "home",
+      "url": "https://gloreaesthetic.ca/",
+      "title": "Best Beauty Salon in Chestermere - Glore Aesthetic",
+      "status": 200
+    },
+    {
+      "pathname": "/about-us/",
+      "slug": "about-us",
+      "url": "https://gloreaesthetic.ca/about-us/",
+      "title": "About Glore Aesthetic | Beauty Care Chestermere",
+      "status": 200
+    },
+    {
+      "pathname": "/skin-treatments/",
+      "slug": "skin-treatments",
+      "url": "https://gloreaesthetic.ca/skin-treatments/",
+      "title": "Facials & Skin Treatments in Chestermere - Glore Aesthetic",
+      "status": 200
+    },
+    {
+      "pathname": "/brow-services/",
+      "slug": "brow-services",
+      "url": "https://gloreaesthetic.ca/brow-services/",
+      "title": "Facials & Skin Treatments in Chestermere - Glore Aesthetic",
+      "status": 200
+    },
+    {
+      "pathname": "/waxing-services/",
+      "slug": "waxing-services",
+      "url": "https://gloreaesthetic.ca/waxing-services/",
+      "title": "Facials & Skin Treatments in Chestermere - Glore Aesthetic",
+      "status": 200
+    },
+    {
+      "pathname": "/gallery/",
+      "slug": "gallery",
+      "url": "https://gloreaesthetic.ca/gallery/",
+      "title": "Beauty Gallery | Glore Aesthetic",
+      "status": 200
+    },
+    {
+      "pathname": "/contact-us/",
+      "slug": "contact-us",
+      "url": "https://gloreaesthetic.ca/contact-us/",
+      "title": "Contact Glore Aesthetic | Beauty Salon Chestermere",
+      "status": 200
+    },
+    {
+      "pathname": "/book-appointment/",
+      "slug": "book-appointment",
+      "url": "https://gloreaesthetic.ca/book-appointment/",
+      "title": "Book Appointment — Glore Aesthetic",
+      "status": 200
+    },
+    {
+      "pathname": "/privacy-policy/",
+      "slug": "privacy-policy",
+      "url": "https://gloreaesthetic.ca/privacy-policy/",
+      "title": "Privacy Policy — Glore Aesthetic",
+      "status": 200
+    },
+    {
+      "pathname": "/terms-conditions/",
+      "slug": "terms-conditions",
+      "url": "https://gloreaesthetic.ca/terms-conditions/",
+      "title": "Terms & Conditions — Glore Aesthetic",
+      "status": 200
+    },
+    {
+      "pathname": "/blog/",
+      "slug": "blog",
+      "url": "https://gloreaesthetic.ca/blog/",
+      "title": "Beauty & Skin Care Tips Chestermere | Glore Blog",
+      "status": 200
+    },
+    {
+      "pathname": "/service/oxygen-facial/",
+      "slug": "service__oxygen-facial",
+      "url": "https://gloreaesthetic.ca/service/oxygen-facial/",
+      "title": "Oxygen Facial Chestermere | Brightening Facial $90",
+      "status": 200
+    },
+    {
+      "pathname": "/service/hydrating-glow-facial/",
+      "slug": "service__hydrating-glow-facial",
+      "url": "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+      "title": "Hydrating Facial Chestermere | Glow Facial Treatment $90",
+      "status": 200
+    },
+    {
+      "pathname": "/service/age-defying-facial/",
+      "slug": "service__age-defying-facial",
+      "url": "https://gloreaesthetic.ca/service/age-defying-facial/",
+      "title": "Anti-Aging Facial Chestermere | Age Defying Facial $90",
+      "status": 200
+    },
+    {
+      "pathname": "/service/radiance-reset-facial/",
+      "slug": "service__radiance-reset-facial",
+      "url": "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+      "title": "Express Facial Chestermere | Radiance Reset Facial $65",
+      "status": 200
+    },
+    {
+      "pathname": "/service/pregnancy-glow-facial/",
+      "slug": "service__pregnancy-glow-facial",
+      "url": "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+      "title": "Pregnancy Facial Chestermere | Pregnancy-Safe Facial $70",
+      "status": 200
+    },
+    {
+      "pathname": "/service/dermaplaning-facial/",
+      "slug": "service__dermaplaning-facial",
+      "url": "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+      "title": "Dermaplaning Facial Chestermere | Smooth Skin Facial $90",
+      "status": 200
+    },
+    {
+      "pathname": "/service/classic-dermaplaning/",
+      "slug": "service__classic-dermaplaning",
+      "url": "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+      "title": "Dermaplaning Chestermere | Classic Dermaplaning $30",
+      "status": 200
+    },
+    {
+      "pathname": "/service/back-facial/",
+      "slug": "service__back-facial",
+      "url": "https://gloreaesthetic.ca/service/back-facial/",
+      "title": "Back Facial Chestermere | Back Skin Treatment $95",
+      "status": 200
+    },
+    {
+      "pathname": "/service/brow-mapping-shaping/",
+      "slug": "service__brow-mapping-shaping",
+      "url": "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+      "title": "Brow Mapping & Shaping Chestermere | $25 Brow Service",
+      "status": 200
+    },
+    {
+      "pathname": "/service/brow-lamination/",
+      "slug": "service__brow-lamination",
+      "url": "https://gloreaesthetic.ca/service/brow-lamination/",
+      "title": "Brow Lamination Chestermere | Brow Lift Treatment $45",
+      "status": 200
+    },
+    {
+      "pathname": "/service/brow-tinting/",
+      "slug": "service__brow-tinting",
+      "url": "https://gloreaesthetic.ca/service/brow-tinting/",
+      "title": "Brow Tinting Chestermere | Professional Eyebrow Tint $25",
+      "status": 200
+    },
+    {
+      "pathname": "/service/brow-trio/",
+      "slug": "service__brow-trio",
+      "url": "https://gloreaesthetic.ca/service/brow-trio/",
+      "title": "Brow Trio Chestermere | Lamination, Tint & Shaping $90",
+      "status": 200
+    },
+    {
+      "pathname": "/service/full-face-wax/",
+      "slug": "service__full-face-wax",
+      "url": "https://gloreaesthetic.ca/service/full-face-wax/",
+      "title": "Face Waxing Chestermere | Full Face Wax $25",
+      "status": 200
+    },
+    {
+      "pathname": "/service/brazilian-wax/",
+      "slug": "service__brazilian-wax",
+      "url": "https://gloreaesthetic.ca/service/brazilian-wax/",
+      "title": "Brazilian Wax Chestermere | Professional Waxing $40",
+      "status": 200
+    },
+    {
+      "pathname": "/service/full-legs/",
+      "slug": "service__full-legs",
+      "url": "https://gloreaesthetic.ca/service/full-legs/",
+      "title": "Leg Waxing Chestermere | Full Leg Waxing $35",
+      "status": 200
+    },
+    {
+      "pathname": "/service/underarms/",
+      "slug": "service__underarms",
+      "url": "https://gloreaesthetic.ca/service/underarms/",
+      "title": "Underarm Waxing Chestermere | Underarm Hair Removal $25",
+      "status": 200
+    },
+    {
+      "pathname": "/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+      "slug": "blog__laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+      "url": "https://gloreaesthetic.ca/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+      "title": "Laser Hair Removal & Tanning Safety | Chestermere",
+      "status": 200
+    },
+    {
+      "pathname": "/blog/how-to-take-care-of-your-skin-before-any-event",
+      "slug": "blog__how-to-take-care-of-your-skin-before-any-event",
+      "url": "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+      "title": "Pre-Event Skincare Timeline | Chestermere Skin Care",
+      "status": 200
+    },
+    {
+      "pathname": "/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+      "slug": "blog__dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+      "url": "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+      "title": "Dehydrated vs Dry Skin: Key Differences & Care | Glore Aesthetic",
+      "status": 200
+    },
+    {
+      "pathname": "/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+      "slug": "blog__factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+      "url": "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+      "title": "Post-Inflammatory Hyperpigmentation After Acne | Glore Aesthetic",
+      "status": 200
+    },
+    {
+      "pathname": "/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+      "slug": "blog__microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+      "url": "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+      "title": "Microneedling vs Chemical Peel for Texture, Pigmentation & Acne Marks | Glore",
+      "status": 200
+    },
+    {
+      "pathname": "/blog/facial-before-a-big-event-how-far-in-advance-should-you-book",
+      "slug": "blog__facial-before-a-big-event-how-far-in-advance-should-you-book",
+      "url": "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book",
+      "title": "Facial Before an Event: When to Book Treatments | Glore Aesthetic",
+      "status": 200
+    },
+    {
+      "pathname": "/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+      "slug": "blog__are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+      "url": "https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+      "title": "Salon Skin Products: Safety, Benefits and What to Check",
+      "status": 200
+    },
+    {
+      "pathname": "/blog/what-is-polynucleotide-treatment-and-its-benefits",
+      "slug": "blog__what-is-polynucleotide-treatment-and-its-benefits",
+      "url": "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits",
+      "title": "Polynucleotide Treatment: Benefits, Uses and Safety Explained",
+      "status": 200
+    },
+    {
+      "pathname": "/blog/why-are-collagen-supplements-popular",
+      "slug": "blog__why-are-collagen-supplements-popular",
+      "url": "https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular",
+      "title": "Collagen Supplements: Benefits and Why They’re Popular",
+      "status": 200
+    },
+    {
+      "pathname": "/skin-treatments/",
+      "slug": "skin-treatments__q_cat-Brow-Services",
+      "url": "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services",
+      "title": "Facials & Skin Treatments in Chestermere - Glore Aesthetic",
+      "status": 200
+    },
+    {
+      "pathname": "/blog/",
+      "slug": "blog__q_cat-Laser-Hair-Removal",
+      "url": "https://gloreaesthetic.ca/blog/?cat=Laser+Hair+Removal",
+      "title": "Beauty & Skin Care Tips Chestermere | Glore Blog",
+      "status": 200
+    },
+    {
+      "pathname": "/blog/",
+      "slug": "blog__q_cat-Skin-Care",
+      "url": "https://gloreaesthetic.ca/blog/?cat=Skin+Care",
+      "title": "Beauty & Skin Care Tips Chestermere | Glore Blog",
+      "status": 200
+    },
+    {
+      "pathname": "/blog/",
+      "slug": "blog__q_cat-Skin-Tips",
+      "url": "https://gloreaesthetic.ca/blog/?cat=Skin+Tips",
+      "title": "Beauty & Skin Care Tips Chestermere | Glore Blog",
+      "status": 200
+    }
+  ]
+}

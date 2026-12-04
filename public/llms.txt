@@ -1,0 +1,41 @@
+# Glore Aesthetic
+
+> Premium skincare & beauty salon in Chestermere, Alberta, Canada.
+
+## About
+Glore Aesthetic is a luxury skincare and beauty salon offering facial treatments, brow services, and waxing in Chestermere, AB.
+
+Location: 214 West Creek Mews, Chestermere, AB T1X1S1
+Phone: (403) 971-3842
+Email: gloreaesthetic@gmail.com
+
+## Services
+- Skin Treatments: Oxygen Facial, Hydrating Glow Facial, Age Defying Facial, Radiance Reset Facial, Pregnancy Glow Facial, Dermaplaning Facial, Classic Dermaplaning, Back Facial
+- Brow Services: Brow Mapping & Shaping, Brow Lamination, Brow Tinting, Brow Trio
+- Waxing: Full Face Wax, Brazilian Wax, Full Legs, Underarms
+
+## Book an Appointment
+https://gloreaesthetic.ca/book-appointment/
+
+## Blog Articles
+- [Facial Before a Big Event: How Far in Advance Should You Book?](https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book)
+- [Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?](https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a)
+- [Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?](https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are)
+- [Factors That Cause Post-Inflammatory Pigmentation on The Skin After Irritation Or Acne](https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o)
+- [How To Take Care Of Your Skin Before Any Event?](https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event)
+- [Laser Hair Removal and Tanning: Why Timing Matters Before and After a Session](https://gloreaesthetic.ca/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session)
+- [Why Are Collagen Supplements Popular?](https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular)
+- [What Is Polynucleotide Treatment and Its Benefits?](https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits)
+- [Are Beauty Salon Products Safe For Skin? Benefits of Skin Treatments That You Must Know](https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know)
+
+## Pages
+- Home: https://gloreaesthetic.ca/
+- About: https://gloreaesthetic.ca/about-us/
+- Services: https://gloreaesthetic.ca/skin-treatments/
+- Brow Services: https://gloreaesthetic.ca/brow-services/
+- Waxing Services: https://gloreaesthetic.ca/waxing-services/
+- Gallery: https://gloreaesthetic.ca/gallery/
+- Contact: https://gloreaesthetic.ca/contact-us/
+- Book Appointment: https://gloreaesthetic.ca/book-appointment/
+- Blog: https://gloreaesthetic.ca/blog/
+- Sitemap: https://gloreaesthetic.ca/sitemap.xml

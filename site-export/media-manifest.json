@@ -1,0 +1,1267 @@
+{
+  "totalInternalAssets": 43,
+  "successfulDownloads": 43,
+  "failedDownloads": 0,
+  "internalAssets": [
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/logo.png",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 1338025,
+      "localPath": "public/assets/images/logo.png",
+      "publicUrl": "/assets/images/logo.png",
+      "types": [
+        "image",
+        "icon"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/about-us/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/gallery/",
+        "https://gloreaesthetic.ca/contact-us/",
+        "https://gloreaesthetic.ca/book-appointment/",
+        "https://gloreaesthetic.ca/privacy-policy/",
+        "https://gloreaesthetic.ca/terms-conditions/",
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/service/oxygen-facial/",
+        "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+        "https://gloreaesthetic.ca/service/age-defying-facial/",
+        "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+        "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+        "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+        "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+        "https://gloreaesthetic.ca/service/back-facial/",
+        "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+        "https://gloreaesthetic.ca/service/brow-lamination/",
+        "https://gloreaesthetic.ca/service/brow-tinting/",
+        "https://gloreaesthetic.ca/service/brow-trio/",
+        "https://gloreaesthetic.ca/service/full-face-wax/",
+        "https://gloreaesthetic.ca/service/brazilian-wax/",
+        "https://gloreaesthetic.ca/service/full-legs/",
+        "https://gloreaesthetic.ca/service/underarms/",
+        "https://gloreaesthetic.ca/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+        "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+        "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+        "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+        "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+        "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book",
+        "https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+        "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits",
+        "https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services",
+        "https://gloreaesthetic.ca/blog/?cat=Laser+Hair+Removal",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Care",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Tips"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 92771,
+      "localPath": "public/assets/images/hero/hero-main.jpg",
+      "publicUrl": "/assets/images/hero/hero-main.jpg",
+      "types": [
+        "image",
+        "og-image",
+        "twitter-image",
+        "jsonld-media"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/about-us/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/gallery/",
+        "https://gloreaesthetic.ca/contact-us/",
+        "https://gloreaesthetic.ca/book-appointment/",
+        "https://gloreaesthetic.ca/privacy-policy/",
+        "https://gloreaesthetic.ca/terms-conditions/",
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/service/oxygen-facial/",
+        "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+        "https://gloreaesthetic.ca/service/age-defying-facial/",
+        "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+        "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+        "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+        "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+        "https://gloreaesthetic.ca/service/back-facial/",
+        "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+        "https://gloreaesthetic.ca/service/brow-lamination/",
+        "https://gloreaesthetic.ca/service/brow-tinting/",
+        "https://gloreaesthetic.ca/service/brow-trio/",
+        "https://gloreaesthetic.ca/service/full-face-wax/",
+        "https://gloreaesthetic.ca/service/brazilian-wax/",
+        "https://gloreaesthetic.ca/service/full-legs/",
+        "https://gloreaesthetic.ca/service/underarms/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services",
+        "https://gloreaesthetic.ca/blog/?cat=Laser+Hair+Removal",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Care",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Tips"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/oxygen-facial.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 410910,
+      "localPath": "public/assets/images/services/oxygen-facial.jpg",
+      "publicUrl": "/assets/images/services/oxygen-facial.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/oxygen-facial/",
+        "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+        "https://gloreaesthetic.ca/service/age-defying-facial/",
+        "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+        "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+        "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+        "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+        "https://gloreaesthetic.ca/service/back-facial/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/brow-mapping.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 194207,
+      "localPath": "public/assets/images/services/brow-mapping.jpg",
+      "publicUrl": "/assets/images/services/brow-mapping.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+        "https://gloreaesthetic.ca/service/brow-lamination/",
+        "https://gloreaesthetic.ca/service/brow-tinting/",
+        "https://gloreaesthetic.ca/service/brow-trio/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/hydrating-facial.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 302856,
+      "localPath": "public/assets/images/services/hydrating-facial.jpg",
+      "publicUrl": "/assets/images/services/hydrating-facial.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/oxygen-facial/",
+        "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+        "https://gloreaesthetic.ca/service/age-defying-facial/",
+        "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+        "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+        "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+        "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+        "https://gloreaesthetic.ca/service/back-facial/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/brow-lamination.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 429205,
+      "localPath": "public/assets/images/services/brow-lamination.jpg",
+      "publicUrl": "/assets/images/services/brow-lamination.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+        "https://gloreaesthetic.ca/service/brow-lamination/",
+        "https://gloreaesthetic.ca/service/brow-tinting/",
+        "https://gloreaesthetic.ca/service/brow-trio/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/hero/philosophy.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 62354,
+      "localPath": "public/assets/images/hero/philosophy.jpg",
+      "publicUrl": "/assets/images/hero/philosophy.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/hero/banner-bg.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 126978,
+      "localPath": "public/assets/images/hero/banner-bg.jpg",
+      "publicUrl": "/assets/images/hero/banner-bg.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/about-us/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/gallery/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/favicon.svg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/svg+xml",
+      "bytes": 281,
+      "localPath": "public/assets/images/favicon.svg",
+      "publicUrl": "/assets/images/favicon.svg",
+      "types": [
+        "icon"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/about-us/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/gallery/",
+        "https://gloreaesthetic.ca/contact-us/",
+        "https://gloreaesthetic.ca/book-appointment/",
+        "https://gloreaesthetic.ca/privacy-policy/",
+        "https://gloreaesthetic.ca/terms-conditions/",
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/service/oxygen-facial/",
+        "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+        "https://gloreaesthetic.ca/service/age-defying-facial/",
+        "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+        "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+        "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+        "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+        "https://gloreaesthetic.ca/service/back-facial/",
+        "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+        "https://gloreaesthetic.ca/service/brow-lamination/",
+        "https://gloreaesthetic.ca/service/brow-tinting/",
+        "https://gloreaesthetic.ca/service/brow-trio/",
+        "https://gloreaesthetic.ca/service/full-face-wax/",
+        "https://gloreaesthetic.ca/service/brazilian-wax/",
+        "https://gloreaesthetic.ca/service/full-legs/",
+        "https://gloreaesthetic.ca/service/underarms/",
+        "https://gloreaesthetic.ca/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+        "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+        "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+        "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+        "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+        "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book",
+        "https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+        "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits",
+        "https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services",
+        "https://gloreaesthetic.ca/blog/?cat=Laser+Hair+Removal",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Care",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Tips"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/css/style.css",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css; charset=utf-8",
+      "bytes": 50316,
+      "localPath": "public/assets/css/style.css",
+      "publicUrl": "/assets/css/style.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/about-us/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/gallery/",
+        "https://gloreaesthetic.ca/contact-us/",
+        "https://gloreaesthetic.ca/book-appointment/",
+        "https://gloreaesthetic.ca/privacy-policy/",
+        "https://gloreaesthetic.ca/terms-conditions/",
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/service/oxygen-facial/",
+        "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+        "https://gloreaesthetic.ca/service/age-defying-facial/",
+        "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+        "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+        "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+        "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+        "https://gloreaesthetic.ca/service/back-facial/",
+        "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+        "https://gloreaesthetic.ca/service/brow-lamination/",
+        "https://gloreaesthetic.ca/service/brow-tinting/",
+        "https://gloreaesthetic.ca/service/brow-trio/",
+        "https://gloreaesthetic.ca/service/full-face-wax/",
+        "https://gloreaesthetic.ca/service/brazilian-wax/",
+        "https://gloreaesthetic.ca/service/full-legs/",
+        "https://gloreaesthetic.ca/service/underarms/",
+        "https://gloreaesthetic.ca/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+        "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+        "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+        "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+        "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+        "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book",
+        "https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+        "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits",
+        "https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services",
+        "https://gloreaesthetic.ca/blog/?cat=Laser+Hair+Removal",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Care",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Tips"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/css/animations.css",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css; charset=utf-8",
+      "bytes": 1028,
+      "localPath": "public/assets/css/animations.css",
+      "publicUrl": "/assets/css/animations.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/about-us/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/gallery/",
+        "https://gloreaesthetic.ca/contact-us/",
+        "https://gloreaesthetic.ca/book-appointment/",
+        "https://gloreaesthetic.ca/privacy-policy/",
+        "https://gloreaesthetic.ca/terms-conditions/",
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/service/oxygen-facial/",
+        "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+        "https://gloreaesthetic.ca/service/age-defying-facial/",
+        "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+        "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+        "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+        "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+        "https://gloreaesthetic.ca/service/back-facial/",
+        "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+        "https://gloreaesthetic.ca/service/brow-lamination/",
+        "https://gloreaesthetic.ca/service/brow-tinting/",
+        "https://gloreaesthetic.ca/service/brow-trio/",
+        "https://gloreaesthetic.ca/service/full-face-wax/",
+        "https://gloreaesthetic.ca/service/brazilian-wax/",
+        "https://gloreaesthetic.ca/service/full-legs/",
+        "https://gloreaesthetic.ca/service/underarms/",
+        "https://gloreaesthetic.ca/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+        "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+        "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+        "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+        "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+        "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book",
+        "https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+        "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits",
+        "https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services",
+        "https://gloreaesthetic.ca/blog/?cat=Laser+Hair+Removal",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Care",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Tips"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/booking-modal/assets/css/booking-modal.css",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css; charset=utf-8",
+      "bytes": 27945,
+      "localPath": "public/booking-modal/assets/css/booking-modal.css",
+      "publicUrl": "/booking-modal/assets/css/booking-modal.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/about-us/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/gallery/",
+        "https://gloreaesthetic.ca/contact-us/",
+        "https://gloreaesthetic.ca/book-appointment/",
+        "https://gloreaesthetic.ca/privacy-policy/",
+        "https://gloreaesthetic.ca/terms-conditions/",
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/service/oxygen-facial/",
+        "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+        "https://gloreaesthetic.ca/service/age-defying-facial/",
+        "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+        "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+        "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+        "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+        "https://gloreaesthetic.ca/service/back-facial/",
+        "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+        "https://gloreaesthetic.ca/service/brow-lamination/",
+        "https://gloreaesthetic.ca/service/brow-tinting/",
+        "https://gloreaesthetic.ca/service/brow-trio/",
+        "https://gloreaesthetic.ca/service/full-face-wax/",
+        "https://gloreaesthetic.ca/service/brazilian-wax/",
+        "https://gloreaesthetic.ca/service/full-legs/",
+        "https://gloreaesthetic.ca/service/underarms/",
+        "https://gloreaesthetic.ca/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+        "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+        "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+        "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+        "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+        "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book",
+        "https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+        "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits",
+        "https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services",
+        "https://gloreaesthetic.ca/blog/?cat=Laser+Hair+Removal",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Care",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Tips"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/booking-modal/assets/js/booking-modal.js",
+      "status": 200,
+      "ok": true,
+      "contentType": "application/javascript; charset=utf-8",
+      "bytes": 54519,
+      "localPath": "public/booking-modal/assets/js/booking-modal.js",
+      "publicUrl": "/booking-modal/assets/js/booking-modal.js",
+      "types": [
+        "script"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/about-us/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/gallery/",
+        "https://gloreaesthetic.ca/contact-us/",
+        "https://gloreaesthetic.ca/book-appointment/",
+        "https://gloreaesthetic.ca/privacy-policy/",
+        "https://gloreaesthetic.ca/terms-conditions/",
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/service/oxygen-facial/",
+        "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+        "https://gloreaesthetic.ca/service/age-defying-facial/",
+        "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+        "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+        "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+        "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+        "https://gloreaesthetic.ca/service/back-facial/",
+        "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+        "https://gloreaesthetic.ca/service/brow-lamination/",
+        "https://gloreaesthetic.ca/service/brow-tinting/",
+        "https://gloreaesthetic.ca/service/brow-trio/",
+        "https://gloreaesthetic.ca/service/full-face-wax/",
+        "https://gloreaesthetic.ca/service/brazilian-wax/",
+        "https://gloreaesthetic.ca/service/full-legs/",
+        "https://gloreaesthetic.ca/service/underarms/",
+        "https://gloreaesthetic.ca/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+        "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+        "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+        "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+        "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+        "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book",
+        "https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+        "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits",
+        "https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services",
+        "https://gloreaesthetic.ca/blog/?cat=Laser+Hair+Removal",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Care",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Tips"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/js/main.js",
+      "status": 200,
+      "ok": true,
+      "contentType": "application/javascript; charset=utf-8",
+      "bytes": 8209,
+      "localPath": "public/assets/js/main.js",
+      "publicUrl": "/assets/js/main.js",
+      "types": [
+        "script"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/about-us/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/gallery/",
+        "https://gloreaesthetic.ca/contact-us/",
+        "https://gloreaesthetic.ca/book-appointment/",
+        "https://gloreaesthetic.ca/service/oxygen-facial/",
+        "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+        "https://gloreaesthetic.ca/service/age-defying-facial/",
+        "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+        "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+        "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+        "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+        "https://gloreaesthetic.ca/service/back-facial/",
+        "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+        "https://gloreaesthetic.ca/service/brow-lamination/",
+        "https://gloreaesthetic.ca/service/brow-tinting/",
+        "https://gloreaesthetic.ca/service/brow-trio/",
+        "https://gloreaesthetic.ca/service/full-face-wax/",
+        "https://gloreaesthetic.ca/service/brazilian-wax/",
+        "https://gloreaesthetic.ca/service/full-legs/",
+        "https://gloreaesthetic.ca/service/underarms/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/hero/about-story.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 276409,
+      "localPath": "public/assets/images/hero/about-story.jpg",
+      "publicUrl": "/assets/images/hero/about-story.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/about-us/"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/brow-tinting.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 112507,
+      "localPath": "public/assets/images/services/brow-tinting.jpg",
+      "publicUrl": "/assets/images/services/brow-tinting.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+        "https://gloreaesthetic.ca/service/brow-lamination/",
+        "https://gloreaesthetic.ca/service/brow-tinting/",
+        "https://gloreaesthetic.ca/service/brow-trio/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/brow-trio.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 126954,
+      "localPath": "public/assets/images/services/brow-trio.jpg",
+      "publicUrl": "/assets/images/services/brow-trio.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+        "https://gloreaesthetic.ca/service/brow-lamination/",
+        "https://gloreaesthetic.ca/service/brow-tinting/",
+        "https://gloreaesthetic.ca/service/brow-trio/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/age-defying.png",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 680268,
+      "localPath": "public/assets/images/services/age-defying.png",
+      "publicUrl": "/assets/images/services/age-defying.png",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/oxygen-facial/",
+        "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+        "https://gloreaesthetic.ca/service/age-defying-facial/",
+        "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+        "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+        "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+        "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+        "https://gloreaesthetic.ca/service/back-facial/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/radiance-reset.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 310740,
+      "localPath": "public/assets/images/services/radiance-reset.jpg",
+      "publicUrl": "/assets/images/services/radiance-reset.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/oxygen-facial/",
+        "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+        "https://gloreaesthetic.ca/service/age-defying-facial/",
+        "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/pregnancy-glow.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 319215,
+      "localPath": "public/assets/images/services/pregnancy-glow.jpg",
+      "publicUrl": "/assets/images/services/pregnancy-glow.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/dermaplaning-facial.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 258031,
+      "localPath": "public/assets/images/services/dermaplaning-facial.jpg",
+      "publicUrl": "/assets/images/services/dermaplaning-facial.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/classic-dermaplaning.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 311597,
+      "localPath": "public/assets/images/services/classic-dermaplaning.jpg",
+      "publicUrl": "/assets/images/services/classic-dermaplaning.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/back-facial.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 366594,
+      "localPath": "public/assets/images/services/back-facial.jpg",
+      "publicUrl": "/assets/images/services/back-facial.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/back-facial/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/full-face-wax.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 107612,
+      "localPath": "public/assets/images/services/full-face-wax.jpg",
+      "publicUrl": "/assets/images/services/full-face-wax.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/full-face-wax/",
+        "https://gloreaesthetic.ca/service/brazilian-wax/",
+        "https://gloreaesthetic.ca/service/full-legs/",
+        "https://gloreaesthetic.ca/service/underarms/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/brazilian-wax.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 133446,
+      "localPath": "public/assets/images/services/brazilian-wax.jpg",
+      "publicUrl": "/assets/images/services/brazilian-wax.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/full-face-wax/",
+        "https://gloreaesthetic.ca/service/brazilian-wax/",
+        "https://gloreaesthetic.ca/service/full-legs/",
+        "https://gloreaesthetic.ca/service/underarms/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/full-legs-wax.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 94673,
+      "localPath": "public/assets/images/services/full-legs-wax.jpg",
+      "publicUrl": "/assets/images/services/full-legs-wax.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/full-face-wax/",
+        "https://gloreaesthetic.ca/service/brazilian-wax/",
+        "https://gloreaesthetic.ca/service/full-legs/",
+        "https://gloreaesthetic.ca/service/underarms/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/services/underarms-wax.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 93338,
+      "localPath": "public/assets/images/services/underarms-wax.jpg",
+      "publicUrl": "/assets/images/services/underarms-wax.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/service/full-face-wax/",
+        "https://gloreaesthetic.ca/service/brazilian-wax/",
+        "https://gloreaesthetic.ca/service/full-legs/",
+        "https://gloreaesthetic.ca/service/underarms/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/gallery/gallery-1.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 168401,
+      "localPath": "public/assets/images/gallery/gallery-1.jpg",
+      "publicUrl": "/assets/images/gallery/gallery-1.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/gallery/"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/gallery/gallery-2.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 184800,
+      "localPath": "public/assets/images/gallery/gallery-2.jpg",
+      "publicUrl": "/assets/images/gallery/gallery-2.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/gallery/"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/gallery/gallery-3.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 175905,
+      "localPath": "public/assets/images/gallery/gallery-3.jpg",
+      "publicUrl": "/assets/images/gallery/gallery-3.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/gallery/"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/gallery/gallery-4.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 310740,
+      "localPath": "public/assets/images/gallery/gallery-4.jpg",
+      "publicUrl": "/assets/images/gallery/gallery-4.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/gallery/"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/gallery/gallery-5.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 168401,
+      "localPath": "public/assets/images/gallery/gallery-5.jpg",
+      "publicUrl": "/assets/images/gallery/gallery-5.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/gallery/"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/images/gallery/gallery-6.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 175905,
+      "localPath": "public/assets/images/gallery/gallery-6.jpg",
+      "publicUrl": "/assets/images/gallery/gallery-6.jpg",
+      "types": [
+        "image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/gallery/"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/uploads/blog/6ef35dba-f567-4dcd-8bf2-818d1c2f39b3.png",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 1574346,
+      "localPath": "public/assets/uploads/blog/6ef35dba-f567-4dcd-8bf2-818d1c2f39b3.png",
+      "publicUrl": "/assets/uploads/blog/6ef35dba-f567-4dcd-8bf2-818d1c2f39b3.png",
+      "types": [
+        "image",
+        "og-image",
+        "twitter-image",
+        "jsonld-media"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+        "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+        "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+        "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+        "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+        "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book",
+        "https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+        "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits",
+        "https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/uploads/blog/4ee70db4-e97b-4869-a5c6-02b0bb0704e8.png",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 1657686,
+      "localPath": "public/assets/uploads/blog/4ee70db4-e97b-4869-a5c6-02b0bb0704e8.png",
+      "publicUrl": "/assets/uploads/blog/4ee70db4-e97b-4869-a5c6-02b0bb0704e8.png",
+      "types": [
+        "image",
+        "og-image",
+        "twitter-image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+        "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+        "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+        "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+        "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+        "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book",
+        "https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+        "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits",
+        "https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/uploads/blog/0123b4d5-d987-4a24-ae7f-ed3226507fd9.png",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 1775735,
+      "localPath": "public/assets/uploads/blog/0123b4d5-d987-4a24-ae7f-ed3226507fd9.png",
+      "publicUrl": "/assets/uploads/blog/0123b4d5-d987-4a24-ae7f-ed3226507fd9.png",
+      "types": [
+        "image",
+        "og-image",
+        "twitter-image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+        "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+        "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+        "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+        "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/uploads/blog/c2898589-0001-4b86-86f9-243ab9af1896.png",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 1959378,
+      "localPath": "public/assets/uploads/blog/c2898589-0001-4b86-86f9-243ab9af1896.png",
+      "publicUrl": "/assets/uploads/blog/c2898589-0001-4b86-86f9-243ab9af1896.png",
+      "types": [
+        "image",
+        "og-image",
+        "twitter-image"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+        "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Care"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/uploads/blog/9b4e5197-d487-40fe-9a38-61422e66e459.png",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 1737432,
+      "localPath": "public/assets/uploads/blog/9b4e5197-d487-40fe-9a38-61422e66e459.png",
+      "publicUrl": "/assets/uploads/blog/9b4e5197-d487-40fe-9a38-61422e66e459.png",
+      "types": [
+        "image",
+        "og-image",
+        "twitter-image",
+        "jsonld-media"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+        "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+        "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+        "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/uploads/blog/2317f0be-b852-4ed3-93a8-927594db9a50.png",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/png",
+      "bytes": 1711616,
+      "localPath": "public/assets/uploads/blog/2317f0be-b852-4ed3-93a8-927594db9a50.png",
+      "publicUrl": "/assets/uploads/blog/2317f0be-b852-4ed3-93a8-927594db9a50.png",
+      "types": [
+        "image",
+        "og-image",
+        "twitter-image",
+        "jsonld-media"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+        "https://gloreaesthetic.ca/blog/?cat=Laser+Hair+Removal"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/uploads/blog/oxygen-facial-blog.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 111546,
+      "localPath": "public/assets/uploads/blog/oxygen-facial-blog.jpg",
+      "publicUrl": "/assets/uploads/blog/oxygen-facial-blog.jpg",
+      "types": [
+        "image",
+        "og-image",
+        "twitter-image",
+        "jsonld-media"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+        "https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Tips"
+      ]
+    },
+    {
+      "url": "https://gloreaesthetic.ca/assets/css/blog.css",
+      "status": 200,
+      "ok": true,
+      "contentType": "text/css; charset=utf-8",
+      "bytes": 19548,
+      "localPath": "public/assets/css/blog.css",
+      "publicUrl": "/assets/css/blog.css",
+      "types": [
+        "stylesheet"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+        "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+        "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+        "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+        "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+        "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book",
+        "https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+        "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits",
+        "https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular",
+        "https://gloreaesthetic.ca/blog/?cat=Laser+Hair+Removal",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Care",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Tips"
+      ]
+    },
+    {
+      "url": "https://img.magnific.com/free-photo/inscription-collagen-wooden-cubes-with-leaves-pills_185193-162479.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 22705,
+      "localPath": "public/external/img.magnific.com/free-photo/inscription-collagen-wooden-cubes-with-leaves-pills_185193-162479.jpg",
+      "publicUrl": "/external/img.magnific.com/free-photo/inscription-collagen-wooden-cubes-with-leaves-pills_185193-162479.jpg",
+      "types": [
+        "image",
+        "og-image",
+        "twitter-image",
+        "jsonld-media"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+        "https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Tips"
+      ]
+    },
+    {
+      "url": "https://img.magnific.com/free-photo/close-up-woman-lip-filler-procedure_23-2149315541.jpg",
+      "status": 200,
+      "ok": true,
+      "contentType": "image/jpeg",
+      "bytes": 49156,
+      "localPath": "public/external/img.magnific.com/free-photo/close-up-woman-lip-filler-procedure_23-2149315541.jpg",
+      "publicUrl": "/external/img.magnific.com/free-photo/close-up-woman-lip-filler-procedure_23-2149315541.jpg",
+      "types": [
+        "image",
+        "og-image",
+        "twitter-image",
+        "jsonld-media"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+        "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Care"
+      ]
+    }
+  ],
+  "externalAssets": [
+    {
+      "url": "https://unpkg.com/@phosphor-icons/web",
+      "types": [
+        "script"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/about-us/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/gallery/",
+        "https://gloreaesthetic.ca/contact-us/",
+        "https://gloreaesthetic.ca/book-appointment/",
+        "https://gloreaesthetic.ca/privacy-policy/",
+        "https://gloreaesthetic.ca/terms-conditions/",
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/service/oxygen-facial/",
+        "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+        "https://gloreaesthetic.ca/service/age-defying-facial/",
+        "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+        "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+        "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+        "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+        "https://gloreaesthetic.ca/service/back-facial/",
+        "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+        "https://gloreaesthetic.ca/service/brow-lamination/",
+        "https://gloreaesthetic.ca/service/brow-tinting/",
+        "https://gloreaesthetic.ca/service/brow-trio/",
+        "https://gloreaesthetic.ca/service/full-face-wax/",
+        "https://gloreaesthetic.ca/service/brazilian-wax/",
+        "https://gloreaesthetic.ca/service/full-legs/",
+        "https://gloreaesthetic.ca/service/underarms/",
+        "https://gloreaesthetic.ca/blog/laser-hair-removal-and-tanning-why-timing-matters-before-and-after-a-session",
+        "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+        "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+        "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+        "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+        "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book",
+        "https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+        "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits",
+        "https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services",
+        "https://gloreaesthetic.ca/blog/?cat=Laser+Hair+Removal",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Care",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Tips"
+      ]
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-8EPC4FTGNH",
+      "types": [
+        "script"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/",
+        "https://gloreaesthetic.ca/about-us/",
+        "https://gloreaesthetic.ca/skin-treatments/",
+        "https://gloreaesthetic.ca/brow-services/",
+        "https://gloreaesthetic.ca/waxing-services/",
+        "https://gloreaesthetic.ca/gallery/",
+        "https://gloreaesthetic.ca/contact-us/",
+        "https://gloreaesthetic.ca/book-appointment/",
+        "https://gloreaesthetic.ca/privacy-policy/",
+        "https://gloreaesthetic.ca/terms-conditions/",
+        "https://gloreaesthetic.ca/service/oxygen-facial/",
+        "https://gloreaesthetic.ca/service/hydrating-glow-facial/",
+        "https://gloreaesthetic.ca/service/age-defying-facial/",
+        "https://gloreaesthetic.ca/service/radiance-reset-facial/",
+        "https://gloreaesthetic.ca/service/pregnancy-glow-facial/",
+        "https://gloreaesthetic.ca/service/dermaplaning-facial/",
+        "https://gloreaesthetic.ca/service/classic-dermaplaning/",
+        "https://gloreaesthetic.ca/service/back-facial/",
+        "https://gloreaesthetic.ca/service/brow-mapping-shaping/",
+        "https://gloreaesthetic.ca/service/brow-lamination/",
+        "https://gloreaesthetic.ca/service/brow-tinting/",
+        "https://gloreaesthetic.ca/service/brow-trio/",
+        "https://gloreaesthetic.ca/service/full-face-wax/",
+        "https://gloreaesthetic.ca/service/brazilian-wax/",
+        "https://gloreaesthetic.ca/service/full-legs/",
+        "https://gloreaesthetic.ca/service/underarms/",
+        "https://gloreaesthetic.ca/skin-treatments/?cat=Brow+Services"
+      ]
+    },
+    {
+      "url": "https://img.magnific.com/free-photo/inscription-collagen-wooden-cubes-with-leaves-pills_185193-162479.jpg",
+      "types": [
+        "image",
+        "og-image",
+        "twitter-image",
+        "jsonld-media"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/blog/are-beauty-salon-products-safe-for-skin-benefits-of-skin-treatments-that-you-must-know",
+        "https://gloreaesthetic.ca/blog/why-are-collagen-supplements-popular",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Tips"
+      ]
+    },
+    {
+      "url": "https://img.magnific.com/free-photo/close-up-woman-lip-filler-procedure_23-2149315541.jpg",
+      "types": [
+        "image",
+        "og-image",
+        "twitter-image",
+        "jsonld-media"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/blog/",
+        "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+        "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits",
+        "https://gloreaesthetic.ca/blog/?cat=Skin+Care"
+      ]
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Manrope:wght@300;400;500;600;700;800&display=swap",
+      "types": [
+        "css-url"
+      ],
+      "referencedOn": [
+        "https://gloreaesthetic.ca/assets/css/style.css"
+      ]
+    }
+  ]
+}

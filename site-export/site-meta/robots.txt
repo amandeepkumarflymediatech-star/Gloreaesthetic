@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /ajax/
+Disallow: /database/
+Disallow: /includes/
+Disallow: /config/
+Disallow: /vendor/
+
+Allow: /blog/
+Allow: /sitemap.xml
+Allow: /llms.txt
+
+Sitemap: https://gloreaesthetic.ca/sitemap.xml

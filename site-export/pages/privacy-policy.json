@@ -1,0 +1,426 @@
+{
+  "url": "https://gloreaesthetic.ca/privacy-policy/",
+  "finalUrl": "https://gloreaesthetic.ca/privacy-policy/",
+  "pathname": "/privacy-policy/",
+  "slug": "privacy-policy",
+  "status": 200,
+  "seo": {
+    "title": "Privacy Policy — Glore Aesthetic",
+    "description": "Learn how Glore Aesthetic collects, uses, and protects personal information.",
+    "keywords": "",
+    "robots": "index, follow",
+    "canonical": "https://gloreaesthetic.ca/privacy-policy/",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Glore Aesthetic",
+      "og:title": "Privacy Policy — Glore Aesthetic",
+      "og:description": "Learn how Glore Aesthetic collects, uses, and protects personal information.",
+      "og:image": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Privacy Policy — Glore Aesthetic",
+      "twitter:description": "Learn how Glore Aesthetic collects, uses, and protects personal information.",
+      "twitter:image": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/assets/images/favicon.svg",
+        "type": "image/svg+xml",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "icon",
+        "href": "/assets/images/logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "alternates": [],
+    "stylesheets": [
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/style.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/animations.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "otherMeta": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "UTF-8",
+        "content": ""
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Learn how Glore Aesthetic collects, uses, and protects personal information."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      }
+    ],
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/assets/images/favicon.svg",
+        "type": "image/svg+xml",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "icon",
+        "href": "/assets/images/logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "canonical",
+        "href": "https://gloreaesthetic.ca/privacy-policy/",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/style.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/animations.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Glore Aesthetic",
+        "url": "https://gloreaesthetic.ca",
+        "telephone": "+14039713842",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "214 West Creek Mews",
+          "addressLocality": "Chestermere",
+          "addressRegion": "AB",
+          "postalCode": "T1X1S1",
+          "addressCountry": "CA"
+        },
+        "image": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg",
+        "description": "Learn how Glore Aesthetic collects, uses, and protects personal information."
+      }
+    ]
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Privacy Policy"
+    },
+    {
+      "level": 2,
+      "text": "Information We Collect"
+    },
+    {
+      "level": 2,
+      "text": "How We Use Your Information"
+    },
+    {
+      "level": 2,
+      "text": "Sharing of Information"
+    },
+    {
+      "level": 2,
+      "text": "Cookies and Website Tools"
+    },
+    {
+      "level": 2,
+      "text": "Data Retention and Security"
+    },
+    {
+      "level": 2,
+      "text": "Your Choices"
+    },
+    {
+      "level": 2,
+      "text": "Contact Us"
+    },
+    {
+      "level": 4,
+      "text": "Quick Links"
+    },
+    {
+      "level": 4,
+      "text": "Services"
+    },
+    {
+      "level": 4,
+      "text": "Contact Us"
+    },
+    {
+      "level": 3,
+      "text": "Booking Confirmed!"
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "tag": "div",
+      "id": null,
+      "className": "container legal-content",
+      "headings": [
+        {
+          "level": 2,
+          "text": "Information We Collect"
+        },
+        {
+          "level": 2,
+          "text": "How We Use Your Information"
+        },
+        {
+          "level": 2,
+          "text": "Sharing of Information"
+        },
+        {
+          "level": 2,
+          "text": "Cookies and Website Tools"
+        },
+        {
+          "level": 2,
+          "text": "Data Retention and Security"
+        },
+        {
+          "level": 2,
+          "text": "Your Choices"
+        },
+        {
+          "level": 2,
+          "text": "Contact Us"
+        }
+      ],
+      "text": "Glore Aesthetic respects your privacy. This Privacy Policy explains what information we may collect when you use our website, how we use it, and the choices available to you. Information We Collect We may collect information that you provide when you contact us, request an appointment, or communicate with our team. This may include your name, email address, phone number, appointment details, and any message or notes you choose to send. We may also receive limited technical information, such as your browser type, device, and general website usage information, to help us maintain and improve the website. How We Use Your Information We use information we collect to: Respond to questions and customer service requests. Schedule, confirm, and manage appointments. Provide and improve our services and website. Send service-related updates when needed. Help protect the security and integrity of our website. Sharing of Information We do not sell or rent your personal information. We may share information with service providers who help us operate the website, process communications, or provide appointment-related services, and only as reasonably necessary for those purposes. We may also disclose information when required by law, to protect our rights, or to help prevent fraud or misuse of the website. Cookies and Website Tools Our website may use essential cookies or similar technologies to support site functionality, security, and session management. Third-party services used by the website may also process limited technical information according to their own privacy policies. Data Retention and Security We retain information only for as long as reasonably needed for the purposes described in this policy, to provide services, or to meet legal and business requirements. We use reasonable safeguards to protect personal information, but no online transmission or storage system can be guaranteed to be completely secure. Your Choices You may contact us to ask about the personal information we hold about you, request a correction, or ask us to stop using your information for optional communications. Some information may need to be retained where required for legal, security, or transaction purposes. Contact Us If you have questions about this Privacy Policy or how your information is handled, please contact us at gloreaesthetic@gmail.com or call (403) 971-3842. Last updated: December 4, 2026",
+      "images": [],
+      "links": [
+        {
+          "text": "gloreaesthetic@gmail.com",
+          "href": "mailto:gloreaesthetic@gmail.com"
+        },
+        {
+          "text": "(403) 971-3842",
+          "href": "tel:+14039713842"
+        }
+      ]
+    }
+  ],
+  "forms": [],
+  "media": [
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/images/logo.png",
+      "localPublicPath": "/assets/images/logo.png",
+      "alt": "Glore Aesthetic",
+      "title": null,
+      "width": null,
+      "height": null
+    }
+  ],
+  "internalLinks": [
+    {
+      "text": "GLORE AESTHETIC",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Blog",
+      "href": "/blog/",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Skin Treatments",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "/privacy-policy/",
+      "resolvedUrl": "https://gloreaesthetic.ca/privacy-policy/"
+    },
+    {
+      "text": "Terms & Conditions",
+      "href": "/terms-conditions/",
+      "resolvedUrl": "https://gloreaesthetic.ca/terms-conditions/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "text": "",
+      "href": "https://www.instagram.com/gloreaesthetic",
+      "resolvedUrl": "https://www.instagram.com/gloreaesthetic"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/gloreaesthetic333",
+      "resolvedUrl": "https://www.facebook.com/gloreaesthetic333"
+    },
+    {
+      "text": "",
+      "href": "https://www.instagram.com/gloreaesthetic",
+      "resolvedUrl": "https://www.instagram.com/gloreaesthetic"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/gloreaesthetic333",
+      "resolvedUrl": "https://www.facebook.com/gloreaesthetic333"
+    },
+    {
+      "text": "Flymedia Technology",
+      "href": "https://flymediatech.com/",
+      "resolvedUrl": "https://flymediatech.com/"
+    }
+  ],
+  "contentMarkdown": "Glore Aesthetic respects your privacy. This Privacy Policy explains what information we may collect when you use our website, how we use it, and the choices available to you.\n\n## Information We Collect\n\nWe may collect information that you provide when you contact us, request an appointment, or communicate with our team. This may include your name, email address, phone number, appointment details, and any message or notes you choose to send.\n\nWe may also receive limited technical information, such as your browser type, device, and general website usage information, to help us maintain and improve the website.\n\n## How We Use Your Information\n\nWe use information we collect to:\n\n*   Respond to questions and customer service requests.\n*   Schedule, confirm, and manage appointments.\n*   Provide and improve our services and website.\n*   Send service-related updates when needed.\n*   Help protect the security and integrity of our website.\n\n## Sharing of Information\n\nWe do not sell or rent your personal information. We may share information with service providers who help us operate the website, process communications, or provide appointment-related services, and only as reasonably necessary for those purposes.\n\nWe may also disclose information when required by law, to protect our rights, or to help prevent fraud or misuse of the website.\n\n## Cookies and Website Tools\n\nOur website may use essential cookies or similar technologies to support site functionality, security, and session management. Third-party services used by the website may also process limited technical information according to their own privacy policies.\n\n## Data Retention and Security\n\nWe retain information only for as long as reasonably needed for the purposes described in this policy, to provide services, or to meet legal and business requirements. We use reasonable safeguards to protect personal information, but no online transmission or storage system can be guaranteed to be completely secure.\n\n## Your Choices\n\nYou may contact us to ask about the personal information we hold about you, request a correction, or ask us to stop using your information for optional communications. Some information may need to be retained where required for legal, security, or transaction purposes.\n\n## Contact Us\n\nIf you have questions about this Privacy Policy or how your information is handled, please contact us at [gloreaesthetic@gmail.com](mailto:gloreaesthetic@gmail.com) or call [(403) 971-3842](tel:+14039713842).\n\nLast updated: December 4, 2026",
+  "contentHtml": "<div class=\"container legal-content\">\n        <p class=\"legal-intro\">Glore Aesthetic respects your privacy. This Privacy Policy explains what information we may collect when you use our website, how we use it, and the choices available to you.</p>\n\n        <section class=\"legal-section\">\n            <h2>Information We Collect</h2>\n            <p>We may collect information that you provide when you contact us, request an appointment, or communicate with our team. This may include your name, email address, phone number, appointment details, and any message or notes you choose to send.</p>\n            <p>We may also receive limited technical information, such as your browser type, device, and general website usage information, to help us maintain and improve the website.</p>\n        </section>\n\n        <section class=\"legal-section\">\n            <h2>How We Use Your Information</h2>\n            <p>We use information we collect to:</p>\n            <ul>\n                <li>Respond to questions and customer service requests.</li>\n                <li>Schedule, confirm, and manage appointments.</li>\n                <li>Provide and improve our services and website.</li>\n                <li>Send service-related updates when needed.</li>\n                <li>Help protect the security and integrity of our website.</li>\n            </ul>\n        </section>\n\n        <section class=\"legal-section\">\n            <h2>Sharing of Information</h2>\n            <p>We do not sell or rent your personal information. We may share information with service providers who help us operate the website, process communications, or provide appointment-related services, and only as reasonably necessary for those purposes.</p>\n            <p>We may also disclose information when required by law, to protect our rights, or to help prevent fraud or misuse of the website.</p>\n        </section>\n\n        <section class=\"legal-section\">\n            <h2>Cookies and Website Tools</h2>\n            <p>Our website may use essential cookies or similar technologies to support site functionality, security, and session management. Third-party services used by the website may also process limited technical information according to their own privacy policies.</p>\n        </section>\n\n        <section class=\"legal-section\">\n            <h2>Data Retention and Security</h2>\n            <p>We retain information only for as long as reasonably needed for the purposes described in this policy, to provide services, or to meet legal and business requirements. We use reasonable safeguards to protect personal information, but no online transmission or storage system can be guaranteed to be completely secure.</p>\n        </section>\n\n        <section class=\"legal-section\">\n            <h2>Your Choices</h2>\n            <p>You may contact us to ask about the personal information we hold about you, request a correction, or ask us to stop using your information for optional communications. Some information may need to be retained where required for legal, security, or transaction purposes.</p>\n        </section>\n\n        <section class=\"legal-section\">\n            <h2>Contact Us</h2>\n            <p>If you have questions about this Privacy Policy or how your information is handled, please contact us at <a href=\"mailto:gloreaesthetic@gmail.com\">gloreaesthetic@gmail.com</a> or call <a href=\"tel:+14039713842\">(403) 971-3842</a>.</p>\n            <p class=\"legal-updated\">Last updated: December 4, 2026</p>\n        </section>\n    </div>"
+}

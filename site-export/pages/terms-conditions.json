@@ -1,0 +1,439 @@
+{
+  "url": "https://gloreaesthetic.ca/terms-conditions/",
+  "finalUrl": "https://gloreaesthetic.ca/terms-conditions/",
+  "pathname": "/terms-conditions/",
+  "slug": "terms-conditions",
+  "status": 200,
+  "seo": {
+    "title": "Terms & Conditions — Glore Aesthetic",
+    "description": "Read the terms and conditions for using the Glore Aesthetic website and services.",
+    "keywords": "",
+    "robots": "index, follow",
+    "canonical": "https://gloreaesthetic.ca/terms-conditions/",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Glore Aesthetic",
+      "og:title": "Terms & Conditions — Glore Aesthetic",
+      "og:description": "Read the terms and conditions for using the Glore Aesthetic website and services.",
+      "og:image": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Terms & Conditions — Glore Aesthetic",
+      "twitter:description": "Read the terms and conditions for using the Glore Aesthetic website and services.",
+      "twitter:image": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/assets/images/favicon.svg",
+        "type": "image/svg+xml",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "icon",
+        "href": "/assets/images/logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "alternates": [],
+    "stylesheets": [
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/style.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/animations.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "otherMeta": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "UTF-8",
+        "content": ""
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Read the terms and conditions for using the Glore Aesthetic website and services."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      }
+    ],
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/assets/images/favicon.svg",
+        "type": "image/svg+xml",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "icon",
+        "href": "/assets/images/logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "canonical",
+        "href": "https://gloreaesthetic.ca/terms-conditions/",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/style.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/animations.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Glore Aesthetic",
+        "url": "https://gloreaesthetic.ca",
+        "telephone": "+14039713842",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "214 West Creek Mews",
+          "addressLocality": "Chestermere",
+          "addressRegion": "AB",
+          "postalCode": "T1X1S1",
+          "addressCountry": "CA"
+        },
+        "image": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg",
+        "description": "Read the terms and conditions for using the Glore Aesthetic website and services."
+      }
+    ]
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Terms & Conditions"
+    },
+    {
+      "level": 2,
+      "text": "Website Use"
+    },
+    {
+      "level": 2,
+      "text": "Appointments and Services"
+    },
+    {
+      "level": 2,
+      "text": "Health and Treatment Information"
+    },
+    {
+      "level": 2,
+      "text": "Prices and Payments"
+    },
+    {
+      "level": 2,
+      "text": "Intellectual Property"
+    },
+    {
+      "level": 2,
+      "text": "Disclaimer and Limitation of Liability"
+    },
+    {
+      "level": 2,
+      "text": "Third-Party Links"
+    },
+    {
+      "level": 2,
+      "text": "Changes to These Terms"
+    },
+    {
+      "level": 4,
+      "text": "Quick Links"
+    },
+    {
+      "level": 4,
+      "text": "Services"
+    },
+    {
+      "level": 4,
+      "text": "Contact Us"
+    },
+    {
+      "level": 3,
+      "text": "Booking Confirmed!"
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "tag": "div",
+      "id": null,
+      "className": "container legal-content",
+      "headings": [
+        {
+          "level": 2,
+          "text": "Website Use"
+        },
+        {
+          "level": 2,
+          "text": "Appointments and Services"
+        },
+        {
+          "level": 2,
+          "text": "Health and Treatment Information"
+        },
+        {
+          "level": 2,
+          "text": "Prices and Payments"
+        },
+        {
+          "level": 2,
+          "text": "Intellectual Property"
+        },
+        {
+          "level": 2,
+          "text": "Disclaimer and Limitation of Liability"
+        },
+        {
+          "level": 2,
+          "text": "Third-Party Links"
+        },
+        {
+          "level": 2,
+          "text": "Changes to These Terms"
+        }
+      ],
+      "text": "These Terms & Conditions apply to your use of the Glore Aesthetic website and your interactions with our business. By using this website or requesting an appointment, you agree to these terms. Website Use You agree to use this website lawfully and respectfully. You must not use the website to interfere with its operation, attempt unauthorized access, submit harmful or misleading content, or violate another person’s rights. Website content is provided for general information and may be updated or changed without notice. Appointments and Services Appointment requests submitted through the website are requests and are not final until confirmed by Glore Aesthetic. Service availability, pricing, duration, and suitability may vary and will be confirmed by our team. Please provide accurate contact information and arrive on time for confirmed appointments. If you need to change or cancel an appointment, contact us as early as possible so we can assist you. Health and Treatment Information Information on this website is not medical advice and does not replace a consultation with a qualified healthcare professional. Before a treatment, please tell our team about relevant allergies, sensitivities, medical conditions, medications, pregnancy, or previous reactions. We may recommend postponing or declining a service when it may not be appropriate or safe. Results vary from person to person and cannot be guaranteed. Prices and Payments Prices and promotions displayed on the website may change without notice. The price applicable to a service will be confirmed at the time of booking or before the service is provided. Any applicable cancellation, deposit, or payment terms will be communicated by our team. Intellectual Property Unless otherwise stated, the text, branding, images, design, and other content on this website belong to or are licensed to Glore Aesthetic. You may view the website for personal, non-commercial use, but you may not copy, modify, publish, or distribute its content without permission. Disclaimer and Limitation of Liability We make reasonable efforts to keep the website accurate and available, but we do not promise that it will always be complete, uninterrupted, or error-free. To the extent permitted by law, Glore Aesthetic is not responsible for losses arising from your use of the website, reliance on its content, or inability to access it. Third-Party Links The website may include links to third-party websites or social media platforms. These links are provided for convenience, and Glore Aesthetic is not responsible for the content, availability, or privacy practices of third-party websites. Changes to These Terms We may update these Terms & Conditions from time to time. Changes will be posted on this page with an updated date. Your continued use of the website after changes are posted means you accept the updated terms. Questions about these terms can be sent to gloreaesthetic@gmail.com or directed to our Contact page. Last updated: December 4, 2026",
+      "images": [],
+      "links": [
+        {
+          "text": "gloreaesthetic@gmail.com",
+          "href": "mailto:gloreaesthetic@gmail.com"
+        },
+        {
+          "text": "our Contact page",
+          "href": "/contact-us/"
+        }
+      ]
+    }
+  ],
+  "forms": [],
+  "media": [
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/images/logo.png",
+      "localPublicPath": "/assets/images/logo.png",
+      "alt": "Glore Aesthetic",
+      "title": null,
+      "width": null,
+      "height": null
+    }
+  ],
+  "internalLinks": [
+    {
+      "text": "GLORE AESTHETIC",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Blog",
+      "href": "/blog/",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "our Contact page",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Skin Treatments",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "/privacy-policy/",
+      "resolvedUrl": "https://gloreaesthetic.ca/privacy-policy/"
+    },
+    {
+      "text": "Terms & Conditions",
+      "href": "/terms-conditions/",
+      "resolvedUrl": "https://gloreaesthetic.ca/terms-conditions/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "text": "",
+      "href": "https://www.instagram.com/gloreaesthetic",
+      "resolvedUrl": "https://www.instagram.com/gloreaesthetic"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/gloreaesthetic333",
+      "resolvedUrl": "https://www.facebook.com/gloreaesthetic333"
+    },
+    {
+      "text": "",
+      "href": "https://www.instagram.com/gloreaesthetic",
+      "resolvedUrl": "https://www.instagram.com/gloreaesthetic"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/gloreaesthetic333",
+      "resolvedUrl": "https://www.facebook.com/gloreaesthetic333"
+    },
+    {
+      "text": "Flymedia Technology",
+      "href": "https://flymediatech.com/",
+      "resolvedUrl": "https://flymediatech.com/"
+    }
+  ],
+  "contentMarkdown": "These Terms & Conditions apply to your use of the Glore Aesthetic website and your interactions with our business. By using this website or requesting an appointment, you agree to these terms.\n\n## Website Use\n\nYou agree to use this website lawfully and respectfully. You must not use the website to interfere with its operation, attempt unauthorized access, submit harmful or misleading content, or violate another person’s rights.\n\nWebsite content is provided for general information and may be updated or changed without notice.\n\n## Appointments and Services\n\nAppointment requests submitted through the website are requests and are not final until confirmed by Glore Aesthetic. Service availability, pricing, duration, and suitability may vary and will be confirmed by our team.\n\nPlease provide accurate contact information and arrive on time for confirmed appointments. If you need to change or cancel an appointment, contact us as early as possible so we can assist you.\n\n## Health and Treatment Information\n\nInformation on this website is not medical advice and does not replace a consultation with a qualified healthcare professional. Before a treatment, please tell our team about relevant allergies, sensitivities, medical conditions, medications, pregnancy, or previous reactions.\n\nWe may recommend postponing or declining a service when it may not be appropriate or safe. Results vary from person to person and cannot be guaranteed.\n\n## Prices and Payments\n\nPrices and promotions displayed on the website may change without notice. The price applicable to a service will be confirmed at the time of booking or before the service is provided. Any applicable cancellation, deposit, or payment terms will be communicated by our team.\n\n## Intellectual Property\n\nUnless otherwise stated, the text, branding, images, design, and other content on this website belong to or are licensed to Glore Aesthetic. You may view the website for personal, non-commercial use, but you may not copy, modify, publish, or distribute its content without permission.\n\n## Disclaimer and Limitation of Liability\n\nWe make reasonable efforts to keep the website accurate and available, but we do not promise that it will always be complete, uninterrupted, or error-free. To the extent permitted by law, Glore Aesthetic is not responsible for losses arising from your use of the website, reliance on its content, or inability to access it.\n\n## Third-Party Links\n\nThe website may include links to third-party websites or social media platforms. These links are provided for convenience, and Glore Aesthetic is not responsible for the content, availability, or privacy practices of third-party websites.\n\n## Changes to These Terms\n\nWe may update these Terms & Conditions from time to time. Changes will be posted on this page with an updated date. Your continued use of the website after changes are posted means you accept the updated terms.\n\nQuestions about these terms can be sent to [gloreaesthetic@gmail.com](mailto:gloreaesthetic@gmail.com) or directed to [our Contact page](/contact-us/).\n\nLast updated: December 4, 2026",
+  "contentHtml": "<div class=\"container legal-content\">\n        <p class=\"legal-intro\">These Terms &amp; Conditions apply to your use of the Glore Aesthetic website and your interactions with our business. By using this website or requesting an appointment, you agree to these terms.</p>\n\n        <section class=\"legal-section\">\n            <h2>Website Use</h2>\n            <p>You agree to use this website lawfully and respectfully. You must not use the website to interfere with its operation, attempt unauthorized access, submit harmful or misleading content, or violate another person’s rights.</p>\n            <p>Website content is provided for general information and may be updated or changed without notice.</p>\n        </section>\n\n        <section class=\"legal-section\">\n            <h2>Appointments and Services</h2>\n            <p>Appointment requests submitted through the website are requests and are not final until confirmed by Glore Aesthetic. Service availability, pricing, duration, and suitability may vary and will be confirmed by our team.</p>\n            <p>Please provide accurate contact information and arrive on time for confirmed appointments. If you need to change or cancel an appointment, contact us as early as possible so we can assist you.</p>\n        </section>\n\n        <section class=\"legal-section\">\n            <h2>Health and Treatment Information</h2>\n            <p>Information on this website is not medical advice and does not replace a consultation with a qualified healthcare professional. Before a treatment, please tell our team about relevant allergies, sensitivities, medical conditions, medications, pregnancy, or previous reactions.</p>\n            <p>We may recommend postponing or declining a service when it may not be appropriate or safe. Results vary from person to person and cannot be guaranteed.</p>\n        </section>\n\n        <section class=\"legal-section\">\n            <h2>Prices and Payments</h2>\n            <p>Prices and promotions displayed on the website may change without notice. The price applicable to a service will be confirmed at the time of booking or before the service is provided. Any applicable cancellation, deposit, or payment terms will be communicated by our team.</p>\n        </section>\n\n        <section class=\"legal-section\">\n            <h2>Intellectual Property</h2>\n            <p>Unless otherwise stated, the text, branding, images, design, and other content on this website belong to or are licensed to Glore Aesthetic. You may view the website for personal, non-commercial use, but you may not copy, modify, publish, or distribute its content without permission.</p>\n        </section>\n\n        <section class=\"legal-section\">\n            <h2>Disclaimer and Limitation of Liability</h2>\n            <p>We make reasonable efforts to keep the website accurate and available, but we do not promise that it will always be complete, uninterrupted, or error-free. To the extent permitted by law, Glore Aesthetic is not responsible for losses arising from your use of the website, reliance on its content, or inability to access it.</p>\n        </section>\n\n        <section class=\"legal-section\">\n            <h2>Third-Party Links</h2>\n            <p>The website may include links to third-party websites or social media platforms. These links are provided for convenience, and Glore Aesthetic is not responsible for the content, availability, or privacy practices of third-party websites.</p>\n        </section>\n\n        <section class=\"legal-section\">\n            <h2>Changes to These Terms</h2>\n            <p>We may update these Terms &amp; Conditions from time to time. Changes will be posted on this page with an updated date. Your continued use of the website after changes are posted means you accept the updated terms.</p>\n            <p>Questions about these terms can be sent to <a href=\"mailto:gloreaesthetic@gmail.com\">gloreaesthetic@gmail.com</a> or directed to <a href=\"/contact-us/\">our Contact page</a>.</p>\n            <p class=\"legal-updated\">Last updated: December 4, 2026</p>\n        </section>\n    </div>"
+}

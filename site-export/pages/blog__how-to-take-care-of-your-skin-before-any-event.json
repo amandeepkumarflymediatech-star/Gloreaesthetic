@@ -1,0 +1,938 @@
+{
+  "url": "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+  "finalUrl": "https://gloreaesthetic.ca/blog/how-to-take-care-of-your-skin-before-any-event",
+  "pathname": "/blog/how-to-take-care-of-your-skin-before-any-event",
+  "slug": "blog__how-to-take-care-of-your-skin-before-any-event",
+  "status": 200,
+  "seo": {
+    "title": "Pre-Event Skincare Timeline | Chestermere Skin Care",
+    "description": "Getting ready for a wedding or special event? Plan your pre-event skincare timeline around treatment downtime, hydration and skin recovery for a fresher appearance.",
+    "keywords": "",
+    "robots": "index, follow",
+    "canonical": "",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Glore Aesthetic",
+      "og:title": "Big Event Coming Up? Plan Your Skincare Timeline Early",
+      "og:description": "Different skin treatments need different recovery times. Build a pre-event skincare plan early so redness, peeling or sensitivity have time to settle before the day.",
+      "og:image": "/assets/uploads/blog/9b4e5197-d487-40fe-9a38-61422e66e459.png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Big Event Coming Up? Plan Your Skincare Timeline Early",
+      "twitter:description": "Different skin treatments need different recovery times. Build a pre-event skincare plan early so redness, peeling or sensitivity have time to settle before the day.",
+      "twitter:image": "/assets/uploads/blog/9b4e5197-d487-40fe-9a38-61422e66e459.png"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/assets/images/favicon.svg",
+        "type": "image/svg+xml",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "icon",
+        "href": "/assets/images/logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "alternates": [],
+    "stylesheets": [
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/style.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/animations.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/blog.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "otherMeta": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": ""
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Getting ready for a wedding or special event? Plan your pre-event skincare timeline around treatment downtime, hydration and skin recovery for a fresher appearance."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      }
+    ],
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/assets/images/favicon.svg",
+        "type": "image/svg+xml",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "icon",
+        "href": "/assets/images/logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/style.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/animations.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/blog.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "How To Take Care Of Your Skin Before Any Event?",
+        "author": {
+          "@type": "Organization",
+          "name": "Glore Aesthetic"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Glore Aesthetic",
+          "url": "https://gloreaesthetic.ca"
+        },
+        "datePublished": "2026-09-23 00:21:02",
+        "description": "Getting ready for a wedding or special event? Plan your pre-event skincare timeline around treatment downtime, hydration and skin recovery for a fresher appearance.",
+        "image": "/assets/uploads/blog/9b4e5197-d487-40fe-9a38-61422e66e459.png"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How to start the pre-event skincare routine?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start adjusting the skincare routine 4 to 8 weeks before the event consistently and give the skin time to show the results."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get the facials before the week of the event?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can get the gentle one two weeks prior to the event instead of chemical peeling or any other treatment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When is the suitable time to get the fillers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can get the fillers 3 to weeks before the event. This allows for minimal swelling that sometimes comes with fillers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I try any face serum or face mask the night before?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Avoid using any face mask or serum the night before; just follow the two simple steps: gentle cleansing and moisturizer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I do scrubbing on the morning of event day?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, avoid scrubbing on the morning of event day. On the event day, just clean the face, then apply moisturizer and sunscreen, nothing else."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "How To Take Care Of Your Skin Before Any Event?"
+    },
+    {
+      "level": 2,
+      "text": "Why Is There A Requirement For A Pre-Event Skin Treatment Timeline?"
+    },
+    {
+      "level": 3,
+      "text": "8 to 12 Weeks: Start Evaluating Skin"
+    },
+    {
+      "level": 3,
+      "text": "6 to 8 Weeks Before The Event: Manage The Specific Concern"
+    },
+    {
+      "level": 3,
+      "text": "4 to 6 Weeks Before the Event: Don’t Use Unnecessary Products"
+    },
+    {
+      "level": 3,
+      "text": "2 to 4 Weeks Before Event: Maintain Proper Skincare"
+    },
+    {
+      "level": 3,
+      "text": "1 to 2 Weeks Before Event: Make Things Simple"
+    },
+    {
+      "level": 3,
+      "text": "Event Day: Focus On Healthy Skin"
+    },
+    {
+      "level": 3,
+      "text": "Frequently Asked Questions"
+    },
+    {
+      "level": 3,
+      "text": "Book a Free Consultation"
+    },
+    {
+      "level": 3,
+      "text": "Related Articles"
+    },
+    {
+      "level": 4,
+      "text": "Facial Before a Big Event: How Far in Advance Should You Book?"
+    },
+    {
+      "level": 4,
+      "text": "Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?"
+    },
+    {
+      "level": 4,
+      "text": "Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?"
+    },
+    {
+      "level": 3,
+      "text": "Questions? Talk to Us"
+    },
+    {
+      "level": 3,
+      "text": "More Aesthetic Insights"
+    },
+    {
+      "level": 4,
+      "text": "Facial Before a Big Event: How Far in Advance Should You Book?"
+    },
+    {
+      "level": 4,
+      "text": "Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?"
+    },
+    {
+      "level": 4,
+      "text": "Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?"
+    },
+    {
+      "level": 4,
+      "text": "Quick Links"
+    },
+    {
+      "level": 4,
+      "text": "Services"
+    },
+    {
+      "level": 4,
+      "text": "Contact Us"
+    },
+    {
+      "level": 3,
+      "text": "Booking Confirmed!"
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "tag": "div",
+      "id": null,
+      "className": "topbar",
+      "headings": [],
+      "text": "214 West Creek Mews, Chestermere AB Confidence, Beauty & You (403) 971-3842",
+      "images": [],
+      "links": [
+        {
+          "text": "(403) 971-3842",
+          "href": "tel:+14039713842"
+        },
+        {
+          "text": "",
+          "href": "https://www.instagram.com/gloreaesthetic"
+        },
+        {
+          "text": "",
+          "href": "https://www.facebook.com/gloreaesthetic333"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "tag": "div",
+      "id": "mobile-drawer",
+      "className": "mobile-drawer",
+      "headings": [],
+      "text": "Home About Services Gallery Contact Book Appointment",
+      "images": [],
+      "links": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about-us/"
+        },
+        {
+          "text": "Services",
+          "href": "/skin-treatments/"
+        },
+        {
+          "text": "Gallery",
+          "href": "/gallery/"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact-us/"
+        },
+        {
+          "text": "Book Appointment",
+          "href": "/book-appointment/"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "post-hero-wrap",
+      "headings": [
+        {
+          "level": 1,
+          "text": "How To Take Care Of Your Skin Before Any Event?"
+        }
+      ],
+      "text": "Home / Blog How To Take Care Of Your Skin Before Any Event? September 23, 2026 5 min read Glore Aesthetic Clinic",
+      "images": [],
+      "links": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "Blog",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "id": null,
+      "className": "post-body-wrap",
+      "headings": [
+        {
+          "level": 2,
+          "text": "Why Is There A Requirement For A Pre-Event Skin Treatment Timeline?"
+        },
+        {
+          "level": 3,
+          "text": "8 to 12 Weeks: Start Evaluating Skin"
+        },
+        {
+          "level": 3,
+          "text": "6 to 8 Weeks Before The Event: Manage The Specific Concern"
+        },
+        {
+          "level": 3,
+          "text": "4 to 6 Weeks Before the Event: Don’t Use Unnecessary Products"
+        },
+        {
+          "level": 3,
+          "text": "2 to 4 Weeks Before Event: Maintain Proper Skincare"
+        },
+        {
+          "level": 3,
+          "text": "1 to 2 Weeks Before Event: Make Things Simple"
+        },
+        {
+          "level": 3,
+          "text": "Event Day: Focus On Healthy Skin"
+        },
+        {
+          "level": 3,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": 3,
+          "text": "Book a Free Consultation"
+        },
+        {
+          "level": 3,
+          "text": "Related Articles"
+        },
+        {
+          "level": 4,
+          "text": "Facial Before a Big Event: How Far in Advance Should You Book?"
+        },
+        {
+          "level": 4,
+          "text": "Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?"
+        },
+        {
+          "level": 4,
+          "text": "Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?"
+        },
+        {
+          "level": 3,
+          "text": "Questions? Talk to Us"
+        },
+        {
+          "level": 3,
+          "text": "More Aesthetic Insights"
+        },
+        {
+          "level": 4,
+          "text": "Facial Before a Big Event: How Far in Advance Should You Book?"
+        },
+        {
+          "level": 4,
+          "text": "Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?"
+        },
+        {
+          "level": 4,
+          "text": "Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?"
+        }
+      ],
+      "text": "When you are preparing for any event, it's important that your skin also looks fresh and radiant so that you feel more confident. The perfect combination of skincare, hydration, professional treatment and lifestyle habits works best when planned in advance before the event. A well-planned pre-event skincare timeline allows you to prepare your skin while reducing the risk on the day of the event.Why Is There A Requirement For A Pre-Event Skin Treatment Timeline?Different recovery times are required by the different skin treatments. Some procedures can leave redness, peeling, and sensitivity temporarily, and some have very minimal downtime. Proper planning gives your skin adequate time to respond to treatments. A pre-event treatment can help you in many ways, including:Improve appearance and overall texture of skin. Maintain proper hydration Manage roughness and dryness.Address concerns related to pigmentationMinimize the appearance of clogged pores. Maintain a consistent skincare routine. Avoid using unfamiliar products on the skin just before the event. The important principle is to avoid using any product in excess too quickly. A qualified skincare professional or dermatologist can recommend the treatment according to the skin type, medical history, concerns and date of the event for excellent results.8 to 12 Weeks: Start Evaluating Skin If possible, start preparing your skin two to three months before the event because it provides sufficient time to understand the skin and make the required changes. Start with a consultation with professional skin care specialists if you are facing persistent acne, sensitivity, pigmentation, scarring or any other concern. Your specialists can examine which treatments are appropriate according to your concerns and which treatments should be avoided. During this stage, focus on the basics, including:Cleansing Moisturization Applying sunscreen daily Proper hydration Proper sleep Balanced nourishment Avoid skin irritation This is also the perfect time to discuss treatments such as facials, microneedling, laser-based procedures and other cosmetic treatments if they are suitable on the basis of skin texture. Don’t assume that products will give instant results. Treatment selection depends on skin type instead of following pre-event trends. 6 to 8 Weeks Before The Event: Manage The Specific Concern Once your skincare routine becomes stable, you can easily focus on the specific concern. For example, some are concerned about uneven skin tone and some about dryness, so both require a different approach to manage the two different concerns. Similarly, acne-prone skin requires selected treatment instead of aggressive exfoliation. During this period, specialists may recommend treatment when required. The completion of some procedures requires multiple sessions, so starting the treatment earlier provides flexibility. The common concerns that can be managed are:Uneven skin tone Dull skin Fine skin Clogged pores Dehydrated skinIf you are considering professional treatment, then keep in mind that it needs enough time to see how your skin responds. Avoid using unnecessary products because it can make it difficult to identify the main concern. 4 to 6 Weeks Before the Event: Don’t Use Unnecessary Products Approximately one month before, consistency is more important than the experiment. Continue the skincare routine recommended by the professional according to your skin. If treatments are part of the plan, then follow the treatment interval instead of scheduling sessions too close together. Your pre-event skincare treatment timeline in Chestermere can vary due to many concerns, including climate, skin type, lifestyle and other factors that can affect the skincare requirements. But the main thing should be to gain healthy skin instead of unrealistic expectations. 2 to 4 Weeks Before Event: Maintain Proper Skincare 2 to 4 weeks before the event, your priority should be maintaining your skincare. Avoid making major, unnecessary changes to your skincare routine until it's recommended by your skincare professional. The main concerns you have to focus on include:MoisturizationSun protection Cleansing Healthy nourishmentTreatment schedules This stage is a very important part of the pre-event skincare treatment timeline guide because the products used in the last minutes can sometimes create the problem rather than solving it. 1 to 2 Weeks Before Event: Make Things SimpleAs the event comes closer, simplicity becomes more valuable. Your skin looks better when it's well maintained and calm. Avoid unnecessary exfoliation and applying viral hacks to the skin. If you have an upcoming appointment with your professionals, then make sure to tell them exactly about the event date so that they can determine whether the treatment is appropriate at that time or not. This is the perfect time to confirm skincare and makeup compatibility. If working with the makeup artist, share the concern about skin sensitivity or skincare products you are using. Event Day: Focus On Healthy Skin On the event day, avoid changing your regular skincare routine. Follow the normal routine, including:Cleansing MoisturiserSunscreen Tested makeup or cosmetic products Give your skin time to absorb the skincare products before using the makeup products. If you have to attend the event in the daytime, then sun protection is an important concern. Your main goal should be hydrated, comfortable, moisturizing and healthy-looking skin. Final Thoughts!Building the proper timeline for the pre-event is all about preparation, protection and consistency instead of depending on a last-minute solution. Starting the skincare treatment earlier helps you understand your skin, make the appropriate routine and schedule an appointment with professionals to ask questions about the pre-event skincare treatment timeline and clear the doubts on your mind. For better, nourishing and healthy glowing skin, you can engage with the professionals at Glore Aesthetic and get treatments like hydrating glow facial, oxygen facial, radiance reset facial and many more according to the type and texture of your skin. Data Sources:Philosophy of beautyAmerican Academy Of Dermatology Association Frequently Asked Questions How to start the pre-event skincare routine? Start adjusting the skincare routine 4 to 8 weeks before the event consistently and give the skin time to show the results. Can I get the facials before the week of the event? Yes, you can get the gentle one two weeks prior to the event instead of chemical peeling or any other treatment. When is the suitable time to get the fillers? You can get the fillers 3 to weeks before the event. This allows for minimal swelling that sometimes comes with fillers. Should I try any face serum or face mask the night before? Avoid using any face mask or serum the night before; just follow the two simple steps: gentle cleansing and moisturizer. Can I do scrubbing on the morning of event day? No, avoid scrubbing on the morning of event day. On the event day, just clean the face, then apply moisturizer and sunscreen, nothing else. Back to All Articles Consultation Request Book a Free Consultation Speak with our certified aesthetic specialists to plan your personalized treatment. Your Full Name * Phone Number * Email Address * Treatment of Interest Select a Service... Laser Hair Removal HydraFacial & Medical Facials Microneedling & Skin Tightening Chemical Peels & Acne Treatment Brow & Lash Styling Body Waxing Notes or Skin Concern Request Consultation Confidential. No spam guarantee. Related Articles Facial Before a Big Event: How Far in Advance Should You Book? Nov 13, 2026 Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks? Nov 12, 2026 Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same? Oct 26, 2026 Questions? Talk to Us We are here to help you choose the right treatment with zero pressure. (403) 971-3842 Keep Reading More Aesthetic Insights Facial Before a Big Event: How Far in Advance Should You Book? November 13, 2026 Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks? November 12, 2026 Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same? October 26, 2026",
+      "images": [
+        {
+          "src": "/assets/uploads/blog/9b4e5197-d487-40fe-9a38-61422e66e459.png",
+          "alt": "How To Take Care Of Your Skin Before Any Event?"
+        },
+        {
+          "src": "/assets/uploads/blog/6ef35dba-f567-4dcd-8bf2-818d1c2f39b3.png",
+          "alt": "Facial Before a Big Event: How Far in Advance Should You Book?"
+        },
+        {
+          "src": "/assets/uploads/blog/4ee70db4-e97b-4869-a5c6-02b0bb0704e8.png",
+          "alt": "Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?"
+        },
+        {
+          "src": "/assets/uploads/blog/0123b4d5-d987-4a24-ae7f-ed3226507fd9.png",
+          "alt": "Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?"
+        },
+        {
+          "src": "/assets/uploads/blog/6ef35dba-f567-4dcd-8bf2-818d1c2f39b3.png",
+          "alt": "Facial Before a Big Event: How Far in Advance Should You Book?"
+        },
+        {
+          "src": "/assets/uploads/blog/4ee70db4-e97b-4869-a5c6-02b0bb0704e8.png",
+          "alt": "Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?"
+        },
+        {
+          "src": "/assets/uploads/blog/0123b4d5-d987-4a24-ae7f-ed3226507fd9.png",
+          "alt": "Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?"
+        }
+      ],
+      "links": [
+        {
+          "text": "Glore Aesthetic",
+          "href": "https://gloreaesthetic.ca/"
+        },
+        {
+          "text": "hydrating glow facial",
+          "href": "https://gloreaesthetic.ca/skin-treatments/"
+        },
+        {
+          "text": "Back to All Articles",
+          "href": "/blog/"
+        },
+        {
+          "text": "Facial Before a Big Event: How Far in Advance Should You Book? Nov 13, 2026",
+          "href": "/blog/facial-before-a-big-event-how-far-in-advance-should-you-book"
+        },
+        {
+          "text": "Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks? Nov 12, 2026",
+          "href": "/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a"
+        },
+        {
+          "text": "Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same? Oct 26, 2026",
+          "href": "/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are"
+        },
+        {
+          "text": "(403) 971-3842",
+          "href": "tel:+14039713842"
+        },
+        {
+          "text": "Facial Before a Big Event: How Far in Advance Should You Book? November 13, 2026",
+          "href": "/blog/facial-before-a-big-event-how-far-in-advance-should-you-book"
+        },
+        {
+          "text": "Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks? November 12, 2026",
+          "href": "/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a"
+        },
+        {
+          "text": "Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same? October 26, 2026",
+          "href": "/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "tag": "div",
+      "id": "bookingModal",
+      "className": "bm-overlay",
+      "headings": [
+        {
+          "level": 3,
+          "text": "Booking Confirmed!"
+        }
+      ],
+      "text": "GLORE AESTHETIC 1 Service 2 Date & Time 3 Details 4 Confirm Select up to 2 services for your appointment. Maximum 2 services per appointment. Remove one to add another. has been pre-selected. + Add more services Continue with just this → All Services Skin Treatments Brow Services Waxing Loading services… Questions? Call (403) 971-3842 Select a date to see available times New Customer Already have an account? First Name * Last Name * Phone Number * +1 Email Address * Send Verification Code 6-Digit Verification Code * Verify Code Resend code (60s) Comments (optional) Enter your email and verify — we'll auto-fill your saved details. Email Address * Send Verification Code 6-Digit Verification Code * Verify Code Resend code (60s) Comments (optional) Almost done! Review your appointment. Booking Confirmed! We'll send a reminder 24 hours before your appointment.Questions? Call (403) 971-3842 Book Another Receipt Close Back Continue",
+      "images": [],
+      "links": [
+        {
+          "text": "(403) 971-3842",
+          "href": "tel:+14039713842"
+        },
+        {
+          "text": "(403) 971-3842",
+          "href": "tel:+14039713842"
+        }
+      ]
+    }
+  ],
+  "forms": [
+    {
+      "id": null,
+      "className": "sidebar-lead-form",
+      "action": "#sidebar-consultation",
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "_csrf_token",
+          "id": null,
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "sidebar_inquiry",
+          "id": null,
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "website",
+          "id": null,
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "name",
+          "id": "sb-name",
+          "label": "Your Full Name *",
+          "placeholder": "Jane Doe",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "type": "tel",
+          "name": "phone",
+          "id": "sb-phone",
+          "label": "Phone Number *",
+          "placeholder": "(403) 000-0000",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "type": "email",
+          "name": "email",
+          "id": "sb-email",
+          "label": "Email Address *",
+          "placeholder": "jane@example.com",
+          "required": true
+        },
+        {
+          "tag": "select",
+          "type": null,
+          "name": "service",
+          "id": "sb-service",
+          "label": "Treatment of Interest",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "textarea",
+          "type": null,
+          "name": "message",
+          "id": "sb-message",
+          "label": "Notes or Skin Concern",
+          "placeholder": "Briefly describe your goals or preferred time...",
+          "required": false
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "label": null,
+          "placeholder": null,
+          "required": false
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/images/logo.png",
+      "localPublicPath": "/assets/images/logo.png",
+      "alt": "Glore Aesthetic",
+      "title": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/uploads/blog/9b4e5197-d487-40fe-9a38-61422e66e459.png",
+      "localPublicPath": "/assets/uploads/blog/9b4e5197-d487-40fe-9a38-61422e66e459.png",
+      "alt": "How To Take Care Of Your Skin Before Any Event?",
+      "title": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/uploads/blog/6ef35dba-f567-4dcd-8bf2-818d1c2f39b3.png",
+      "localPublicPath": "/assets/uploads/blog/6ef35dba-f567-4dcd-8bf2-818d1c2f39b3.png",
+      "alt": "Facial Before a Big Event: How Far in Advance Should You Book?",
+      "title": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/uploads/blog/4ee70db4-e97b-4869-a5c6-02b0bb0704e8.png",
+      "localPublicPath": "/assets/uploads/blog/4ee70db4-e97b-4869-a5c6-02b0bb0704e8.png",
+      "alt": "Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?",
+      "title": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/uploads/blog/0123b4d5-d987-4a24-ae7f-ed3226507fd9.png",
+      "localPublicPath": "/assets/uploads/blog/0123b4d5-d987-4a24-ae7f-ed3226507fd9.png",
+      "alt": "Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?",
+      "title": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/uploads/blog/6ef35dba-f567-4dcd-8bf2-818d1c2f39b3.png",
+      "localPublicPath": "/assets/uploads/blog/6ef35dba-f567-4dcd-8bf2-818d1c2f39b3.png",
+      "alt": "Facial Before a Big Event: How Far in Advance Should You Book?",
+      "title": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/uploads/blog/4ee70db4-e97b-4869-a5c6-02b0bb0704e8.png",
+      "localPublicPath": "/assets/uploads/blog/4ee70db4-e97b-4869-a5c6-02b0bb0704e8.png",
+      "alt": "Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?",
+      "title": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/uploads/blog/0123b4d5-d987-4a24-ae7f-ed3226507fd9.png",
+      "localPublicPath": "/assets/uploads/blog/0123b4d5-d987-4a24-ae7f-ed3226507fd9.png",
+      "alt": "Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?",
+      "title": null,
+      "width": null,
+      "height": null
+    }
+  ],
+  "internalLinks": [
+    {
+      "text": "GLORE AESTHETIC",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Blog",
+      "href": "/blog/",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "Blog",
+      "href": "/blog/",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/"
+    },
+    {
+      "text": "Glore Aesthetic",
+      "href": "https://gloreaesthetic.ca/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "hydrating glow facial",
+      "href": "https://gloreaesthetic.ca/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Back to All Articles",
+      "href": "/blog/",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/"
+    },
+    {
+      "text": "Facial Before a Big Event: How Far in Advance Should You Book? Nov 13, 2026",
+      "href": "/blog/facial-before-a-big-event-how-far-in-advance-should-you-book",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book"
+    },
+    {
+      "text": "Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks? Nov 12, 2026",
+      "href": "/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a"
+    },
+    {
+      "text": "Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same? Oct 26, 2026",
+      "href": "/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are"
+    },
+    {
+      "text": "Facial Before a Big Event: How Far in Advance Should You Book? November 13, 2026",
+      "href": "/blog/facial-before-a-big-event-how-far-in-advance-should-you-book",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/facial-before-a-big-event-how-far-in-advance-should-you-book"
+    },
+    {
+      "text": "Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks? November 12, 2026",
+      "href": "/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a"
+    },
+    {
+      "text": "Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same? October 26, 2026",
+      "href": "/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Skin Treatments",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "/privacy-policy/",
+      "resolvedUrl": "https://gloreaesthetic.ca/privacy-policy/"
+    },
+    {
+      "text": "Terms & Conditions",
+      "href": "/terms-conditions/",
+      "resolvedUrl": "https://gloreaesthetic.ca/terms-conditions/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "text": "",
+      "href": "https://www.instagram.com/gloreaesthetic",
+      "resolvedUrl": "https://www.instagram.com/gloreaesthetic"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/gloreaesthetic333",
+      "resolvedUrl": "https://www.facebook.com/gloreaesthetic333"
+    },
+    {
+      "text": "",
+      "href": "https://www.instagram.com/gloreaesthetic",
+      "resolvedUrl": "https://www.instagram.com/gloreaesthetic"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/gloreaesthetic333",
+      "resolvedUrl": "https://www.facebook.com/gloreaesthetic333"
+    },
+    {
+      "text": "Flymedia Technology",
+      "href": "https://flymediatech.com/",
+      "resolvedUrl": "https://flymediatech.com/"
+    }
+  ],
+  "contentMarkdown": "214 West Creek Mews, Chestermere AB\n\n_Confidence, Beauty & You_\n\n[(403) 971-3842](tel:+14039713842)\n\n[](https://www.instagram.com/gloreaesthetic)[](https://www.facebook.com/gloreaesthetic333)\n\n# How To Take Care Of Your Skin Before Any Event?\n\nSeptember 23, 2026 5 min read Glore Aesthetic Clinic\n\n![How To Take Care Of Your Skin Before Any Event?](/assets/uploads/blog/9b4e5197-d487-40fe-9a38-61422e66e459.png)\n\nWhen you are preparing for any event, it's important that your skin also looks fresh and radiant so that you feel more confident. The perfect combination of skincare, hydration, professional treatment and lifestyle habits works best when planned in advance before the event. \n\nA well-planned **pre-event skincare timeline** allows you to prepare your skin while reducing the risk on the day of the event.\n\n  \n\n## **Why Is There A Requirement For A Pre-Event Skin Treatment Timeline?**\n\nDifferent recovery times are required by the different skin treatments. Some procedures can leave redness, peeling, and sensitivity temporarily, and some have very minimal downtime. Proper planning gives your skin adequate time to respond to treatments.  \n\nA pre-event treatment can help you in many ways, including:\n\n1.  Improve appearance and overall texture of skin. \n2.  Maintain proper hydration \n3.  Manage roughness and dryness.\n4.  Address concerns related to pigmentation\n5.  Minimize the appearance of clogged pores. \n6.  Maintain a consistent skincare routine. \n7.  Avoid using unfamiliar products on the skin just before the event. \n8.  The important principle is to avoid using any product in excess too quickly. A qualified skincare professional or dermatologist can recommend the treatment according to the skin type, medical history, concerns and date of the event for excellent results.\n\n  \n\n### **8 to 12 Weeks: Start Evaluating Skin** \n\nIf possible, start preparing your skin two to three months before the event because it provides sufficient time to understand the skin and make the required changes. Start with a consultation with professional skin care specialists if you are facing persistent acne, sensitivity, pigmentation, scarring or any other concern. Your specialists can examine which treatments are appropriate according to your concerns and which treatments should be avoided. \n\nDuring this stage, focus on the basics, including:\n\n1.  Cleansing \n2.  Moisturization \n3.  Applying sunscreen daily \n4.  Proper hydration \n5.  Proper sleep \n6.  Balanced nourishment \n7.  Avoid skin irritation \n8.  This is also the perfect time to discuss treatments such as facials, microneedling, laser-based procedures and other cosmetic treatments if they are suitable on the basis of skin texture. \n9.  Don’t assume that products will give instant results. Treatment selection depends on skin type instead of following pre-event trends. \n\n  \n\n### **6 to 8 Weeks Before The Event: Manage The Specific Concern** \n\nOnce your skincare routine becomes stable, you can easily focus on the specific concern. For example, some are concerned about uneven skin tone and some about dryness, so both require a different approach to manage the two different concerns. Similarly, acne-prone skin requires selected treatment instead of aggressive exfoliation. During this period, specialists may recommend treatment when required. The completion of some procedures requires multiple sessions, so starting the treatment earlier provides flexibility. \n\nThe common concerns that can be managed are:\n\n1.  Uneven skin tone \n2.  Dull skin \n3.  Fine skin \n4.  Clogged pores \n5.  Dehydrated skin\n6.  If you are considering professional treatment, then keep in mind that it needs enough time to see how your skin responds. Avoid using unnecessary products because it can make it difficult to identify the main concern. \n\n  \n\n### **4 to 6 Weeks Before the Event: Don’t Use Unnecessary Products** \n\nApproximately one month before, consistency is more important than the experiment. Continue the skincare routine recommended by the professional according to your skin. If treatments are part of the plan, then follow the treatment interval instead of scheduling sessions too close together. Your **pre-event skincare treatment timeline in Chestermere** can vary due to many concerns, including climate, skin type, lifestyle and other factors that can affect the skincare requirements. But the main thing should be to gain healthy skin instead of unrealistic expectations. \n\n### **2 to 4 Weeks Before Event: Maintain Proper Skincare** \n\n2 to 4 weeks before the event, your priority should be maintaining your skincare. Avoid making major, unnecessary changes to your skincare routine until it's recommended by your skincare professional. \n\nThe main concerns you have to focus on include:\n\n1.  Moisturization\n2.  Sun protection \n3.  Cleansing \n4.  Healthy nourishment\n5.  Treatment schedules \n\nThis stage is a very important part of **the pre-event skincare treatment timeline guide** because the products used in the last minutes can sometimes create the problem rather than solving it.  \n\n  \n\n### **1 to 2 Weeks Before Event: Make Things Simple**\n\nAs the event comes closer, simplicity becomes more valuable. Your skin looks better when it's well maintained and calm. Avoid unnecessary exfoliation and applying viral hacks to the skin. If you have an upcoming appointment with your professionals, then make sure to tell them exactly about the event date so that they can determine whether the treatment is appropriate at that time or not. This is the perfect time to confirm skincare and makeup compatibility. If working with the makeup artist, share the concern about skin sensitivity or skincare products you are using. \n\n### Event Day: Focus On Healthy Skin \n\nOn the event day, avoid changing your regular skincare routine. \n\nFollow the normal routine, including:\n\n1.  Cleansing \n2.  Moisturiser\n3.  Sunscreen \n4.  Tested makeup or cosmetic products \n\nGive your skin time to absorb the skincare products before using the makeup products. If you have to attend the event in the daytime, then sun protection is an important concern. Your main goal should be hydrated, comfortable, moisturizing and healthy-looking skin. \n\n**Final Thoughts!**\n\nBuilding the proper timeline for the pre-event is all about preparation, protection and consistency instead of depending on a last-minute solution. Starting the skincare treatment earlier helps you understand your skin, make the appropriate routine and schedule an appointment with professionals to ask questions about the **pre-event skincare treatment timeline and** clear the doubts on your mind. For better, nourishing and healthy glowing skin, you can engage with the professionals at [Glore Aesthetic](https://gloreaesthetic.ca/) and get treatments like [hydrating glow facial](https://gloreaesthetic.ca/skin-treatments/), oxygen facial, radiance reset facial and many more according to the type and texture of your skin.  \n\n**Data Sources:**\n\nPhilosophy of beauty\n\nAmerican Academy Of Dermatology Association \n\n  \n\n### Frequently Asked Questions\n\nHow to start the pre-event skincare routine?\n\nStart adjusting the skincare routine 4 to 8 weeks before the event consistently and give the skin time to show the results.\n\nCan I get the facials before the week of the event?\n\nYes, you can get the gentle one two weeks prior to the event instead of chemical peeling or any other treatment.\n\nWhen is the suitable time to get the fillers?\n\nYou can get the fillers 3 to weeks before the event. This allows for minimal swelling that sometimes comes with fillers.\n\nShould I try any face serum or face mask the night before?\n\nAvoid using any face mask or serum the night before; just follow the two simple steps: gentle cleansing and moisturizer.\n\nCan I do scrubbing on the morning of event day?\n\nNo, avoid scrubbing on the morning of event day. On the event day, just clean the face, then apply moisturizer and sunscreen, nothing else.\n\n[Back to All Articles](/blog/)\n\nConsultation Request\n\n### Book a Free Consultation\n\nSpeak with our certified aesthetic specialists to plan your personalized treatment.\n\n  \n\nYour Full Name \\* \n\nPhone Number \\* \n\nEmail Address \\* \n\nTreatment of Interest Select a Service... Laser Hair Removal HydraFacial & Medical Facials Microneedling & Skin Tightening Chemical Peels & Acne Treatment Brow & Lash Styling Body Waxing\n\nNotes or Skin Concern\n\nRequest Consultation\n\nConfidential. No spam guarantee.\n\n### Related Articles\n\n[\n\n![Facial Before a Big Event: How Far in Advance Should You Book?](/assets/uploads/blog/6ef35dba-f567-4dcd-8bf2-818d1c2f39b3.png)\n\n#### Facial Before a Big Event: How Far in Advance Should You Book?\n\nNov 13, 2026\n\n](/blog/facial-before-a-big-event-how-far-in-advance-should-you-book)[\n\n![Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?](/assets/uploads/blog/4ee70db4-e97b-4869-a5c6-02b0bb0704e8.png)\n\n#### Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?\n\nNov 12, 2026\n\n](/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a)[\n\n![Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?](/assets/uploads/blog/0123b4d5-d987-4a24-ae7f-ed3226507fd9.png)\n\n#### Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?\n\nOct 26, 2026\n\n](/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are)\n\n### Questions? Talk to Us\n\nWe are here to help you choose the right treatment with zero pressure.\n\n[(403) 971-3842](tel:+14039713842)\n\nKeep Reading\n\n### More Aesthetic Insights\n\n[\n\n![Facial Before a Big Event: How Far in Advance Should You Book?](/assets/uploads/blog/6ef35dba-f567-4dcd-8bf2-818d1c2f39b3.png)\n\n#### Facial Before a Big Event: How Far in Advance Should You Book?\n\nNovember 13, 2026\n\n](/blog/facial-before-a-big-event-how-far-in-advance-should-you-book)\n\n[\n\n![Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?](/assets/uploads/blog/4ee70db4-e97b-4869-a5c6-02b0bb0704e8.png)\n\n#### Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?\n\nNovember 12, 2026\n\n](/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a)\n\n[\n\n![Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?](/assets/uploads/blog/0123b4d5-d987-4a24-ae7f-ed3226507fd9.png)\n\n#### Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?\n\nOctober 26, 2026\n\n](/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are)\n\n  Book Appointment\n\nGLORE AESTHETIC\n\n1\n\nService\n\n2\n\nDate & Time\n\n3\n\nDetails\n\n4\n\nConfirm\n\nSelect up to 2 services for your appointment.\n\nMaximum 2 services per appointment. Remove one to add another.\n\nhas been pre-selected.\n\n\\+ Add more services Continue with just this →\n\nAll Services Skin Treatments Brow Services Waxing\n\nLoading services…\n\nQuestions? Call [(403) 971-3842](tel:+14039713842)\n\nSelect a date to see available times\n\nNew Customer Already have an account?\n\nFirst Name \\* \n\nLast Name \\* \n\nPhone Number \\*\n\n+1 \n\nEmail Address \\*\n\nSend Verification Code\n\n6-Digit Verification Code \\* \n\nVerify Code Resend code (60s)\n\nComments (optional)\n\nEnter your email and verify — we'll auto-fill your saved details.\n\nEmail Address \\*\n\nSend Verification Code\n\n6-Digit Verification Code \\* \n\nVerify Code Resend code (60s)\n\nComments (optional)\n\nAlmost done! Review your appointment.\n\n### Booking Confirmed!\n\nWe'll send a reminder 24 hours before your appointment.  \nQuestions? Call [(403) 971-3842](tel:+14039713842)\n\nBook Another Receipt Close\n\nBack\n\nContinue",
+  "contentHtml": "<div class=\"topbar\">\n    <div class=\"topbar-inner\">\n        <div class=\"topbar-left\">\n            <i class=\"ph ph-map-pin\"></i>\n            <span>214 West Creek Mews, Chestermere AB</span>\n        </div>\n        <div class=\"topbar-center\">\n            <em>Confidence, Beauty &amp; You</em>\n        </div>\n        <div class=\"topbar-right\">\n            <a href=\"tel:+14039713842\" class=\"topbar-phone\">\n                <i class=\"ph ph-phone\"></i>\n                <span>(403) 971-3842</span>\n            </a>\n            <div class=\"topbar-socials\">\n                <a href=\"https://www.instagram.com/gloreaesthetic\" target=\"_blank\" rel=\"noopener\" aria-label=\"Instagram\">\n                    <i class=\"ph ph-instagram-logo\"></i>\n                </a>\n                <a href=\"https://www.facebook.com/gloreaesthetic333\" target=\"_blank\" rel=\"noopener\" aria-label=\"Facebook\">\n                    <i class=\"ph ph-facebook-logo\"></i>\n                </a>\n            </div>\n        </div>\n    </div>\n</div>\n\n\n<!-- Mobile Drawer -->\n<div class=\"mobile-drawer\" id=\"mobile-drawer\" aria-hidden=\"true\">\n    <button class=\"drawer-close\" id=\"drawer-close\" aria-label=\"Close menu\">\n        <i class=\"ph ph-x\"></i>\n    </button>\n    \n</div>\n<div class=\"drawer-overlay\" id=\"drawer-overlay\"></div>\n\n\n<!-- 1. TITLE & HERO SECTION -->\n<section class=\"post-hero-wrap\">\n    <div class=\"container\">\n        \n\n        \n        <h1 class=\"post-hero-title\">How To Take Care Of Your Skin Before Any Event?</h1>\n\n        <div class=\"post-meta\">\n            <span class=\"post-meta-item\">\n                <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\" ry=\"2\"></rect><line x1=\"16\" y1=\"2\" x2=\"16\" y2=\"6\"></line><line x1=\"8\" y1=\"2\" x2=\"8\" y2=\"6\"></line><line x1=\"3\" y1=\"10\" x2=\"21\" y2=\"10\"></line></svg>\n                September 23, 2026            </span>\n                        <span class=\"post-meta-item\">\n                <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                5 min read\n            </span>\n                        <span class=\"post-meta-item author-tag\">\n                <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2\"></path><circle cx=\"12\" cy=\"7\" r=\"4\"></circle></svg>\n                Glore Aesthetic Clinic\n            </span>\n        </div>\n    </div>\n</section>\n\n<!-- 2. TWO-COLUMN MAIN BODY: LEFT CONTENT + RIGHT SIDEBAR -->\n<section class=\"post-body-wrap\">\n    <div class=\"container\">\n        <div class=\"post-layout-grid\">\n            \n            <!-- LEFT COLUMN: FEATURED IMAGE & SINGLE CONTENT -->\n            <article class=\"post-main-column\">\n                <!-- Featured Image: Placed right on content side before content starts -->\n                                <div class=\"post-featured-wrapper\">\n                    <img src=\"/assets/uploads/blog/9b4e5197-d487-40fe-9a38-61422e66e459.png\" alt=\"How To Take Care Of Your Skin Before Any Event?\" loading=\"eager\" class=\"post-featured-img\">\n                </div>\n                \n                <!-- Article Content (Rendered strictly once) -->\n                <div class=\"post-content\">\n                    <p class=\"ql-align-justify\"><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">When you are preparing for any event, it's important that your skin also looks fresh and radiant so that you feel more confident. The perfect combination of skincare, hydration, professional treatment and lifestyle habits works best when planned in advance before the event.&nbsp;</span></p><p class=\"ql-align-justify\"><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">A well-planned </span><strong style=\"background-color: transparent; color: rgb(14, 16, 26);\">pre-event skincare timeline</strong><span style=\"background-color: transparent; color: rgb(14, 16, 26);\"> allows you to prepare your skin while reducing the risk on the day of the event.</span></p><p><br></p><h2 class=\"ql-align-justify\"><strong style=\"background-color: transparent; color: rgb(0, 0, 0);\">Why Is There A Requirement For A Pre-Event Skin Treatment Timeline?</strong></h2><p><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Different recovery times are required by the different skin treatments. Some procedures can leave redness, peeling, and sensitivity temporarily, and some have very minimal downtime. Proper planning gives your skin adequate time to respond to treatments.&nbsp;&nbsp;</span></p><p><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">A pre-event treatment can help you in many ways, including:</span></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Improve appearance and overall texture of skin.&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Maintain proper hydration&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Manage roughness and dryness.</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Address concerns related to pigmentation</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Minimize the appearance of clogged pores.&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Maintain a consistent skincare routine.&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Avoid using unfamiliar products on the skin just before the event.&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">The important principle is to avoid using any product in excess too quickly. A qualified skincare professional or dermatologist can recommend the treatment according to the skin type, medical history, concerns and date of the event for excellent results.</span></li></ol><p><br></p><h3 class=\"ql-align-justify\"><strong style=\"background-color: transparent; color: rgb(67, 67, 67);\">8 to 12 Weeks: Start Evaluating Skin&nbsp;</strong></h3><p><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">If possible, start preparing your skin two to three months before the event because it provides sufficient time to understand the skin and make the required changes. Start with a consultation with professional skin care specialists if you are facing persistent acne, sensitivity, pigmentation, scarring or any other concern. Your specialists can examine which treatments are appropriate according to your concerns and which treatments should be avoided.&nbsp;</span></p><p><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">During this stage, focus on the basics, including:</span></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Cleansing&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Moisturization&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Applying sunscreen daily&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Proper hydration&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Proper sleep&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Balanced nourishment&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Avoid skin irritation&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">This is also the perfect time to discuss treatments such as facials, microneedling, laser-based procedures and other cosmetic treatments if they are suitable on the basis of skin texture.&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Don’t assume that products will give instant results. Treatment selection depends on skin type instead of following pre-event trends.&nbsp;</span></li></ol><p><br></p><h3 class=\"ql-align-justify\"><strong style=\"background-color: transparent; color: rgb(67, 67, 67);\">6 to 8 Weeks Before The Event: Manage The Specific Concern&nbsp;</strong></h3><p><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Once your skincare routine becomes stable, you can easily focus on the specific concern. For example, some are concerned about uneven skin tone and some about dryness, so both require a different approach to manage the two different concerns. Similarly, acne-prone skin requires selected treatment instead of aggressive exfoliation. During this period, specialists may recommend treatment when required. The completion of some procedures requires multiple sessions, so starting the treatment earlier provides flexibility.&nbsp;</span></p><p><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">The common concerns that can be managed are:</span></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Uneven skin tone&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Dull skin&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Fine skin&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Clogged pores&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Dehydrated skin</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">If you are considering professional treatment, then keep in mind that it needs enough time to see how your skin responds. Avoid using unnecessary products because it can make it difficult to identify the main concern.&nbsp;</span></li></ol><p><br></p><h3 class=\"ql-align-justify\"><strong style=\"background-color: transparent; color: rgb(67, 67, 67);\">4 to 6 Weeks Before the Event: Don’t Use Unnecessary Products&nbsp;</strong></h3><p><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Approximately one month before, consistency is more important than the experiment. Continue the skincare routine recommended by the professional according to your skin. If treatments are part of the plan, then follow the treatment interval instead of scheduling sessions too close together. Your </span><strong style=\"background-color: transparent; color: rgb(14, 16, 26);\">pre-event skincare treatment timeline in Chestermere</strong><span style=\"background-color: transparent; color: rgb(14, 16, 26);\"> can vary due to many concerns, including climate, skin type, lifestyle and other factors that can affect the skincare requirements. But the main thing should be to gain healthy skin instead of unrealistic expectations.&nbsp;</span></p><h3 class=\"ql-align-justify\"><strong style=\"background-color: transparent; color: rgb(67, 67, 67);\">2 to 4 Weeks Before Event: Maintain Proper Skincare&nbsp;</strong></h3><p><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">2 to 4 weeks before the event, your priority should be maintaining your skincare. Avoid making major, unnecessary changes to your skincare routine until it's recommended by your skincare professional.&nbsp;</span></p><p><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">The main concerns you have to focus on include:</span></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Moisturization</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Sun protection&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Cleansing&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Healthy nourishment</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Treatment schedules&nbsp;</span></li></ol><p><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">This stage is a very important part of </span><strong style=\"background-color: transparent; color: rgb(14, 16, 26);\">the pre-event skincare treatment timeline guide</strong><span style=\"background-color: transparent; color: rgb(14, 16, 26);\"> because the products used in the last minutes can sometimes create the problem rather than solving it.&nbsp;&nbsp;</span></p><p><br></p><h3 class=\"ql-align-justify\"><strong style=\"background-color: transparent; color: rgb(67, 67, 67);\">1 to 2 Weeks Before Event: Make Things Simple</strong></h3><p><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">As the event comes closer, simplicity becomes more valuable. Your skin looks better when it's well maintained and calm. Avoid unnecessary exfoliation and applying viral hacks to the skin. If you have an upcoming appointment with your professionals, then make sure to tell them exactly about the event date so that they can determine whether the treatment is appropriate at that time or not. This is the perfect time to confirm skincare and makeup compatibility. If working with the makeup artist, share the concern about skin sensitivity or skincare products you are using.&nbsp;</span></p><h3 class=\"ql-align-justify\"><span style=\"background-color: transparent; color: rgb(67, 67, 67);\">Event Day: Focus On Healthy Skin&nbsp;</span></h3><p><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">On the event day, avoid changing your regular skincare routine.&nbsp;</span></p><p><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Follow the normal routine, including:</span></p><ol><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Cleansing&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Moisturiser</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Sunscreen&nbsp;</span></li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Tested makeup or cosmetic products&nbsp;</span></li></ol><p><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Give your skin time to absorb the skincare products before using the makeup products. If you have to attend the event in the daytime, then sun protection is an important concern. Your main goal should be hydrated, comfortable, moisturizing and healthy-looking skin.&nbsp;</span></p><p class=\"ql-align-justify\"><strong style=\"background-color: transparent; color: rgb(14, 16, 26);\">Final Thoughts!</strong></p><p class=\"ql-align-justify\"><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Building the proper timeline for the pre-event is all about preparation, protection and consistency instead of depending on a last-minute solution. Starting the skincare treatment earlier helps you understand your skin, make the appropriate routine and schedule an appointment with professionals to ask questions about the </span><strong style=\"background-color: transparent; color: rgb(14, 16, 26);\">pre-event skincare treatment timeline and</strong><span style=\"background-color: transparent; color: rgb(14, 16, 26);\"> clear the doubts on your mind. For better, nourishing and healthy glowing skin, you can engage with the professionals at </span><a href=\"https://gloreaesthetic.ca/\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"background-color: transparent; color: rgb(14, 16, 26);\">Glore Aesthetic</a><span style=\"background-color: transparent; color: rgb(14, 16, 26);\"> and get treatments like </span><u style=\"background-color: transparent; color: rgb(17, 85, 204);\"><a href=\"https://gloreaesthetic.ca/skin-treatments/\" rel=\"noopener noreferrer\" target=\"_blank\">hydrating glow facial</a></u><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">, oxygen facial, radiance reset facial and many more according to the type and texture of your skin.&nbsp;&nbsp;</span></p><p class=\"ql-align-justify\"><strong style=\"background-color: transparent; color: rgb(14, 16, 26);\">Data Sources:</strong></p><p class=\"ql-align-justify\"><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">Philosophy of beauty</span></p><p class=\"ql-align-justify\"><span style=\"background-color: transparent; color: rgb(14, 16, 26);\">American Academy Of Dermatology Association&nbsp;</span></p><p><br></p>                </div>\n\n                <!-- FAQ Accordion (if exists) -->\n                                <div class=\"post-faqs-block\">\n                    <h3 class=\"post-faqs-title\">Frequently Asked Questions</h3>\n                    <div class=\"faq-accordion-list\">\n                                                                        <details class=\"post-faq-item\">\n                            <summary>How to start the pre-event skincare routine?</summary>\n                            <div class=\"post-faq-answer\">\n                                <p>Start adjusting the skincare routine 4 to 8 weeks before the event consistently and give the skin time to show the results.</p>\n                            </div>\n                        </details>\n                                                                                                <details class=\"post-faq-item\">\n                            <summary>Can I get the facials before the week of the event?</summary>\n                            <div class=\"post-faq-answer\">\n                                <p>Yes, you can get the gentle one two weeks prior to the event instead of chemical peeling or any other treatment.</p>\n                            </div>\n                        </details>\n                                                                                                <details class=\"post-faq-item\">\n                            <summary>When is the suitable time to get the fillers?</summary>\n                            <div class=\"post-faq-answer\">\n                                <p>You can get the fillers 3 to weeks before the event. This allows for minimal swelling that sometimes comes with fillers.</p>\n                            </div>\n                        </details>\n                                                                                                <details class=\"post-faq-item\">\n                            <summary>Should I try any face serum or face mask the night before?</summary>\n                            <div class=\"post-faq-answer\">\n                                <p>Avoid using any face mask or serum the night before; just follow the two simple steps: gentle cleansing and moisturizer.</p>\n                            </div>\n                        </details>\n                                                                                                <details class=\"post-faq-item\">\n                            <summary>Can I do scrubbing on the morning of event day?</summary>\n                            <div class=\"post-faq-answer\">\n                                <p>No, avoid scrubbing on the morning of event day. On the event day, just clean the face, then apply moisturizer and sunscreen, nothing else.</p>\n                            </div>\n                        </details>\n                                                                    </div>\n                </div>\n                \n                <!-- Custom HTML Block (if enabled) -->\n                \n                <!-- Back Navigation -->\n                <div class=\"post-bottom-nav\">\n                    <a href=\"/blog/\" class=\"btn-back-link\">\n                        <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"19\" y1=\"12\" x2=\"5\" y2=\"12\"></line><polyline points=\"12 19 5 12 12 5\"></polyline></svg>\n                        Back to All Articles\n                    </a>\n                </div>\n            </article>\n\n            <!-- RIGHT COLUMN: STICKY SIDEBAR WITH FORM & RELATED -->\n            <aside class=\"post-sidebar-column\">\n                \n                <!-- Card 1: Consultation / Booking Form Widget -->\n                <div class=\"sidebar-widget-card sidebar-form-widget\" id=\"sidebar-consultation\">\n                    <div class=\"widget-header\">\n                        <span class=\"widget-subtitle\">Consultation Request</span>\n                        <h3 class=\"widget-title\">Book a Free Consultation</h3>\n                        <p class=\"widget-desc\">Speak with our certified aesthetic specialists to plan your personalized treatment.</p>\n                    </div>\n\n                                        \n                    <form action=\"#sidebar-consultation\" method=\"POST\" class=\"sidebar-lead-form\">\n                        <input type=\"hidden\" name=\"_csrf_token\" value=\"320e6c62aa85289690cb0de35af5214011c631e07d7abe4402a09b3699c9eceb\">                        <input type=\"hidden\" name=\"sidebar_inquiry\" value=\"1\">\n                        <input type=\"text\" name=\"website\" value=\"\" style=\"display:none !important;\" tabindex=\"-1\" autocomplete=\"off\">\n\n                        <div class=\"sidebar-form-group\">\n                            <label for=\"sb-name\">Your Full Name *</label>\n                            <input type=\"text\" id=\"sb-name\" name=\"name\" required=\"\" placeholder=\"Jane Doe\" value=\"\">\n                        </div>\n\n                        <div class=\"sidebar-form-group\">\n                            <label for=\"sb-phone\">Phone Number *</label>\n                            <input type=\"tel\" id=\"sb-phone\" name=\"phone\" required=\"\" placeholder=\"(403) 000-0000\" value=\"\">\n                        </div>\n\n                        <div class=\"sidebar-form-group\">\n                            <label for=\"sb-email\">Email Address *</label>\n                            <input type=\"email\" id=\"sb-email\" name=\"email\" required=\"\" placeholder=\"jane@example.com\" value=\"\">\n                        </div>\n\n                        <div class=\"sidebar-form-group\">\n                            <label for=\"sb-service\">Treatment of Interest</label>\n                            <select id=\"sb-service\" name=\"service\">\n                                <option value=\"General Consultation\">Select a Service...</option>\n                                <option value=\"Laser Hair Removal\">Laser Hair Removal</option>\n                                <option value=\"HydraFacial / Medical Facial\">HydraFacial &amp; Medical Facials</option>\n                                <option value=\"Microneedling / Skin Tightening\">Microneedling &amp; Skin Tightening</option>\n                                <option value=\"Chemical Peels\">Chemical Peels &amp; Acne Treatment</option>\n                                <option value=\"Brow &amp; Lash Styling\">Brow &amp; Lash Styling</option>\n                                <option value=\"Body Waxing\">Body Waxing</option>\n                            </select>\n                        </div>\n\n                        <div class=\"sidebar-form-group\">\n                            <label for=\"sb-message\">Notes or Skin Concern</label>\n                            <textarea id=\"sb-message\" name=\"message\" rows=\"3\" placeholder=\"Briefly describe your goals or preferred time...\"></textarea>\n                        </div>\n\n                        <button type=\"submit\" class=\"sidebar-btn-submit\">\n                            <span>Request Consultation</span>\n                            <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                        </button>\n                        <p class=\"sidebar-privacy-note\">Confidential. No spam guarantee.</p>\n                    </form>\n                                    </div>\n\n                <!-- Card 2: Related / Popular Articles Widget -->\n                                <div class=\"sidebar-widget-card sidebar-articles-widget\">\n                    <h3 class=\"widget-card-heading\">Related Articles</h3>\n                    <div class=\"sidebar-posts-list\">\n                                                <a href=\"/blog/facial-before-a-big-event-how-far-in-advance-should-you-book\" class=\"sidebar-post-item\">\n                                                        <div class=\"sidebar-post-thumb\">\n                                <img src=\"/assets/uploads/blog/6ef35dba-f567-4dcd-8bf2-818d1c2f39b3.png\" alt=\"Facial Before a Big Event: How Far in Advance Should You Book?\" loading=\"lazy\">\n                            </div>\n                                                        <div class=\"sidebar-post-info\">\n                                <span class=\"sidebar-post-cat\"></span>\n                                <h4 class=\"sidebar-post-title\">Facial Before a Big Event: How Far in Advance Should You Book?</h4>\n                                <span class=\"sidebar-post-date\">Nov 13, 2026</span>\n                            </div>\n                        </a>\n                                                <a href=\"/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a\" class=\"sidebar-post-item\">\n                                                        <div class=\"sidebar-post-thumb\">\n                                <img src=\"/assets/uploads/blog/4ee70db4-e97b-4869-a5c6-02b0bb0704e8.png\" alt=\"Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?\" loading=\"lazy\">\n                            </div>\n                                                        <div class=\"sidebar-post-info\">\n                                <span class=\"sidebar-post-cat\"></span>\n                                <h4 class=\"sidebar-post-title\">Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?</h4>\n                                <span class=\"sidebar-post-date\">Nov 12, 2026</span>\n                            </div>\n                        </a>\n                                                <a href=\"/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are\" class=\"sidebar-post-item\">\n                                                        <div class=\"sidebar-post-thumb\">\n                                <img src=\"/assets/uploads/blog/0123b4d5-d987-4a24-ae7f-ed3226507fd9.png\" alt=\"Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?\" loading=\"lazy\">\n                            </div>\n                                                        <div class=\"sidebar-post-info\">\n                                <span class=\"sidebar-post-cat\"></span>\n                                <h4 class=\"sidebar-post-title\">Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?</h4>\n                                <span class=\"sidebar-post-date\">Oct 26, 2026</span>\n                            </div>\n                        </a>\n                                            </div>\n                </div>\n                \n                <!-- Card 3: Quick Direct Contact -->\n                <div class=\"sidebar-widget-card sidebar-contact-widget\">\n                    <h3 class=\"widget-card-heading\">Questions? Talk to Us</h3>\n                    <p class=\"sidebar-contact-text\">We are here to help you choose the right treatment with zero pressure.</p>\n                    <a href=\"tel:+14039713842\" class=\"sidebar-phone-btn\">\n                        <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n                        (403) 971-3842\n                    </a>\n                </div>\n\n            </aside>\n        </div>\n\n        <!-- 3. RELATED ARTICLES BOTTOM GRID (FULL WIDTH) -->\n                <section class=\"post-bottom-related\">\n            <div class=\"section-title-wrap\">\n                <span class=\"section-badge\">Keep Reading</span>\n                <h3 class=\"section-heading\">More Aesthetic Insights</h3>\n            </div>\n            <div class=\"related-articles-grid\">\n                                <article class=\"related-article-card\">\n                    <a href=\"/blog/facial-before-a-big-event-how-far-in-advance-should-you-book\" class=\"related-article-link\">\n                                                <div class=\"related-img-wrap\">\n                            <img src=\"/assets/uploads/blog/6ef35dba-f567-4dcd-8bf2-818d1c2f39b3.png\" alt=\"Facial Before a Big Event: How Far in Advance Should You Book?\" loading=\"lazy\">\n                        </div>\n                                                <div class=\"related-body\">\n                            <span class=\"related-cat\"></span>\n                            <h4 class=\"related-title\">Facial Before a Big Event: How Far in Advance Should You Book?</h4>\n                            <span class=\"related-date\">November 13, 2026</span>\n                        </div>\n                    </a>\n                </article>\n                                <article class=\"related-article-card\">\n                    <a href=\"/blog/microneedling-vs-chemical-peel-which-treatment-targets-texture-pigmentation-or-a\" class=\"related-article-link\">\n                                                <div class=\"related-img-wrap\">\n                            <img src=\"/assets/uploads/blog/4ee70db4-e97b-4869-a5c6-02b0bb0704e8.png\" alt=\"Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?\" loading=\"lazy\">\n                        </div>\n                                                <div class=\"related-body\">\n                            <span class=\"related-cat\"></span>\n                            <h4 class=\"related-title\">Microneedling vs Chemical Peel: Which Treatment Targets Texture, Pigmentation or Acne Marks?</h4>\n                            <span class=\"related-date\">November 12, 2026</span>\n                        </div>\n                    </a>\n                </article>\n                                <article class=\"related-article-card\">\n                    <a href=\"/blog/dehydrated-vs-dry-skin-why-do-people-think-that-dry-skin-and-dehydrated-skin-are\" class=\"related-article-link\">\n                                                <div class=\"related-img-wrap\">\n                            <img src=\"/assets/uploads/blog/0123b4d5-d987-4a24-ae7f-ed3226507fd9.png\" alt=\"Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?\" loading=\"lazy\">\n                        </div>\n                                                <div class=\"related-body\">\n                            <span class=\"related-cat\"></span>\n                            <h4 class=\"related-title\">Dehydrated Vs Dry Skin: Why Do People Think That Dry Skin and Dehydrated Skin Are The Same?</h4>\n                            <span class=\"related-date\">October 26, 2026</span>\n                        </div>\n                    </a>\n                </article>\n                            </div>\n        </section>\n        \n    </div>\n</section>\n\n\n\n\n\n\n<!-- Booking Modal -->\n<link rel=\"stylesheet\" href=\"/booking-modal/assets/css/booking-modal.css\">\n\n<!-- Floating Book Button -->\n<button class=\"bm-float-btn open-booking-modal\" aria-label=\"Book Appointment\">\n    <i class=\"ph ph-calendar-blank\"></i>\n    <span class=\"bm-float-text\">Book Appointment</span>\n</button>\n\n<!-- Modal Overlay -->\n<div class=\"bm-overlay\" id=\"bookingModal\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Book an Appointment\">\n    <div class=\"bm-modal-wrap\">\n\n        <!-- Customer Sidebar (desktop only — shown after returning customer login) -->\n        <div class=\"bm-customer-sidebar\" id=\"bmCustomerSidebar\" style=\"display:none\" aria-label=\"Your upcoming appointments\"></div>\n\n        <!-- Modal Card -->\n        <div class=\"bm-card\">\n            <!-- Header -->\n            <div class=\"bm-header\">\n                <div class=\"bm-logo\">\n                    <span class=\"bm-logo-glore\">GLORE</span>\n                    <span class=\"bm-logo-sep\"></span>\n                    <span class=\"bm-logo-aesthetic\">AESTHETIC</span>\n                </div>\n                <button class=\"bm-close\" id=\"bmClose\" aria-label=\"Close booking modal\">\n                    <i class=\"ph ph-x\"></i>\n                </button>\n            </div>\n\n            <!-- Mobile welcome pill (hidden until logged in) -->\n            <div class=\"bm-mobile-pill\" id=\"bmMobilePill\" style=\"display:none\"></div>\n\n            <!-- Step Indicator -->\n            <div class=\"bm-steps\" id=\"bmSteps\">\n                <div class=\"bm-step active\" data-step=\"1\">\n                    <div class=\"bm-step-dot\"><span>1</span></div>\n                    <div class=\"bm-step-label\">Service</div>\n                </div>\n                <div class=\"bm-step-line\"></div>\n                <div class=\"bm-step\" data-step=\"2\">\n                    <div class=\"bm-step-dot\"><span>2</span></div>\n                    <div class=\"bm-step-label\">Date &amp; Time</div>\n                </div>\n                <div class=\"bm-step-line\"></div>\n                <div class=\"bm-step\" data-step=\"3\">\n                    <div class=\"bm-step-dot\"><span>3</span></div>\n                    <div class=\"bm-step-label\">Details</div>\n                </div>\n                <div class=\"bm-step-line\"></div>\n                <div class=\"bm-step\" data-step=\"4\">\n                    <div class=\"bm-step-dot\"><span>4</span></div>\n                    <div class=\"bm-step-label\">Confirm</div>\n                </div>\n            </div>\n\n            <!-- Step Content -->\n            <div class=\"bm-body\" id=\"bmBody\">\n\n                <!-- STEP 1: Service Selection -->\n                <div class=\"bm-step-panel active\" id=\"bmStep1\">\n                    <p class=\"bm-step-intro\">Select up to 2 services for your appointment.</p>\n                    <div class=\"bm-max-notice\" id=\"bmMaxServiceNotice\" style=\"display:none\">\n                        <i class=\"ph ph-warning\"></i> Maximum 2 services per appointment. Remove one to add another.\n                    </div>\n\n                    <!-- Pre-select banner (shown when arriving from a service page) -->\n                    <div class=\"bm-preselect-banner\" id=\"bmPreSelectBanner\" style=\"display:none\">\n                        <i class=\"ph ph-check-circle\"></i>\n                        <span><strong class=\"bm-banner-svc-name\"></strong> has been pre-selected.</span>\n                        <div class=\"bm-banner-actions\">\n                            <button class=\"bm-banner-btn\" id=\"bmBannerAddMore\">+ Add more services</button>\n                            <button class=\"bm-banner-btn bm-banner-btn-primary\" id=\"bmBannerContinue\">Continue with just this →</button>\n                        </div>\n                    </div>\n\n                    <!-- Category filter dropdown -->\n                    <div class=\"bm-cat-filter\">\n                        <select class=\"bm-cat-select\" id=\"bmCatSelect\" aria-label=\"Filter by category\">\n                            <option value=\"all\">All Services</option>\n                            <option value=\"Skin Treatments\">Skin Treatments</option>\n                            <option value=\"Brow Services\">Brow Services</option>\n                            <option value=\"Waxing\">Waxing</option>\n                        </select>\n                    </div>\n\n                    <div class=\"bm-services-grid\" id=\"bmServicesGrid\">\n                        <div class=\"bm-loading\"><i class=\"ph ph-circle-notch ph-spin\"></i> Loading services…</div>\n                    </div>\n\n                    <!-- Multi-service selection strip -->\n                    <div class=\"bm-selection-strip\" id=\"bmSelectionStrip\" style=\"display:none\"></div>\n\n                    <p class=\"bm-footer-note\"><i class=\"ph ph-phone\"></i> Questions? Call <a href=\"tel:+14039713842\">(403) 971-3842</a></p>\n                </div>\n\n                <!-- STEP 2: Date & Time -->\n                <div class=\"bm-step-panel\" id=\"bmStep2\">\n                    <div class=\"bm-dt-layout\">\n                        <div class=\"bm-calendar-wrap\">\n                            <div class=\"bm-cal-nav\">\n                                <button class=\"bm-cal-prev\" id=\"bmCalPrev\" aria-label=\"Previous month\"><i class=\"ph ph-caret-left\"></i></button>\n                                <span class=\"bm-cal-title\" id=\"bmCalTitle\"></span>\n                                <button class=\"bm-cal-next\" id=\"bmCalNext\" aria-label=\"Next month\"><i class=\"ph ph-caret-right\"></i></button>\n                            </div>\n                            <div class=\"bm-cal-grid\" id=\"bmCalGrid\"></div>\n                            <!-- Calendar legend -->\n                            <div class=\"bm-cal-legend\" id=\"bmCalLegend\"></div>\n                        </div>\n                        <div class=\"bm-slots-wrap\" id=\"bmSlotsWrap\">\n                            <div class=\"bm-slots-placeholder\">\n                                <i class=\"ph ph-calendar-blank\"></i>\n                                <p>Select a date to see available times</p>\n                            </div>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- STEP 3: Customer Details -->\n                <div class=\"bm-step-panel\" id=\"bmStep3\">\n                    <div class=\"bm-customer-type\" id=\"bmCustomerType\">\n                        <button class=\"bm-type-btn active\" data-type=\"new\">New Customer</button>\n                        <button class=\"bm-type-btn\" data-type=\"returning\">Already have an account?</button>\n                    </div>\n\n                    <!-- New customer form -->\n                    <div id=\"bmNewForm\">\n                        <div class=\"bm-row-2\">\n                            <div class=\"bm-field\">\n                                <label class=\"bm-label\">First Name <span class=\"bm-req\">*</span></label>\n                                <input type=\"text\" class=\"bm-input\" id=\"bmFirstName\" placeholder=\"Sarah\" autocomplete=\"given-name\">\n                            </div>\n                            <div class=\"bm-field\">\n                                <label class=\"bm-label\">Last Name <span class=\"bm-req\">*</span></label>\n                                <input type=\"text\" class=\"bm-input\" id=\"bmLastName\" placeholder=\"Johnson\" autocomplete=\"family-name\">\n                            </div>\n                        </div>\n                        <div class=\"bm-field\">\n                            <label class=\"bm-label\">Phone Number <span class=\"bm-req\">*</span></label>\n                            <div class=\"bm-phone-wrap\">\n                                <span class=\"bm-phone-prefix\"><i class=\"ph ph-device-mobile\"></i> +1</span>\n                                <input type=\"tel\" class=\"bm-input bm-phone-input\" id=\"bmPhone\" placeholder=\"403-555-0123\" autocomplete=\"tel\">\n                            </div>\n                        </div>\n                        <div class=\"bm-field\">\n                            <label class=\"bm-label\">Email Address <span class=\"bm-req\">*</span></label>\n                            <div class=\"bm-email-wrap\">\n                                <i class=\"ph ph-envelope bm-input-icon\"></i>\n                                <input type=\"email\" class=\"bm-input bm-has-icon\" id=\"bmEmail\" placeholder=\"sarah@email.com\" autocomplete=\"email\">\n                            </div>\n                        </div>\n                        <button class=\"bm-btn bm-btn-outline bm-btn-full\" id=\"bmSendOtp\">\n                            <i class=\"ph ph-paper-plane-tilt\"></i> Send Verification Code\n                        </button>\n                        <div class=\"bm-otp-wrap\" id=\"bmOtpWrap\" style=\"display:none\">\n                            <div class=\"bm-field\">\n                                <label class=\"bm-label\">6-Digit Verification Code <span class=\"bm-req\">*</span></label>\n                                <input type=\"text\" class=\"bm-input bm-otp-input\" id=\"bmOtpCode\" placeholder=\"123456\" maxlength=\"6\" inputmode=\"numeric\">\n                            </div>\n                            <div class=\"bm-otp-actions\">\n                                <button class=\"bm-btn bm-btn-primary bm-btn-sm\" id=\"bmVerifyOtp\">Verify Code</button>\n                                <button class=\"bm-resend\" id=\"bmResend\" disabled=\"\">Resend code (<span id=\"bmResendTimer\">60</span>s)</button>\n                            </div>\n                            <div class=\"bm-otp-status\" id=\"bmOtpStatus\"></div>\n                        </div>\n                        <div class=\"bm-field bm-mt\">\n                            <label class=\"bm-label\">Comments (optional)</label>\n                            <textarea class=\"bm-input bm-textarea\" id=\"bmNotes\" placeholder=\"Any special requests or notes…\" rows=\"3\"></textarea>\n                        </div>\n                        <!-- Honeypot -->\n                        <input type=\"text\" name=\"website\" id=\"bmHoneypot\" style=\"display:none\" tabindex=\"-1\" autocomplete=\"off\">\n                    </div>\n\n                    <!-- Returning customer form — OTP based (no password needed) -->\n                    <div id=\"bmReturningForm\" style=\"display:none\">\n                        <p class=\"bm-returning-hint\"><i class=\"ph ph-info\"></i> Enter your email and verify — we'll auto-fill your saved details.</p>\n                        <div class=\"bm-field\">\n                            <label class=\"bm-label\">Email Address <span class=\"bm-req\">*</span></label>\n                            <div class=\"bm-email-wrap\">\n                                <i class=\"ph ph-envelope bm-input-icon\"></i>\n                                <input type=\"email\" class=\"bm-input bm-has-icon\" id=\"bmRetEmail\" placeholder=\"sarah@email.com\" autocomplete=\"email\">\n                            </div>\n                        </div>\n                        <button class=\"bm-btn bm-btn-outline bm-btn-full\" id=\"bmRetSendOtp\">\n                            <i class=\"ph ph-paper-plane-tilt\"></i> Send Verification Code\n                        </button>\n                        <div class=\"bm-otp-wrap\" id=\"bmRetOtpWrap\" style=\"display:none\">\n                            <div class=\"bm-field\">\n                                <label class=\"bm-label\">6-Digit Verification Code <span class=\"bm-req\">*</span></label>\n                                <input type=\"text\" class=\"bm-input bm-otp-input\" id=\"bmRetOtpCode\" placeholder=\"123456\" maxlength=\"6\" inputmode=\"numeric\">\n                            </div>\n                            <div class=\"bm-otp-actions\">\n                                <button class=\"bm-btn bm-btn-primary bm-btn-sm\" id=\"bmRetVerifyOtp\">Verify Code</button>\n                                <button class=\"bm-resend\" id=\"bmRetResend\" disabled=\"\">Resend code (<span id=\"bmRetResendTimer\">60</span>s)</button>\n                            </div>\n                        </div>\n                        <div class=\"bm-otp-status\" id=\"bmLoginStatus\"></div>\n                        <div class=\"bm-field bm-mt\">\n                            <label class=\"bm-label\">Comments (optional)</label>\n                            <textarea class=\"bm-input bm-textarea\" id=\"bmRetNotes\" placeholder=\"Any special requests or notes…\" rows=\"3\"></textarea>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- STEP 4: Confirmation Summary -->\n                <div class=\"bm-step-panel\" id=\"bmStep4\">\n                    <div class=\"bm-confirm-header\">\n                        <i class=\"ph ph-check-circle bm-confirm-icon\"></i>\n                        <p class=\"bm-confirm-title\">Almost done! Review your appointment.</p>\n                    </div>\n                    <div class=\"bm-summary\" id=\"bmSummary\"></div>\n                </div>\n\n                <!-- SUCCESS SCREEN -->\n                <div class=\"bm-step-panel\" id=\"bmSuccess\">\n                    <div class=\"bm-success-wrap\">\n                        <div class=\"bm-success-icon\"><i class=\"ph ph-sparkle\"></i></div>\n                        <h3 class=\"bm-success-title\">Booking Confirmed!</h3>\n                        <p class=\"bm-success-msg\" id=\"bmSuccessMsg\"></p>\n                        <p class=\"bm-success-note\">We'll send a reminder 24 hours before your appointment.<br>Questions? Call <a href=\"tel:+14039713842\">(403) 971-3842</a></p>\n                        <div class=\"bm-success-actions\">\n                            <button class=\"bm-btn bm-btn-outline\" id=\"bmBookAnother\"><i class=\"ph ph-calendar-plus\"></i> Book Another</button>\n                            <button class=\"bm-btn bm-btn-ghost bm-receipt-btn\" id=\"bmDownloadReceipt\"><i class=\"ph ph-download-simple\"></i> Receipt</button>\n                            <button class=\"bm-btn bm-btn-primary\" id=\"bmSuccessClose\">Close</button>\n                        </div>\n                    </div>\n                </div>\n\n            </div><!-- /.bm-body -->\n\n            <!-- Footer Nav -->\n            <div class=\"bm-footer\" id=\"bmFooter\">\n                <button class=\"bm-btn bm-btn-ghost\" id=\"bmBack\" style=\"visibility:hidden\">\n                    <i class=\"ph ph-arrow-left\"></i> Back\n                </button>\n                <div class=\"bm-footer-status\" id=\"bmFooterStatus\"></div>\n                <button class=\"bm-btn bm-btn-primary\" id=\"bmNext\" disabled=\"\">\n                    Continue <i class=\"ph ph-arrow-right\"></i>\n                </button>\n            </div>\n\n        </div><!-- /.bm-card -->\n    </div><!-- /.bm-modal-wrap -->\n</div><!-- /.bm-overlay -->"
+}

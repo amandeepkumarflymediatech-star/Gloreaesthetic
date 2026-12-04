@@ -1,0 +1,843 @@
+{
+  "url": "https://gloreaesthetic.ca/blog/?cat=Skin+Care",
+  "finalUrl": "https://gloreaesthetic.ca/blog/?cat=Skin+Care",
+  "pathname": "/blog/",
+  "slug": "blog__q_cat-Skin-Care",
+  "status": 200,
+  "seo": {
+    "title": "Beauty & Skin Care Tips Chestermere | Glore Blog",
+    "description": "Explore expert beauty, skin care, waxing and brow care tips from Glore Aesthetic in Chestermere. Learn how to glow with confidence.",
+    "keywords": "",
+    "robots": "index, follow",
+    "canonical": "",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Glore Aesthetic",
+      "og:title": "Beauty & Skin Care Tips Chestermere | Glore Blog",
+      "og:description": "Explore expert beauty, skin care, waxing and brow care tips from Glore Aesthetic in Chestermere. Learn how to glow with confidence.",
+      "og:image": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Beauty & Skin Care Tips Chestermere | Glore Blog",
+      "twitter:description": "Explore expert beauty, skin care, waxing and brow care tips from Glore Aesthetic in Chestermere. Learn how to glow with confidence.",
+      "twitter:image": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/assets/images/favicon.svg",
+        "type": "image/svg+xml",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "icon",
+        "href": "/assets/images/logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "alternates": [],
+    "stylesheets": [
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/style.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/animations.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/blog.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "otherMeta": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "UTF-8",
+        "content": ""
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Explore expert beauty, skin care, waxing and brow care tips from Glore Aesthetic in Chestermere. Learn how to glow with confidence."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      }
+    ],
+    "links": [
+      {
+        "rel": "icon",
+        "href": "/assets/images/favicon.svg",
+        "type": "image/svg+xml",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "icon",
+        "href": "/assets/images/logo.png",
+        "type": "image/png",
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/style.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/animations.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/css/blog.css",
+        "type": null,
+        "sizes": null,
+        "hreflang": null,
+        "media": null
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BeautySalon",
+            "@id": "https://gloreaesthetic.ca/#beautysalon",
+            "name": "Glore Aesthetic",
+            "alternateName": "Glore Aesthetic Chestermere",
+            "url": "https://gloreaesthetic.ca/",
+            "logo": {
+              "@type": "ImageObject",
+              "@id": "https://gloreaesthetic.ca/#logo",
+              "url": "ADD-EXACT-LOGO-IMAGE-URL-HERE",
+              "contentUrl": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg",
+              "caption": "Glore Aesthetic"
+            },
+            "image": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg",
+            "description": "Glore Aesthetic is a beauty salon in Chestermere, Alberta, offering personalized facials, advanced skin treatments, waxing, brow shaping, brow tinting and brow lamination services.",
+            "telephone": "+1-403-971-3842",
+            "email": "gloreaesthetic@gmail.com",
+            "priceRange": "$$",
+            "currenciesAccepted": "CAD",
+            "paymentAccepted": "Cash, Credit Card, Debit Card",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "214 West Creek Mews",
+              "addressLocality": "Chestermere",
+              "addressRegion": "AB",
+              "postalCode": "T1X 1S1",
+              "addressCountry": "CA"
+            },
+            "areaServed": [
+              {
+                "@type": "City",
+                "name": "Chestermere"
+              },
+              {
+                "@type": "City",
+                "name": "Calgary"
+              },
+              {
+                "@type": "AdministrativeArea",
+                "name": "Alberta"
+              }
+            ],
+            "knowsAbout": [
+              "Skin treatments",
+              "Facials",
+              "Dermaplaning",
+              "Waxing",
+              "Eyebrow shaping",
+              "Brow tinting",
+              "Brow lamination",
+              "Beauty and skincare"
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Glore Aesthetic Services",
+              "itemListElement": [
+                {
+                  "@type": "OfferCatalog",
+                  "name": "Skin Treatments",
+                  "url": "https://gloreaesthetic.ca/skin-treatments/",
+                  "itemListElement": [
+                    {
+                      "@type": "Offer",
+                      "price": "90.00",
+                      "priceCurrency": "CAD",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Oxygen Facial",
+                        "url": "https://gloreaesthetic.ca/skin-treatments/",
+                        "provider": {
+                          "@id": "https://gloreaesthetic.ca/#beautysalon"
+                        }
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "90.00",
+                      "priceCurrency": "CAD",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Hydrating Glow Facial",
+                        "url": "https://gloreaesthetic.ca/skin-treatments/",
+                        "provider": {
+                          "@id": "https://gloreaesthetic.ca/#beautysalon"
+                        }
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "90.00",
+                      "priceCurrency": "CAD",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Age Defying Facial",
+                        "url": "https://gloreaesthetic.ca/skin-treatments/",
+                        "provider": {
+                          "@id": "https://gloreaesthetic.ca/#beautysalon"
+                        }
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "65.00",
+                      "priceCurrency": "CAD",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Radiance Reset Facial",
+                        "url": "https://gloreaesthetic.ca/skin-treatments/",
+                        "provider": {
+                          "@id": "https://gloreaesthetic.ca/#beautysalon"
+                        }
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "70.00",
+                      "priceCurrency": "CAD",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Pregnancy Glow Facial",
+                        "url": "https://gloreaesthetic.ca/skin-treatments/",
+                        "provider": {
+                          "@id": "https://gloreaesthetic.ca/#beautysalon"
+                        }
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "90.00",
+                      "priceCurrency": "CAD",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Dermaplaning Facial",
+                        "url": "https://gloreaesthetic.ca/skin-treatments/",
+                        "provider": {
+                          "@id": "https://gloreaesthetic.ca/#beautysalon"
+                        }
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "30.00",
+                      "priceCurrency": "CAD",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Classic Dermaplaning",
+                        "url": "https://gloreaesthetic.ca/skin-treatments/",
+                        "provider": {
+                          "@id": "https://gloreaesthetic.ca/#beautysalon"
+                        }
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "95.00",
+                      "priceCurrency": "CAD",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Back Facial",
+                        "url": "https://gloreaesthetic.ca/skin-treatments/",
+                        "provider": {
+                          "@id": "https://gloreaesthetic.ca/#beautysalon"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "@type": "OfferCatalog",
+                  "name": "Waxing Services",
+                  "url": "https://gloreaesthetic.ca/waxing-services/"
+                },
+                {
+                  "@type": "OfferCatalog",
+                  "name": "Brow Services",
+                  "url": "https://gloreaesthetic.ca/brow-services/",
+                  "itemListElement": [
+                    {
+                      "@type": "Offer",
+                      "price": "25.00",
+                      "priceCurrency": "CAD",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Brow Mapping and Shaping",
+                        "provider": {
+                          "@id": "https://gloreaesthetic.ca/#beautysalon"
+                        }
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "45.00",
+                      "priceCurrency": "CAD",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Brow Lamination",
+                        "provider": {
+                          "@id": "https://gloreaesthetic.ca/#beautysalon"
+                        }
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "25.00",
+                      "priceCurrency": "CAD",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Brow Tinting",
+                        "provider": {
+                          "@id": "https://gloreaesthetic.ca/#beautysalon"
+                        }
+                      }
+                    },
+                    {
+                      "@type": "Offer",
+                      "price": "90.00",
+                      "priceCurrency": "CAD",
+                      "itemOffered": {
+                        "@type": "Service",
+                        "name": "Brow Trio",
+                        "provider": {
+                          "@id": "https://gloreaesthetic.ca/#beautysalon"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://gloreaesthetic.ca/#website",
+            "url": "https://gloreaesthetic.ca/",
+            "name": "Glore Aesthetic",
+            "description": "Beauty salon and skincare services in Chestermere, Alberta.",
+            "publisher": {
+              "@id": "https://gloreaesthetic.ca/#beautysalon"
+            },
+            "inLanguage": "en-CA"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://gloreaesthetic.ca/#webpage",
+            "url": "https://gloreaesthetic.ca/",
+            "name": "Best Beauty Salon in Chestermere - Glore Aesthetic",
+            "description": "Discover personalized facials, skin treatments, waxing and brow services at Glore Aesthetic in Chestermere, Alberta.",
+            "isPartOf": {
+              "@id": "https://gloreaesthetic.ca/#website"
+            },
+            "about": {
+              "@id": "https://gloreaesthetic.ca/#beautysalon"
+            },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://gloreaesthetic.ca/assets/images/hero/hero-main.jpg"
+            },
+            "inLanguage": "en-CA"
+          }
+        ]
+      }
+    ]
+  },
+  "headings": [
+    {
+      "level": 1,
+      "text": "Skincare Tips & Expert Advice"
+    },
+    {
+      "level": 2,
+      "text": "Factors That Cause Post-Inflammatory Pigmentation on The Skin After Irritation Or Acne"
+    },
+    {
+      "level": 2,
+      "text": "What Is Polynucleotide Treatment and Its Benefits?"
+    },
+    {
+      "level": 4,
+      "text": "Quick Links"
+    },
+    {
+      "level": 4,
+      "text": "Services"
+    },
+    {
+      "level": 4,
+      "text": "Contact Us"
+    },
+    {
+      "level": 3,
+      "text": "Booking Confirmed!"
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "tag": "div",
+      "id": null,
+      "className": "topbar",
+      "headings": [],
+      "text": "214 West Creek Mews, Chestermere AB Confidence, Beauty & You (403) 971-3842",
+      "images": [],
+      "links": [
+        {
+          "text": "(403) 971-3842",
+          "href": "tel:+14039713842"
+        },
+        {
+          "text": "",
+          "href": "https://www.instagram.com/gloreaesthetic"
+        },
+        {
+          "text": "",
+          "href": "https://www.facebook.com/gloreaesthetic333"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "tag": "div",
+      "id": "mobile-drawer",
+      "className": "mobile-drawer",
+      "headings": [],
+      "text": "Home About Services Gallery Contact Book Appointment",
+      "images": [],
+      "links": [
+        {
+          "text": "Home",
+          "href": "/"
+        },
+        {
+          "text": "About",
+          "href": "/about-us/"
+        },
+        {
+          "text": "Services",
+          "href": "/skin-treatments/"
+        },
+        {
+          "text": "Gallery",
+          "href": "/gallery/"
+        },
+        {
+          "text": "Contact",
+          "href": "/contact-us/"
+        },
+        {
+          "text": "Book Appointment",
+          "href": "/book-appointment/"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "blog-hero",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Skincare Tips & Expert Advice"
+        }
+      ],
+      "text": "Our Journal Skincare Tips & Expert Advice Insights, guides, and treatment wisdom from the Glore Aesthetic team. All Laser Hair Removal Skin Care Skin Tips",
+      "images": [],
+      "links": [
+        {
+          "text": "All",
+          "href": "/blog/"
+        },
+        {
+          "text": "Laser Hair Removal",
+          "href": "/blog/?cat=Laser+Hair+Removal"
+        },
+        {
+          "text": "Skin Care",
+          "href": "/blog/?cat=Skin+Care"
+        },
+        {
+          "text": "Skin Tips",
+          "href": "/blog/?cat=Skin+Tips"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "id": null,
+      "className": "blog-section",
+      "headings": [
+        {
+          "level": 2,
+          "text": "Factors That Cause Post-Inflammatory Pigmentation on The Skin After Irritation Or Acne"
+        },
+        {
+          "level": 2,
+          "text": "What Is Polynucleotide Treatment and Its Benefits?"
+        }
+      ],
+      "text": "Skin Care Factors That Cause Post-Inflammatory Pigmentation on The Skin After Irritation Or Acne Post-inflammatory hyperpigmentation, also called PIH, tends to appear after skin irritation or an acne breakout. They ca… Oct 16, 2026 · 4 min read Read More → Skin Care What Is Polynucleotide Treatment and Its Benefits? Polynucleotides are small chains of fish DNA infused within a gel that are injected under the skin to activate tissue re… Aug 19, 2026 · 3 min read Read More →",
+      "images": [
+        {
+          "src": "/assets/uploads/blog/c2898589-0001-4b86-86f9-243ab9af1896.png",
+          "alt": "Factors That Cause Post-Inflammatory Pigmentation on The Skin After Irritation Or Acne"
+        },
+        {
+          "src": "https://img.magnific.com/free-photo/close-up-woman-lip-filler-procedure_23-2149315541.jpg",
+          "alt": "What Is Polynucleotide Treatment and Its Benefits?"
+        }
+      ],
+      "links": [
+        {
+          "text": "",
+          "href": "/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o"
+        },
+        {
+          "text": "Factors That Cause Post-Inflammatory Pigmentation on The Skin After Irritation Or Acne",
+          "href": "/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o"
+        },
+        {
+          "text": "Read More →",
+          "href": "/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o"
+        },
+        {
+          "text": "",
+          "href": "/blog/what-is-polynucleotide-treatment-and-its-benefits"
+        },
+        {
+          "text": "What Is Polynucleotide Treatment and Its Benefits?",
+          "href": "/blog/what-is-polynucleotide-treatment-and-its-benefits"
+        },
+        {
+          "text": "Read More →",
+          "href": "/blog/what-is-polynucleotide-treatment-and-its-benefits"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "tag": "div",
+      "id": "bookingModal",
+      "className": "bm-overlay",
+      "headings": [
+        {
+          "level": 3,
+          "text": "Booking Confirmed!"
+        }
+      ],
+      "text": "GLORE AESTHETIC 1 Service 2 Date & Time 3 Details 4 Confirm Select up to 2 services for your appointment. Maximum 2 services per appointment. Remove one to add another. has been pre-selected. + Add more services Continue with just this → All Services Skin Treatments Brow Services Waxing Loading services… Questions? Call (403) 971-3842 Select a date to see available times New Customer Already have an account? First Name * Last Name * Phone Number * +1 Email Address * Send Verification Code 6-Digit Verification Code * Verify Code Resend code (60s) Comments (optional) Enter your email and verify — we'll auto-fill your saved details. Email Address * Send Verification Code 6-Digit Verification Code * Verify Code Resend code (60s) Comments (optional) Almost done! Review your appointment. Booking Confirmed! We'll send a reminder 24 hours before your appointment.Questions? Call (403) 971-3842 Book Another Receipt Close Back Continue",
+      "images": [],
+      "links": [
+        {
+          "text": "(403) 971-3842",
+          "href": "tel:+14039713842"
+        },
+        {
+          "text": "(403) 971-3842",
+          "href": "tel:+14039713842"
+        }
+      ]
+    }
+  ],
+  "forms": [],
+  "media": [
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/images/logo.png",
+      "localPublicPath": "/assets/images/logo.png",
+      "alt": "Glore Aesthetic",
+      "title": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "type": "image",
+      "originalUrl": "https://gloreaesthetic.ca/assets/uploads/blog/c2898589-0001-4b86-86f9-243ab9af1896.png",
+      "localPublicPath": "/assets/uploads/blog/c2898589-0001-4b86-86f9-243ab9af1896.png",
+      "alt": "Factors That Cause Post-Inflammatory Pigmentation on The Skin After Irritation Or Acne",
+      "title": null,
+      "width": null,
+      "height": null
+    },
+    {
+      "type": "image",
+      "originalUrl": "https://img.magnific.com/free-photo/close-up-woman-lip-filler-procedure_23-2149315541.jpg",
+      "localPublicPath": "/external/img.magnific.com/free-photo/close-up-woman-lip-filler-procedure_23-2149315541.jpg",
+      "alt": "What Is Polynucleotide Treatment and Its Benefits?",
+      "title": null,
+      "width": null,
+      "height": null
+    }
+  ],
+  "internalLinks": [
+    {
+      "text": "GLORE AESTHETIC",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Blog",
+      "href": "/blog/",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "All",
+      "href": "/blog/",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/"
+    },
+    {
+      "text": "Laser Hair Removal",
+      "href": "/blog/?cat=Laser+Hair+Removal",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/?cat=Laser+Hair+Removal"
+    },
+    {
+      "text": "Skin Care",
+      "href": "/blog/?cat=Skin+Care",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/?cat=Skin+Care"
+    },
+    {
+      "text": "Skin Tips",
+      "href": "/blog/?cat=Skin+Tips",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/?cat=Skin+Tips"
+    },
+    {
+      "text": "",
+      "href": "/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o"
+    },
+    {
+      "text": "Factors That Cause Post-Inflammatory Pigmentation on The Skin After Irritation Or Acne",
+      "href": "/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o"
+    },
+    {
+      "text": "Read More →",
+      "href": "/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o"
+    },
+    {
+      "text": "",
+      "href": "/blog/what-is-polynucleotide-treatment-and-its-benefits",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits"
+    },
+    {
+      "text": "What Is Polynucleotide Treatment and Its Benefits?",
+      "href": "/blog/what-is-polynucleotide-treatment-and-its-benefits",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits"
+    },
+    {
+      "text": "Read More →",
+      "href": "/blog/what-is-polynucleotide-treatment-and-its-benefits",
+      "resolvedUrl": "https://gloreaesthetic.ca/blog/what-is-polynucleotide-treatment-and-its-benefits"
+    },
+    {
+      "text": "Home",
+      "href": "/",
+      "resolvedUrl": "https://gloreaesthetic.ca/"
+    },
+    {
+      "text": "About",
+      "href": "/about-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/about-us/"
+    },
+    {
+      "text": "Services",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Gallery",
+      "href": "/gallery/",
+      "resolvedUrl": "https://gloreaesthetic.ca/gallery/"
+    },
+    {
+      "text": "Contact",
+      "href": "/contact-us/",
+      "resolvedUrl": "https://gloreaesthetic.ca/contact-us/"
+    },
+    {
+      "text": "Skin Treatments",
+      "href": "/skin-treatments/",
+      "resolvedUrl": "https://gloreaesthetic.ca/skin-treatments/"
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "resolvedUrl": "https://gloreaesthetic.ca/book-appointment/"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "/privacy-policy/",
+      "resolvedUrl": "https://gloreaesthetic.ca/privacy-policy/"
+    },
+    {
+      "text": "Terms & Conditions",
+      "href": "/terms-conditions/",
+      "resolvedUrl": "https://gloreaesthetic.ca/terms-conditions/"
+    }
+  ],
+  "externalLinks": [
+    {
+      "text": "",
+      "href": "https://www.instagram.com/gloreaesthetic",
+      "resolvedUrl": "https://www.instagram.com/gloreaesthetic"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/gloreaesthetic333",
+      "resolvedUrl": "https://www.facebook.com/gloreaesthetic333"
+    },
+    {
+      "text": "",
+      "href": "https://www.instagram.com/gloreaesthetic",
+      "resolvedUrl": "https://www.instagram.com/gloreaesthetic"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/gloreaesthetic333",
+      "resolvedUrl": "https://www.facebook.com/gloreaesthetic333"
+    },
+    {
+      "text": "Flymedia Technology",
+      "href": "https://flymediatech.com/",
+      "resolvedUrl": "https://flymediatech.com/"
+    }
+  ],
+  "contentMarkdown": "214 West Creek Mews, Chestermere AB\n\n_Confidence, Beauty & You_\n\n[(403) 971-3842](tel:+14039713842)\n\n[](https://www.instagram.com/gloreaesthetic)[](https://www.facebook.com/gloreaesthetic333)\n\nOur Journal\n\n# Skincare Tips & _Expert Advice_\n\nInsights, guides, and treatment wisdom from the Glore Aesthetic team.\n\n[All](/blog/) [Laser Hair Removal](/blog/?cat=Laser+Hair+Removal) [Skin Care](/blog/?cat=Skin+Care) [Skin Tips](/blog/?cat=Skin+Tips)\n\n[![Factors That Cause Post-Inflammatory Pigmentation on The Skin After Irritation Or Acne](/assets/uploads/blog/c2898589-0001-4b86-86f9-243ab9af1896.png)](/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o)\n\nSkin Care\n\n## [Factors That Cause Post-Inflammatory Pigmentation on The Skin After Irritation Or Acne](/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o)\n\nPost-inflammatory hyperpigmentation, also called PIH, tends to appear after skin irritation or an acne breakout. They ca…\n\nOct 16, 2026 · 4 min read\n\n[Read More →](/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o)\n\n[![What Is Polynucleotide Treatment and Its Benefits?](https://img.magnific.com/free-photo/close-up-woman-lip-filler-procedure_23-2149315541.jpg)](/blog/what-is-polynucleotide-treatment-and-its-benefits)\n\nSkin Care\n\n## [What Is Polynucleotide Treatment and Its Benefits?](/blog/what-is-polynucleotide-treatment-and-its-benefits)\n\nPolynucleotides are small chains of fish DNA infused within a gel that are injected under the skin to activate tissue re…\n\nAug 19, 2026 · 3 min read\n\n[Read More →](/blog/what-is-polynucleotide-treatment-and-its-benefits)\n\n  Book Appointment\n\nGLORE AESTHETIC\n\n1\n\nService\n\n2\n\nDate & Time\n\n3\n\nDetails\n\n4\n\nConfirm\n\nSelect up to 2 services for your appointment.\n\nMaximum 2 services per appointment. Remove one to add another.\n\nhas been pre-selected.\n\n\\+ Add more services Continue with just this →\n\nAll Services Skin Treatments Brow Services Waxing\n\nLoading services…\n\nQuestions? Call [(403) 971-3842](tel:+14039713842)\n\nSelect a date to see available times\n\nNew Customer Already have an account?\n\nFirst Name \\* \n\nLast Name \\* \n\nPhone Number \\*\n\n+1 \n\nEmail Address \\*\n\nSend Verification Code\n\n6-Digit Verification Code \\* \n\nVerify Code Resend code (60s)\n\nComments (optional)\n\nEnter your email and verify — we'll auto-fill your saved details.\n\nEmail Address \\*\n\nSend Verification Code\n\n6-Digit Verification Code \\* \n\nVerify Code Resend code (60s)\n\nComments (optional)\n\nAlmost done! Review your appointment.\n\n### Booking Confirmed!\n\nWe'll send a reminder 24 hours before your appointment.  \nQuestions? Call [(403) 971-3842](tel:+14039713842)\n\nBook Another Receipt Close\n\nBack\n\nContinue",
+  "contentHtml": "<div class=\"topbar\">\n    <div class=\"topbar-inner\">\n        <div class=\"topbar-left\">\n            <i class=\"ph ph-map-pin\"></i>\n            <span>214 West Creek Mews, Chestermere AB</span>\n        </div>\n        <div class=\"topbar-center\">\n            <em>Confidence, Beauty &amp; You</em>\n        </div>\n        <div class=\"topbar-right\">\n            <a href=\"tel:+14039713842\" class=\"topbar-phone\">\n                <i class=\"ph ph-phone\"></i>\n                <span>(403) 971-3842</span>\n            </a>\n            <div class=\"topbar-socials\">\n                <a href=\"https://www.instagram.com/gloreaesthetic\" target=\"_blank\" rel=\"noopener\" aria-label=\"Instagram\">\n                    <i class=\"ph ph-instagram-logo\"></i>\n                </a>\n                <a href=\"https://www.facebook.com/gloreaesthetic333\" target=\"_blank\" rel=\"noopener\" aria-label=\"Facebook\">\n                    <i class=\"ph ph-facebook-logo\"></i>\n                </a>\n            </div>\n        </div>\n    </div>\n</div>\n\n\n<!-- Mobile Drawer -->\n<div class=\"mobile-drawer\" id=\"mobile-drawer\" aria-hidden=\"true\">\n    <button class=\"drawer-close\" id=\"drawer-close\" aria-label=\"Close menu\">\n        <i class=\"ph ph-x\"></i>\n    </button>\n    \n</div>\n<div class=\"drawer-overlay\" id=\"drawer-overlay\"></div>\n\n<!-- Hero -->\n<section class=\"blog-hero\">\n    <div class=\"container\">\n        <p style=\"font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--color-accent);margin-bottom:10px\">Our Journal</p>\n        <h1>Skincare Tips &amp; <em>Expert Advice</em></h1>\n        <p>Insights, guides, and treatment wisdom from the Glore Aesthetic team.</p>\n\n                <div class=\"blog-filter\" style=\"margin-top:28px\">\n            <a href=\"/blog/\" class=\"\">All</a>\n                        <a href=\"/blog/?cat=Laser+Hair+Removal\" class=\"\">Laser Hair Removal</a>\n                        <a href=\"/blog/?cat=Skin+Care\" class=\"active\">Skin Care</a>\n                        <a href=\"/blog/?cat=Skin+Tips\" class=\"\">Skin Tips</a>\n                    </div>\n            </div>\n</section>\n\n<!-- Posts Grid -->\n<section class=\"blog-section\">\n    <div class=\"container\">\n                <div class=\"blog-grid\">\n                        <article class=\"blog-card\">\n                                <a href=\"/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o\">\n                    <img src=\"/assets/uploads/blog/c2898589-0001-4b86-86f9-243ab9af1896.png\" alt=\"Factors That Cause Post-Inflammatory Pigmentation on The Skin After Irritation Or Acne\" class=\"blog-card-img\" loading=\"lazy\">\n                </a>\n                                <div class=\"blog-card-body\">\n                                        <span class=\"blog-card-cat\">Skin Care</span>\n                                        <h2 class=\"blog-card-title\">\n                        <a href=\"/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o\">Factors That Cause Post-Inflammatory Pigmentation on The Skin After Irritation Or Acne</a>\n                    </h2>\n                                        <p class=\"blog-card-excerpt\">Post-inflammatory hyperpigmentation, also called PIH, tends to appear after skin irritation or an acne breakout. They ca…</p>\n                                        <div class=\"blog-card-meta\">\n                        <span>Oct 16, 2026</span>\n                                                <span>· 4 min read</span>\n                                            </div>\n                    <a href=\"/blog/factors-that-cause-post-inflammatory-pigmentation-on-the-skin-after-irritation-o\" class=\"blog-card-read-more\">Read More →</a>\n                </div>\n            </article>\n                        <article class=\"blog-card\">\n                                <a href=\"/blog/what-is-polynucleotide-treatment-and-its-benefits\">\n                    <img src=\"https://img.magnific.com/free-photo/close-up-woman-lip-filler-procedure_23-2149315541.jpg\" alt=\"What Is Polynucleotide Treatment and Its Benefits?\" class=\"blog-card-img\" loading=\"lazy\">\n                </a>\n                                <div class=\"blog-card-body\">\n                                        <span class=\"blog-card-cat\">Skin Care</span>\n                                        <h2 class=\"blog-card-title\">\n                        <a href=\"/blog/what-is-polynucleotide-treatment-and-its-benefits\">What Is Polynucleotide Treatment and Its Benefits?</a>\n                    </h2>\n                                        <p class=\"blog-card-excerpt\">Polynucleotides are small chains of fish DNA infused within a gel that are injected under the skin to activate tissue re…</p>\n                                        <div class=\"blog-card-meta\">\n                        <span>Aug 19, 2026</span>\n                                                <span>· 3 min read</span>\n                                            </div>\n                    <a href=\"/blog/what-is-polynucleotide-treatment-and-its-benefits\" class=\"blog-card-read-more\">Read More →</a>\n                </div>\n            </article>\n                    </div>\n\n        \n            </div>\n</section>\n\n\n\n\n\n<!-- Booking Modal -->\n<link rel=\"stylesheet\" href=\"/booking-modal/assets/css/booking-modal.css\">\n\n<!-- Floating Book Button -->\n<button class=\"bm-float-btn open-booking-modal\" aria-label=\"Book Appointment\">\n    <i class=\"ph ph-calendar-blank\"></i>\n    <span class=\"bm-float-text\">Book Appointment</span>\n</button>\n\n<!-- Modal Overlay -->\n<div class=\"bm-overlay\" id=\"bookingModal\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Book an Appointment\">\n    <div class=\"bm-modal-wrap\">\n\n        <!-- Customer Sidebar (desktop only — shown after returning customer login) -->\n        <div class=\"bm-customer-sidebar\" id=\"bmCustomerSidebar\" style=\"display:none\" aria-label=\"Your upcoming appointments\"></div>\n\n        <!-- Modal Card -->\n        <div class=\"bm-card\">\n            <!-- Header -->\n            <div class=\"bm-header\">\n                <div class=\"bm-logo\">\n                    <span class=\"bm-logo-glore\">GLORE</span>\n                    <span class=\"bm-logo-sep\"></span>\n                    <span class=\"bm-logo-aesthetic\">AESTHETIC</span>\n                </div>\n                <button class=\"bm-close\" id=\"bmClose\" aria-label=\"Close booking modal\">\n                    <i class=\"ph ph-x\"></i>\n                </button>\n            </div>\n\n            <!-- Mobile welcome pill (hidden until logged in) -->\n            <div class=\"bm-mobile-pill\" id=\"bmMobilePill\" style=\"display:none\"></div>\n\n            <!-- Step Indicator -->\n            <div class=\"bm-steps\" id=\"bmSteps\">\n                <div class=\"bm-step active\" data-step=\"1\">\n                    <div class=\"bm-step-dot\"><span>1</span></div>\n                    <div class=\"bm-step-label\">Service</div>\n                </div>\n                <div class=\"bm-step-line\"></div>\n                <div class=\"bm-step\" data-step=\"2\">\n                    <div class=\"bm-step-dot\"><span>2</span></div>\n                    <div class=\"bm-step-label\">Date &amp; Time</div>\n                </div>\n                <div class=\"bm-step-line\"></div>\n                <div class=\"bm-step\" data-step=\"3\">\n                    <div class=\"bm-step-dot\"><span>3</span></div>\n                    <div class=\"bm-step-label\">Details</div>\n                </div>\n                <div class=\"bm-step-line\"></div>\n                <div class=\"bm-step\" data-step=\"4\">\n                    <div class=\"bm-step-dot\"><span>4</span></div>\n                    <div class=\"bm-step-label\">Confirm</div>\n                </div>\n            </div>\n\n            <!-- Step Content -->\n            <div class=\"bm-body\" id=\"bmBody\">\n\n                <!-- STEP 1: Service Selection -->\n                <div class=\"bm-step-panel active\" id=\"bmStep1\">\n                    <p class=\"bm-step-intro\">Select up to 2 services for your appointment.</p>\n                    <div class=\"bm-max-notice\" id=\"bmMaxServiceNotice\" style=\"display:none\">\n                        <i class=\"ph ph-warning\"></i> Maximum 2 services per appointment. Remove one to add another.\n                    </div>\n\n                    <!-- Pre-select banner (shown when arriving from a service page) -->\n                    <div class=\"bm-preselect-banner\" id=\"bmPreSelectBanner\" style=\"display:none\">\n                        <i class=\"ph ph-check-circle\"></i>\n                        <span><strong class=\"bm-banner-svc-name\"></strong> has been pre-selected.</span>\n                        <div class=\"bm-banner-actions\">\n                            <button class=\"bm-banner-btn\" id=\"bmBannerAddMore\">+ Add more services</button>\n                            <button class=\"bm-banner-btn bm-banner-btn-primary\" id=\"bmBannerContinue\">Continue with just this →</button>\n                        </div>\n                    </div>\n\n                    <!-- Category filter dropdown -->\n                    <div class=\"bm-cat-filter\">\n                        <select class=\"bm-cat-select\" id=\"bmCatSelect\" aria-label=\"Filter by category\">\n                            <option value=\"all\">All Services</option>\n                            <option value=\"Skin Treatments\">Skin Treatments</option>\n                            <option value=\"Brow Services\">Brow Services</option>\n                            <option value=\"Waxing\">Waxing</option>\n                        </select>\n                    </div>\n\n                    <div class=\"bm-services-grid\" id=\"bmServicesGrid\">\n                        <div class=\"bm-loading\"><i class=\"ph ph-circle-notch ph-spin\"></i> Loading services…</div>\n                    </div>\n\n                    <!-- Multi-service selection strip -->\n                    <div class=\"bm-selection-strip\" id=\"bmSelectionStrip\" style=\"display:none\"></div>\n\n                    <p class=\"bm-footer-note\"><i class=\"ph ph-phone\"></i> Questions? Call <a href=\"tel:+14039713842\">(403) 971-3842</a></p>\n                </div>\n\n                <!-- STEP 2: Date & Time -->\n                <div class=\"bm-step-panel\" id=\"bmStep2\">\n                    <div class=\"bm-dt-layout\">\n                        <div class=\"bm-calendar-wrap\">\n                            <div class=\"bm-cal-nav\">\n                                <button class=\"bm-cal-prev\" id=\"bmCalPrev\" aria-label=\"Previous month\"><i class=\"ph ph-caret-left\"></i></button>\n                                <span class=\"bm-cal-title\" id=\"bmCalTitle\"></span>\n                                <button class=\"bm-cal-next\" id=\"bmCalNext\" aria-label=\"Next month\"><i class=\"ph ph-caret-right\"></i></button>\n                            </div>\n                            <div class=\"bm-cal-grid\" id=\"bmCalGrid\"></div>\n                            <!-- Calendar legend -->\n                            <div class=\"bm-cal-legend\" id=\"bmCalLegend\"></div>\n                        </div>\n                        <div class=\"bm-slots-wrap\" id=\"bmSlotsWrap\">\n                            <div class=\"bm-slots-placeholder\">\n                                <i class=\"ph ph-calendar-blank\"></i>\n                                <p>Select a date to see available times</p>\n                            </div>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- STEP 3: Customer Details -->\n                <div class=\"bm-step-panel\" id=\"bmStep3\">\n                    <div class=\"bm-customer-type\" id=\"bmCustomerType\">\n                        <button class=\"bm-type-btn active\" data-type=\"new\">New Customer</button>\n                        <button class=\"bm-type-btn\" data-type=\"returning\">Already have an account?</button>\n                    </div>\n\n                    <!-- New customer form -->\n                    <div id=\"bmNewForm\">\n                        <div class=\"bm-row-2\">\n                            <div class=\"bm-field\">\n                                <label class=\"bm-label\">First Name <span class=\"bm-req\">*</span></label>\n                                <input type=\"text\" class=\"bm-input\" id=\"bmFirstName\" placeholder=\"Sarah\" autocomplete=\"given-name\">\n                            </div>\n                            <div class=\"bm-field\">\n                                <label class=\"bm-label\">Last Name <span class=\"bm-req\">*</span></label>\n                                <input type=\"text\" class=\"bm-input\" id=\"bmLastName\" placeholder=\"Johnson\" autocomplete=\"family-name\">\n                            </div>\n                        </div>\n                        <div class=\"bm-field\">\n                            <label class=\"bm-label\">Phone Number <span class=\"bm-req\">*</span></label>\n                            <div class=\"bm-phone-wrap\">\n                                <span class=\"bm-phone-prefix\"><i class=\"ph ph-device-mobile\"></i> +1</span>\n                                <input type=\"tel\" class=\"bm-input bm-phone-input\" id=\"bmPhone\" placeholder=\"403-555-0123\" autocomplete=\"tel\">\n                            </div>\n                        </div>\n                        <div class=\"bm-field\">\n                            <label class=\"bm-label\">Email Address <span class=\"bm-req\">*</span></label>\n                            <div class=\"bm-email-wrap\">\n                                <i class=\"ph ph-envelope bm-input-icon\"></i>\n                                <input type=\"email\" class=\"bm-input bm-has-icon\" id=\"bmEmail\" placeholder=\"sarah@email.com\" autocomplete=\"email\">\n                            </div>\n                        </div>\n                        <button class=\"bm-btn bm-btn-outline bm-btn-full\" id=\"bmSendOtp\">\n                            <i class=\"ph ph-paper-plane-tilt\"></i> Send Verification Code\n                        </button>\n                        <div class=\"bm-otp-wrap\" id=\"bmOtpWrap\" style=\"display:none\">\n                            <div class=\"bm-field\">\n                                <label class=\"bm-label\">6-Digit Verification Code <span class=\"bm-req\">*</span></label>\n                                <input type=\"text\" class=\"bm-input bm-otp-input\" id=\"bmOtpCode\" placeholder=\"123456\" maxlength=\"6\" inputmode=\"numeric\">\n                            </div>\n                            <div class=\"bm-otp-actions\">\n                                <button class=\"bm-btn bm-btn-primary bm-btn-sm\" id=\"bmVerifyOtp\">Verify Code</button>\n                                <button class=\"bm-resend\" id=\"bmResend\" disabled=\"\">Resend code (<span id=\"bmResendTimer\">60</span>s)</button>\n                            </div>\n                            <div class=\"bm-otp-status\" id=\"bmOtpStatus\"></div>\n                        </div>\n                        <div class=\"bm-field bm-mt\">\n                            <label class=\"bm-label\">Comments (optional)</label>\n                            <textarea class=\"bm-input bm-textarea\" id=\"bmNotes\" placeholder=\"Any special requests or notes…\" rows=\"3\"></textarea>\n                        </div>\n                        <!-- Honeypot -->\n                        <input type=\"text\" name=\"website\" id=\"bmHoneypot\" style=\"display:none\" tabindex=\"-1\" autocomplete=\"off\">\n                    </div>\n\n                    <!-- Returning customer form — OTP based (no password needed) -->\n                    <div id=\"bmReturningForm\" style=\"display:none\">\n                        <p class=\"bm-returning-hint\"><i class=\"ph ph-info\"></i> Enter your email and verify — we'll auto-fill your saved details.</p>\n                        <div class=\"bm-field\">\n                            <label class=\"bm-label\">Email Address <span class=\"bm-req\">*</span></label>\n                            <div class=\"bm-email-wrap\">\n                                <i class=\"ph ph-envelope bm-input-icon\"></i>\n                                <input type=\"email\" class=\"bm-input bm-has-icon\" id=\"bmRetEmail\" placeholder=\"sarah@email.com\" autocomplete=\"email\">\n                            </div>\n                        </div>\n                        <button class=\"bm-btn bm-btn-outline bm-btn-full\" id=\"bmRetSendOtp\">\n                            <i class=\"ph ph-paper-plane-tilt\"></i> Send Verification Code\n                        </button>\n                        <div class=\"bm-otp-wrap\" id=\"bmRetOtpWrap\" style=\"display:none\">\n                            <div class=\"bm-field\">\n                                <label class=\"bm-label\">6-Digit Verification Code <span class=\"bm-req\">*</span></label>\n                                <input type=\"text\" class=\"bm-input bm-otp-input\" id=\"bmRetOtpCode\" placeholder=\"123456\" maxlength=\"6\" inputmode=\"numeric\">\n                            </div>\n                            <div class=\"bm-otp-actions\">\n                                <button class=\"bm-btn bm-btn-primary bm-btn-sm\" id=\"bmRetVerifyOtp\">Verify Code</button>\n                                <button class=\"bm-resend\" id=\"bmRetResend\" disabled=\"\">Resend code (<span id=\"bmRetResendTimer\">60</span>s)</button>\n                            </div>\n                        </div>\n                        <div class=\"bm-otp-status\" id=\"bmLoginStatus\"></div>\n                        <div class=\"bm-field bm-mt\">\n                            <label class=\"bm-label\">Comments (optional)</label>\n                            <textarea class=\"bm-input bm-textarea\" id=\"bmRetNotes\" placeholder=\"Any special requests or notes…\" rows=\"3\"></textarea>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- STEP 4: Confirmation Summary -->\n                <div class=\"bm-step-panel\" id=\"bmStep4\">\n                    <div class=\"bm-confirm-header\">\n                        <i class=\"ph ph-check-circle bm-confirm-icon\"></i>\n                        <p class=\"bm-confirm-title\">Almost done! Review your appointment.</p>\n                    </div>\n                    <div class=\"bm-summary\" id=\"bmSummary\"></div>\n                </div>\n\n                <!-- SUCCESS SCREEN -->\n                <div class=\"bm-step-panel\" id=\"bmSuccess\">\n                    <div class=\"bm-success-wrap\">\n                        <div class=\"bm-success-icon\"><i class=\"ph ph-sparkle\"></i></div>\n                        <h3 class=\"bm-success-title\">Booking Confirmed!</h3>\n                        <p class=\"bm-success-msg\" id=\"bmSuccessMsg\"></p>\n                        <p class=\"bm-success-note\">We'll send a reminder 24 hours before your appointment.<br>Questions? Call <a href=\"tel:+14039713842\">(403) 971-3842</a></p>\n                        <div class=\"bm-success-actions\">\n                            <button class=\"bm-btn bm-btn-outline\" id=\"bmBookAnother\"><i class=\"ph ph-calendar-plus\"></i> Book Another</button>\n                            <button class=\"bm-btn bm-btn-ghost bm-receipt-btn\" id=\"bmDownloadReceipt\"><i class=\"ph ph-download-simple\"></i> Receipt</button>\n                            <button class=\"bm-btn bm-btn-primary\" id=\"bmSuccessClose\">Close</button>\n                        </div>\n                    </div>\n                </div>\n\n            </div><!-- /.bm-body -->\n\n            <!-- Footer Nav -->\n            <div class=\"bm-footer\" id=\"bmFooter\">\n                <button class=\"bm-btn bm-btn-ghost\" id=\"bmBack\" style=\"visibility:hidden\">\n                    <i class=\"ph ph-arrow-left\"></i> Back\n                </button>\n                <div class=\"bm-footer-status\" id=\"bmFooterStatus\"></div>\n                <button class=\"bm-btn bm-btn-primary\" id=\"bmNext\" disabled=\"\">\n                    Continue <i class=\"ph ph-arrow-right\"></i>\n                </button>\n            </div>\n\n        </div><!-- /.bm-card -->\n    </div><!-- /.bm-modal-wrap -->\n</div><!-- /.bm-overlay -->"
+}
