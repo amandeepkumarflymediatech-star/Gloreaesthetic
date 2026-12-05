@@ -12,6 +12,7 @@ const ADMIN_NAV = [
   { href: '/admin/scripts', label: 'Global Header & Footer', icon: 'ph-code', exact: false },
   { href: '/admin/bookings', label: 'Bookings', icon: 'ph-calendar-check', exact: false },
   { href: '/admin/contacts', label: 'Contacts', icon: 'ph-envelope-simple', exact: false },
+  { href: '/admin/email-settings', label: 'Email Recipients', icon: 'ph-at', exact: false },
 ];
 
 export function AdminShell({

@@ -89,14 +89,26 @@ export default async function AdminOverviewPage() {
         ))}
       </div>
 
-      <div className="admin-card" style={{ marginTop: '20px' }}>
-        <h2 style={{ fontSize: '24px', marginBottom: '8px' }}>Global Header &amp; Footer Scripts</h2>
-        <p style={{ fontSize: '14px', color: '#6e6a66', marginBottom: '16px' }}>
-          Inject Google Tag Manager, Meta Pixel, verification meta tags, or chat widgets globally across the website.
-        </p>
-        <Link href="/admin/scripts" className="admin-btn admin-btn-primary admin-btn-sm">
-          Open Global Scripts Editor →
-        </Link>
+      <div className="admin-grid-2" style={{ marginTop: '20px' }}>
+        <div className="admin-card">
+          <h2 style={{ fontSize: '24px', marginBottom: '8px' }}>Global Header &amp; Footer Scripts</h2>
+          <p style={{ fontSize: '14px', color: '#6e6a66', marginBottom: '16px' }}>
+            Inject Google Tag Manager, Meta Pixel, verification meta tags, or chat widgets globally across the website.
+          </p>
+          <Link href="/admin/scripts" className="admin-btn admin-btn-primary admin-btn-sm">
+            Open Global Scripts Editor →
+          </Link>
+        </div>
+
+        <div className="admin-card">
+          <h2 style={{ fontSize: '24px', marginBottom: '8px' }}>Email Notification Recipients</h2>
+          <p style={{ fontSize: '14px', color: '#6e6a66', marginBottom: '16px' }}>
+            Manage To, CC, and BCC email addresses that receive contact inquiry and appointment notifications.
+          </p>
+          <Link href="/admin/email-settings" className="admin-btn admin-btn-primary admin-btn-sm">
+            Manage Email Recipients →
+          </Link>
+        </div>
       </div>
     </>
   );
