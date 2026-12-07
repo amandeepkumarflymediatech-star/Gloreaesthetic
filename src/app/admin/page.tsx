@@ -15,6 +15,8 @@ export default async function AdminOverviewPage() {
     bookingsTotal: 0,
     bookingsPending: 0,
     contactsTotal: 0,
+    faqsTotal: 0,
+    faqsPublished: 0,
   };
   let dbError = '';
 
@@ -109,6 +111,18 @@ export default async function AdminOverviewPage() {
             Manage Email Recipients →
           </Link>
         </div>
+      </div>
+
+      <div className="admin-card" style={{ marginTop: '20px' }}>
+        <h2 style={{ fontSize: '24px', marginBottom: '8px' }}>
+          FAQs Section ({stats.faqsTotal} total, {stats.faqsPublished} published)
+        </h2>
+        <p style={{ fontSize: '14px', color: '#6e6a66', marginBottom: '16px' }}>
+          Add, edit, reorder, or hide frequently asked questions displayed dynamically on the Home and About Us pages.
+        </p>
+        <Link href="/admin/faqs" className="admin-btn admin-btn-primary admin-btn-sm">
+          Manage Dynamic FAQs →
+        </Link>
       </div>
     </>
   );

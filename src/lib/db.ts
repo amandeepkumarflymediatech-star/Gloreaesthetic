@@ -339,6 +339,20 @@ export async function ensureDatabaseReady(): Promise<void> {
       ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
     `);
 
+    await pool.query(`
+      CREATE TABLE IF NOT EXISTS faqs (
+        id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+        question VARCHAR(500) NOT NULL,
+        answer TEXT NOT NULL,
+        page_placement ENUM('home', 'about-us', 'both') NOT NULL DEFAULT 'home',
+        sort_order INT NOT NULL DEFAULT 0,
+        status ENUM('published', 'draft') NOT NULL DEFAULT 'published',
+        created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+        updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+        INDEX idx_faqs_placement_status_order (page_placement, status, sort_order, id)
+      ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+    `);
+
     // Seed services
     for (const svc of SERVICES) {
       await pool.query(
@@ -431,6 +445,29 @@ export async function ensureDatabaseReady(): Promise<void> {
          ('notification_cc_emails', ''),
          ('notification_bcc_emails', '')`
     );
+
+    // Seed default FAQs only if table is empty so deletions/edits persist
+    const [faqCountRows] = await pool.query<RowDataPacket[]>(
+      'SELECT COUNT(*) AS cnt FROM faqs'
+    );
+    if (Number(faqCountRows[0]?.cnt || 0) === 0) {
+      let order = 1;
+      for (const item of HOME_DATA.faqs) {
+        await pool.query(
+          `INSERT INTO faqs (question, answer, page_placement, sort_order, status)
+           VALUES (?, ?, 'home', ?, 'published')`,
+          [item.question, item.answer, order++]
+        );
+      }
+      order = 1;
+      for (const item of ABOUT_DATA.faqs) {
+        await pool.query(
+          `INSERT INTO faqs (question, answer, page_placement, sort_order, status)
+           VALUES (?, ?, 'about-us', ?, 'published')`,
+          [item.question, item.answer, order++]
+        );
+      }
+    }
   })().catch((err) => {
     globalThis.__gloreSchemaReady = undefined;
     throw err;
@@ -1327,6 +1364,8 @@ export interface AdminDashboardStats {
   bookingsTotal: number;
   bookingsPending: number;
   contactsTotal: number;
+  faqsTotal: number;
+  faqsPublished: number;
 }
 
 export async function getAdminDashboardStats(): Promise<AdminDashboardStats> {
@@ -1342,6 +1381,9 @@ export async function getAdminDashboardStats(): Promise<AdminDashboardStats> {
   const [[contacts]] = await pool.query<RowDataPacket[]>(
     `SELECT COUNT(*) AS total FROM contact_messages`
   );
+  const [[faqs]] = await pool.query<RowDataPacket[]>(
+    `SELECT COUNT(*) AS total, SUM(CASE WHEN status = 'published' THEN 1 ELSE 0 END) AS published FROM faqs`
+  );
 
   return {
     blogsTotal: Number(blogs?.total || 0),
@@ -1350,5 +1392,166 @@ export async function getAdminDashboardStats(): Promise<AdminDashboardStats> {
     bookingsTotal: Number(bookings?.total || 0),
     bookingsPending: Number(bookings?.pending || 0),
     contactsTotal: Number(contacts?.total || 0),
+    faqsTotal: Number(faqs?.total || 0),
+    faqsPublished: Number(faqs?.published || 0),
   };
+}
+
+/* ─── FAQs CRUD Helpers ──────────────────────────────────────────────────────── */
+
+export type FaqPlacement = 'home' | 'about-us' | 'both';
+
+export interface DbFaqRecord {
+  id: number;
+  question: string;
+  answer: string;
+  pagePlacement: FaqPlacement;
+  sortOrder: number;
+  status: 'published' | 'draft';
+  createdAt: string;
+  updatedAt: string;
+}
+
+function mapFaqRow(row: RowDataPacket): DbFaqRecord {
+  const placement = String(row.page_placement || 'home');
+  return {
+    id: Number(row.id),
+    question: String(row.question || ''),
+    answer: String(row.answer || ''),
+    pagePlacement:
+      placement === 'about-us' || placement === 'both' ? placement : 'home',
+    sortOrder: Number(row.sort_order || 0),
+    status: row.status === 'draft' ? 'draft' : 'published',
+    createdAt:
+      row.created_at instanceof Date ? row.created_at.toISOString() : String(row.created_at || ''),
+    updatedAt:
+      row.updated_at instanceof Date ? row.updated_at.toISOString() : String(row.updated_at || ''),
+  };
+}
+
+export async function listPublicFaqs(
+  placement: 'home' | 'about-us'
+): Promise<Array<{ id: number; question: string; answer: string }>> {
+  await ensureDatabaseReady();
+  const pool = getPool();
+  const [rows] = await pool.query<RowDataPacket[]>(
+    `SELECT id, question, answer
+     FROM faqs
+     WHERE status = 'published' AND (page_placement = ? OR page_placement = 'both')
+     ORDER BY sort_order ASC, id ASC`,
+    [placement]
+  );
+  return rows.map((r) => ({
+    id: Number(r.id),
+    question: String(r.question || ''),
+    answer: String(r.answer || ''),
+  }));
+}
+
+export async function listAdminFaqsPaginated({
+  page = 1,
+  limit = 10,
+  search = '',
+  placement = 'all',
+  status = 'all',
+}: {
+  page?: number;
+  limit?: number;
+  search?: string;
+  placement?: string;
+  status?: string;
+} = {}): Promise<PaginatedResult<DbFaqRecord>> {
+  await ensureDatabaseReady();
+  const pool = getPool();
+  const pg = normalizePagination(page, limit);
+
+  const conditions: string[] = [];
+  const params: (string | number)[] = [];
+
+  if (placement === 'home' || placement === 'about-us' || placement === 'both') {
+    conditions.push('page_placement = ?');
+    params.push(placement);
+  }
+  if (status === 'published' || status === 'draft') {
+    conditions.push('status = ?');
+    params.push(status);
+  }
+  if (search.trim()) {
+    const like = `%${search.trim()}%`;
+    conditions.push('(question LIKE ? OR answer LIKE ?)');
+    params.push(like, like);
+  }
+
+  const where = conditions.length ? `WHERE ${conditions.join(' AND ')}` : '';
+  const [countRows] = await pool.query<RowDataPacket[]>(
+    `SELECT COUNT(*) AS cnt FROM faqs ${where}`,
+    params
+  );
+  const total = Number(countRows[0]?.cnt || 0);
+  const totalPages = Math.max(1, Math.ceil(total / pg.limit));
+  const safePage = Math.min(pg.page, totalPages);
+  const safeOffset = (safePage - 1) * pg.limit;
+
+  const [rows] = await pool.query<RowDataPacket[]>(
+    `SELECT * FROM faqs ${where}
+     ORDER BY page_placement ASC, sort_order ASC, id ASC
+     LIMIT ? OFFSET ?`,
+    [...params, pg.limit, safeOffset]
+  );
+
+  return {
+    items: rows.map(mapFaqRow),
+    total,
+    page: safePage,
+    limit: pg.limit,
+    totalPages,
+  };
+}
+
+export async function upsertDbFaq(input: {
+  id?: number;
+  question: string;
+  answer: string;
+  pagePlacement: FaqPlacement;
+  sortOrder: number;
+  status: 'published' | 'draft';
+}): Promise<number> {
+  await ensureDatabaseReady();
+  const pool = getPool();
+
+  if (input.id) {
+    await pool.query(
+      `UPDATE faqs
+       SET question = ?, answer = ?, page_placement = ?, sort_order = ?, status = ?
+       WHERE id = ?`,
+      [
+        input.question,
+        input.answer,
+        input.pagePlacement,
+        input.sortOrder,
+        input.status,
+        input.id,
+      ]
+    );
+    return input.id;
+  }
+
+  const [res] = await pool.query<ResultSetHeader>(
+    `INSERT INTO faqs (question, answer, page_placement, sort_order, status)
+     VALUES (?, ?, ?, ?, ?)`,
+    [
+      input.question,
+      input.answer,
+      input.pagePlacement,
+      input.sortOrder,
+      input.status,
+    ]
+  );
+  return res.insertId;
+}
+
+export async function deleteDbFaq(id: number): Promise<void> {
+  await ensureDatabaseReady();
+  const pool = getPool();
+  await pool.query(`DELETE FROM faqs WHERE id = ?`, [id]);
 }

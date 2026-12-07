@@ -8,6 +8,7 @@ import { AdminLoginForm } from './AdminLoginForm';
 const ADMIN_NAV = [
   { href: '/admin', label: 'Dashboard', icon: 'ph-squares-four', exact: true },
   { href: '/admin/blogs', label: 'Blogs', icon: 'ph-article', exact: false },
+  { href: '/admin/faqs', label: 'FAQs', icon: 'ph-question', exact: false },
   { href: '/admin/seo', label: 'Page SEO', icon: 'ph-magnifying-glass', exact: false },
   { href: '/admin/scripts', label: 'Global Header & Footer', icon: 'ph-code', exact: false },
   { href: '/admin/bookings', label: 'Bookings', icon: 'ph-calendar-check', exact: false },

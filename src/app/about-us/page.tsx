@@ -1,8 +1,10 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { FaqSection } from '@/components/FaqSection';
 import { JsonLd } from '@/components/JsonLd';
 import { ABOUT_DATA } from '@/data/about';
 import { getBeautySalonGraphSchema, SITE_URL } from '@/data/site';
+import { getPublishedFaqs } from '@/lib/content';
 import { getDynamicCustomJsonLd, getDynamicPageMetadata } from '@/lib/seo';
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -13,7 +15,10 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function AboutUsPage() {
-  const customJsonLd = await getDynamicCustomJsonLd('/about-us');
+  const [customJsonLd, faqs] = await Promise.all([
+    getDynamicCustomJsonLd('/about-us'),
+    getPublishedFaqs('about-us'),
+  ]);
   const schema =
     customJsonLd ||
     getBeautySalonGraphSchema(
@@ -181,29 +186,12 @@ export default async function AboutUsPage() {
         </div>
       </section>
 
-      <section className="faq-section">
-        <div className="container">
-          <div className="section-header section-header-center reveal">
-            <div>
-              <span className="section-label">FAQ’S</span>
-              <h2 className="section-title">
-                Your Questions, <em>Answered</em>
-              </h2>
-            </div>
-          </div>
-          <div className="faq-list reveal">
-            {ABOUT_DATA.faqs.map((faq) => (
-              <details key={faq.question} className="faq-item">
-                <summary>
-                  {faq.question}
-                  <i className="ph ph-plus" />
-                </summary>
-                <p>{faq.answer}</p>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
+      <FaqSection
+        label="FAQ’S"
+        titlePrefix="Your Questions,"
+        titleHighlight="Answered"
+        faqs={faqs}
+      />
     </>
   );
 }
