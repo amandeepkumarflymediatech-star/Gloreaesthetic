@@ -8,6 +8,7 @@ import {
   SITE_URL,
 } from '@/data/site';
 import { getDynamicCustomJsonLd, getDynamicPageMetadata } from '@/lib/seo';
+import { getTurnstileSiteKey } from '@/lib/turnstile';
 
 const PAGE_TITLE = 'Contact Glore Aesthetic | Beauty Salon Chestermere';
 const PAGE_DESCRIPTION =
@@ -121,7 +122,7 @@ export default async function ContactUsPage() {
             </div>
 
             <div className="reveal reveal-delay-1">
-              <ContactForm />
+              <ContactForm turnstileSiteKey={getTurnstileSiteKey()} />
             </div>
           </div>
 

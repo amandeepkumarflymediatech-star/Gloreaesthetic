@@ -5,6 +5,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { SidebarConsultationForm } from '@/components/SidebarConsultationForm';
 import { buildPageMetadata, BUSINESS_INFO, SITE_URL } from '@/data/site';
 import { getPublishedBlogBySlug, getPublishedBlogs } from '@/lib/content';
+import { getTurnstileSiteKey } from '@/lib/turnstile';
 
 export const dynamic = 'force-dynamic';
 
@@ -232,7 +233,7 @@ export default async function BlogPostPage({
             </article>
 
             <aside className="post-sidebar-column">
-              <SidebarConsultationForm />
+              <SidebarConsultationForm turnstileSiteKey={getTurnstileSiteKey()} />
 
               {relatedPosts.length > 0 && (
                 <div className="sidebar-widget-card sidebar-articles-widget">

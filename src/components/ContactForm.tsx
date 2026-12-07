@@ -1,26 +1,41 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
+import { TurnstileWidget } from '@/components/TurnstileWidget';
 
-export function ContactForm() {
+export function ContactForm({ turnstileSiteKey }: { turnstileSiteKey?: string }) {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
   const [message, setMessage] = useState('');
   const [website, setWebsite] = useState('');
+  const [turnstileToken, setTurnstileToken] = useState('');
+  const [turnstileReset, setTurnstileReset] = useState(0);
   const [submitting, setSubmitting] = useState(false);
   const [status, setStatus] = useState<{ ok: boolean; text: string } | null>(null);
 
+  const effectiveSiteKey = (
+    turnstileSiteKey ||
+    process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ||
+    ''
+  ).trim();
+
   async function handleSubmit(e: FormEvent) {
     e.preventDefault();
-    setSubmitting(true);
     setStatus(null);
+
+    if (effectiveSiteKey && !turnstileToken) {
+      setStatus({ ok: false, text: 'Please complete the CAPTCHA verification.' });
+      return;
+    }
+
+    setSubmitting(true);
 
     try {
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, email, phone, message, website }),
+        body: JSON.stringify({ name, email, phone, message, website, turnstileToken }),
       });
       const data = await res.json();
       if (data.success) {
@@ -37,6 +52,9 @@ export function ContactForm() {
           ok: false,
           text: (data.errors || ['Something went wrong. Please try again.']).join(' '),
         });
+      }
+      if (effectiveSiteKey) {
+        setTurnstileReset((n) => n + 1);
       }
     } catch {
       setStatus({ ok: false, text: 'Network error. Please try again.' });
@@ -115,6 +133,15 @@ export function ContactForm() {
             onChange={(e) => setMessage(e.target.value)}
           />
         </div>
+
+        {!status?.ok && (
+          <TurnstileWidget
+            siteKey={effectiveSiteKey}
+            size="flexible"
+            resetSignal={turnstileReset}
+            onTokenChange={setTurnstileToken}
+          />
+        )}
 
         {status && (
           <div

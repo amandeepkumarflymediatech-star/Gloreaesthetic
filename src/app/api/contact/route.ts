@@ -6,6 +6,7 @@ import {
   renderEmailTable,
   sendNotificationAndConfirmation,
 } from '@/lib/mailer';
+import { getClientIpFromRequest, verifyTurnstileToken } from '@/lib/turnstile';
 
 export async function POST(req: Request) {
   try {
@@ -31,6 +32,23 @@ export async function POST(req: Request) {
 
     if (errors.length > 0) {
       return NextResponse.json({ success: false, errors }, { status: 400 });
+    }
+
+    const turnstileToken = String(
+      body.turnstileToken || body['cf-turnstile-response'] || ''
+    );
+    const turnstileCheck = await verifyTurnstileToken(
+      turnstileToken,
+      getClientIpFromRequest(req)
+    );
+    if (!turnstileCheck.success) {
+      return NextResponse.json(
+        {
+          success: false,
+          errors: [turnstileCheck.error || 'CAPTCHA verification failed. Please try again.'],
+        },
+        { status: 400 }
+      );
     }
 
     if (!isDbConfigured()) {
