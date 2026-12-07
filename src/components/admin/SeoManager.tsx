@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type FormEvent } from 'react';
 import type { PageSeoRecord } from '@/lib/db';
+import { ImageUploadField } from './ImageUploadField';
 import { Pagination } from './Pagination';
 
 const EMPTY_SEO: PageSeoRecord = {
@@ -230,15 +231,14 @@ export function SeoManager() {
                 onChange={(e) => setSelected({ ...selected, ogTitle: e.target.value })}
               />
             </div>
-            <div className="admin-field">
-              <label>OG Image URL</label>
-              <input
-                type="text"
-                className="admin-input"
-                value={selected.ogImage}
-                onChange={(e) => setSelected({ ...selected, ogImage: e.target.value })}
-              />
-            </div>
+            <ImageUploadField
+              label="OG Image URL (URL or Local Upload)"
+              folder="seo"
+              value={selected.ogImage}
+              onChange={(url) => setSelected((prev) => (prev ? { ...prev, ogImage: url } : prev))}
+              placeholder="/api/uploads/seo/... or /assets/images/..."
+              onNotice={setNotice}
+            />
           </div>
 
           <div className="admin-field">
@@ -261,15 +261,16 @@ export function SeoManager() {
                 onChange={(e) => setSelected({ ...selected, twitterTitle: e.target.value })}
               />
             </div>
-            <div className="admin-field">
-              <label>Twitter Image URL</label>
-              <input
-                type="text"
-                className="admin-input"
-                value={selected.twitterImage}
-                onChange={(e) => setSelected({ ...selected, twitterImage: e.target.value })}
-              />
-            </div>
+            <ImageUploadField
+              label="Twitter Image URL (URL or Local Upload)"
+              folder="seo"
+              value={selected.twitterImage}
+              onChange={(url) =>
+                setSelected((prev) => (prev ? { ...prev, twitterImage: url } : prev))
+              }
+              placeholder="/api/uploads/seo/... or /assets/images/..."
+              onNotice={setNotice}
+            />
           </div>
 
           <div className="admin-field">

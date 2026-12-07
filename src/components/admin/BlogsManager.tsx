@@ -2,6 +2,8 @@
 
 import { useEffect, useState, type FormEvent } from 'react';
 import type { BlogFaq } from '@/data/blog';
+import { CKEditorField } from './CKEditorField';
+import { ImageUploadField } from './ImageUploadField';
 import { Pagination } from './Pagination';
 
 export interface AdminBlogItem {
@@ -180,11 +182,6 @@ export function BlogsManager() {
     }
   }
 
-  function insertSnippet(snippet: string) {
-    if (!editing) return;
-    setEditing({ ...editing, contentHtml: `${editing.contentHtml}\n${snippet}` });
-  }
-
   if (editing) {
     return (
       <div className="admin-card">
@@ -270,16 +267,14 @@ export function BlogsManager() {
           </div>
 
           <div className="admin-grid-2">
-            <div className="admin-field">
-              <label>Featured Image URL</label>
-              <input
-                type="text"
-                className="admin-input"
-                placeholder="/assets/uploads/blog/..."
-                value={editing.image}
-                onChange={(e) => setEditing({ ...editing, image: e.target.value })}
-              />
-            </div>
+            <ImageUploadField
+              label="Featured Image (URL or Local Upload)"
+              folder="blog"
+              value={editing.image}
+              onChange={(url) => setEditing((prev) => (prev ? { ...prev, image: url } : prev))}
+              placeholder="/api/uploads/blog/... or /assets/uploads/blog/..."
+              onNotice={setNotice}
+            />
 
             <div className="admin-grid-2" style={{ gap: '10px' }}>
               <div className="admin-field">
@@ -315,64 +310,24 @@ export function BlogsManager() {
 
           <div className="admin-field">
             <label>
-              <span>Article Body (HTML)</span>
+              <span>Article Body</span>
               <button
                 type="button"
                 className="admin-btn admin-btn-outline admin-btn-sm"
                 onClick={() => setPreviewHtml((p) => !p)}
               >
-                {previewHtml ? 'Edit HTML' : 'Live Preview'}
+                {previewHtml ? 'Back to Editor' : 'Live Preview'}
               </button>
             </label>
 
             {!previewHtml ? (
-              <>
-                <div className="admin-toolbar">
-                  <button
-                    type="button"
-                    className="admin-btn admin-btn-outline admin-btn-sm"
-                    onClick={() => insertSnippet('<h2>Section Heading</h2>')}
-                  >
-                    + H2
-                  </button>
-                  <button
-                    type="button"
-                    className="admin-btn admin-btn-outline admin-btn-sm"
-                    onClick={() => insertSnippet('<h3>Subheading</h3>')}
-                  >
-                    + H3
-                  </button>
-                  <button
-                    type="button"
-                    className="admin-btn admin-btn-outline admin-btn-sm"
-                    onClick={() => insertSnippet('<p>Paragraph text here.</p>')}
-                  >
-                    + Paragraph
-                  </button>
-                  <button
-                    type="button"
-                    className="admin-btn admin-btn-outline admin-btn-sm"
-                    onClick={() =>
-                      insertSnippet('<ul>\n  <li>Point 1</li>\n  <li>Point 2</li>\n</ul>')
-                    }
-                  >
-                    + List
-                  </button>
-                  <button
-                    type="button"
-                    className="admin-btn admin-btn-outline admin-btn-sm"
-                    onClick={() => insertSnippet('<a href="/book-appointment">Book Appointment</a>')}
-                  >
-                    + Link
-                  </button>
-                </div>
-                <textarea
-                  rows={12}
-                  className="admin-textarea admin-code"
-                  value={editing.contentHtml}
-                  onChange={(e) => setEditing({ ...editing, contentHtml: e.target.value })}
-                />
-              </>
+              <CKEditorField
+                key={editing.id ?? 'new-blog'}
+                value={editing.contentHtml}
+                onChange={(html) =>
+                  setEditing((prev) => (prev ? { ...prev, contentHtml: html } : prev))
+                }
+              />
             ) : (
               <div
                 className="post-content"
@@ -541,6 +496,19 @@ export function BlogsManager() {
                 />
               </div>
             </div>
+
+            <ImageUploadField
+              label="OG Image URL (URL or Local Upload — defaults to Featured Image)"
+              folder="blog"
+              value={editing.seo.ogImage}
+              onChange={(url) =>
+                setEditing((prev) =>
+                  prev ? { ...prev, seo: { ...prev.seo, ogImage: url } } : prev
+                )
+              }
+              placeholder="/api/uploads/blog/... (optional)"
+              onNotice={setNotice}
+            />
 
             <div className="admin-field">
               <label>Custom JSON-LD Schema (Optional JSON)</label>
