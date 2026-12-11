@@ -6,6 +6,7 @@ import { BookingModal } from '@/components/BookingModal';
 import { GlobalFooterScripts, GlobalHeadScripts } from '@/components/GlobalScripts';
 import { ScrollRevealInit } from '@/components/ScrollRevealInit';
 import { Footer, Header, TopBar } from '@/components/SiteChrome';
+import { UrlGuard } from '@/components/UrlGuard';
 import { BUSINESS_INFO, SITE_URL } from '@/data/site';
 import { getSiteGlobalScripts } from '@/lib/db';
 import './globals.css';
@@ -47,6 +48,7 @@ export default async function RootLayout({
         <GlobalHeadScripts html={globalScripts.headerScripts} />
       </head>
       <body>
+        <UrlGuard />
         <BookingProvider>
           <TopBar />
           <Header />
