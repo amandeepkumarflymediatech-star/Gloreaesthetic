@@ -315,6 +315,7 @@ export function FaqsManager() {
               display: 'flex',
               justifyContent: 'space-between',
               alignItems: 'flex-start',
+              flexWrap: 'wrap',
               gap: '12px',
               marginBottom: '8px',
             }}

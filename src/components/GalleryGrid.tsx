@@ -66,7 +66,7 @@ export function GalleryGrid() {
         >
           <i className="ph ph-x" />
         </button>
-        {selected && <img src={selected.src} alt={selected.alt} id="lightbox-img" />}
+        {selected && <img src={selected.src} alt={selected.alt} id="lightbox-img" className="lightbox-img" />}
       </div>
     </>
   );

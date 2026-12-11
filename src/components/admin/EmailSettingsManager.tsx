@@ -77,11 +77,12 @@ function RecipientListField({
       <label htmlFor={id}>{label}</label>
       <p style={{ color: '#6e6a66', fontSize: '13px', margin: '0 0 6px' }}>{helper}</p>
 
-      <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
+      <div style={{ display: 'flex', gap: '8px', alignItems: 'center', flexWrap: 'wrap' }}>
         <input
           id={id}
           type="text"
           className="admin-input"
+          style={{ flex: '1 1 200px', minWidth: 0 }}
           placeholder="Add email (or paste comma-separated emails) and press Enter"
           value={draft}
           onChange={(e) => {

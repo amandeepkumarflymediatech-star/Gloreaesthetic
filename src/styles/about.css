@@ -72,6 +72,7 @@
 .about-difference-icon {
     width: 42px;
     height: 42px;
+    flex-shrink: 0;
     display: inline-grid;
     place-items: center;
     border: 1px solid var(--difference-line);
@@ -133,6 +134,17 @@
     .about-difference-copy {
         grid-column: 2;
         font-size: 13px;
+    }
+}
+@media (max-width: 480px) {
+    .about-difference-item {
+        grid-template-columns: 30px 1fr;
+        gap: 12px;
+    }
+    .about-difference-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 17px;
     }
 }
 @media (prefers-reduced-motion: reduce) {

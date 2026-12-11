@@ -73,7 +73,7 @@ export default async function BookAppointmentPage() {
               <h2
                 style={{
                   fontFamily: "'Cormorant Garamond',serif",
-                  fontSize: '38px',
+                  fontSize: 'clamp(28px, 4vw, 38px)',
                   fontWeight: 500,
                   marginBottom: '16px',
                 }}

@@ -32,7 +32,7 @@
 .bm-float-btn i { font-size: 18px; }
 
 @media (max-width: 600px) {
-    .bm-float-btn { padding: 14px 16px; }
+    .bm-float-btn { padding: 14px 16px; bottom: 18px; right: 18px; }
     .bm-float-text { display: none; }
 }
 
@@ -80,8 +80,13 @@
     .bm-card {
         max-width: 100%;
         max-height: 95vh;
+        max-height: 95dvh;
         border-radius: 16px 16px 0 0;
     }
+    .bm-header { padding: 16px 18px 14px; }
+    .bm-steps { padding: 12px 18px; }
+    .bm-step-panel { padding: 18px; }
+    .bm-footer { padding: 12px 18px; gap: 8px; }
 }
 
 /* ── Header ────────────────────────────────────────────── */
@@ -192,8 +197,9 @@
 }
 
 @media (max-width: 600px) {
+    .bm-step { min-width: 34px; }
     .bm-step-label { display: none; }
-    .bm-step-line { min-width: 16px; }
+    .bm-step-line { min-width: 12px; margin-bottom: 0; }
 }
 
 /* ── Body ──────────────────────────────────────────────── */
@@ -592,9 +598,11 @@
 }
 .bm-summary-row {
     display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
     padding: 12px 16px;
     border-bottom: 1px solid #F0EBE4;
-    gap: 12px;
+    gap: 6px 12px;
 }
 .bm-summary-row:last-child { border-bottom: none; }
 .bm-summary-key {
@@ -603,13 +611,17 @@
     letter-spacing: 0.6px;
     text-transform: uppercase;
     color: #999;
-    min-width: 70px;
+    min-width: 84px;
+    flex-shrink: 0;
     padding-top: 2px;
 }
 .bm-summary-val {
     font-size: 14px;
     color: #1C1C1C;
     font-weight: 500;
+    min-width: 0;
+    flex: 1 1 180px;
+    overflow-wrap: anywhere;
 }
 
 /* ── Success Screen ────────────────────────────────────── */
@@ -719,6 +731,11 @@
 
 .bm-btn-full { width: 100%; justify-content: center; margin-top: 4px; }
 .bm-btn-sm { padding: 8px 16px; font-size: 12px; }
+
+@media (max-width: 480px) {
+    .bm-footer .bm-btn { padding: 9px 14px; font-size: 12px; }
+    .bm-footer-status { font-size: 11px; }
+}
 
 /* Confirm (step 4) specific footer */
 #bmNext[data-action="confirm"] { background: #C9A882; }

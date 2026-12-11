@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { AdminLoginForm } from './AdminLoginForm';
 
 const ADMIN_NAV = [
@@ -30,6 +30,11 @@ export function AdminShell({
   const pathname = usePathname();
   const router = useRouter();
   const [username, setUsername] = useState<string | null>(initialUsername);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  useEffect(() => {
+    setMobileMenuOpen(false);
+  }, [pathname]);
 
   async function handleLogout() {
     await fetch('/api/admin/logout', { method: 'POST' });
@@ -52,32 +57,46 @@ export function AdminShell({
 
   return (
     <div className="admin-shell">
-      <aside className="admin-sidebar">
+      <aside className={`admin-sidebar${mobileMenuOpen ? ' open' : ''}`}>
         <div>
           <div className="admin-brand">
-            <div className="admin-brand-title">GLORE</div>
-            <div className="admin-brand-sub">Admin CMS</div>
+            <div>
+              <div className="admin-brand-title">GLORE</div>
+              <div className="admin-brand-sub">Admin CMS</div>
+            </div>
+            <button
+              type="button"
+              className="admin-mobile-toggle"
+              aria-label={mobileMenuOpen ? 'Close admin menu' : 'Open admin menu'}
+              aria-expanded={mobileMenuOpen}
+              onClick={() => setMobileMenuOpen((prev) => !prev)}
+            >
+              <i className={`ph ${mobileMenuOpen ? 'ph-x' : 'ph-list'}`} />
+            </button>
           </div>
 
-          <nav className="admin-nav" aria-label="Admin navigation">
-            {ADMIN_NAV.map((item) => {
-              const active = item.exact
-                ? pathname === item.href
-                : pathname.startsWith(item.href);
-              return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className={`admin-nav-btn${active ? ' active' : ''}`}
-                >
-                  <i className={`ph ${item.icon}`} /> {item.label}
-                </Link>
-              );
-            })}
-          </nav>
+          <div className="admin-sidebar-collapsible">
+            <nav className="admin-nav" aria-label="Admin navigation">
+              {ADMIN_NAV.map((item) => {
+                const active = item.exact
+                  ? pathname === item.href
+                  : pathname.startsWith(item.href);
+                return (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className={`admin-nav-btn${active ? ' active' : ''}`}
+                    onClick={() => setMobileMenuOpen(false)}
+                  >
+                    <i className={`ph ${item.icon}`} /> {item.label}
+                  </Link>
+                );
+              })}
+            </nav>
+          </div>
         </div>
 
-        <div className="admin-sidebar-footer">
+        <div className="admin-sidebar-footer admin-sidebar-collapsible">
           <div style={{ fontSize: '12px', color: 'rgba(255,255,255,0.65)', padding: '0 6px' }}>
             Signed in as <strong>{username}</strong>
           </div>

@@ -634,41 +634,41 @@ export function BookingModal() {
                   </div>
                   <div className="bm-summary">
                     <div className="bm-summary-row">
-                      <span>Services</span>
-                      <strong>
+                      <span className="bm-summary-key">Services</span>
+                      <strong className="bm-summary-val">
                         {selectedServices.map((s) => `${s.name} (${s.priceLabel})`).join(', ')}
                       </strong>
                     </div>
                     <div className="bm-summary-row">
-                      <span>Date &amp; Time</span>
-                      <strong>
+                      <span className="bm-summary-key">Date &amp; Time</span>
+                      <strong className="bm-summary-val">
                         {selectedDate} at {selectedTime}
                       </strong>
                     </div>
                     <div className="bm-summary-row">
-                      <span>Estimated Duration</span>
-                      <strong>{totalDuration} minutes</strong>
+                      <span className="bm-summary-key">Estimated Duration</span>
+                      <strong className="bm-summary-val">{totalDuration} minutes</strong>
                     </div>
                     <div className="bm-summary-row">
-                      <span>Estimated Total</span>
-                      <strong>${totalPrice} CAD</strong>
+                      <span className="bm-summary-key">Estimated Total</span>
+                      <strong className="bm-summary-val">${totalPrice} CAD</strong>
                     </div>
                     <div className="bm-summary-row">
-                      <span>Client</span>
-                      <strong>
+                      <span className="bm-summary-key">Client</span>
+                      <strong className="bm-summary-val">
                         {firstName} {lastName}
                       </strong>
                     </div>
                     <div className="bm-summary-row">
-                      <span>Contact</span>
-                      <strong>
+                      <span className="bm-summary-key">Contact</span>
+                      <strong className="bm-summary-val">
                         +1 {phone} · {email}
                       </strong>
                     </div>
                     {notes && (
                       <div className="bm-summary-row">
-                        <span>Notes</span>
-                        <strong>{notes}</strong>
+                        <span className="bm-summary-key">Notes</span>
+                        <strong className="bm-summary-val">{notes}</strong>
                       </div>
                     )}
                   </div>
