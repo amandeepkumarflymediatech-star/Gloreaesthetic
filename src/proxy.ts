@@ -17,7 +17,7 @@ function isInvalidRequestUrl(request: NextRequest): boolean {
 
 export function proxy(request: NextRequest) {
   if (isInvalidRequestUrl(request)) {
-    return NextResponse.rewrite(new URL('/404', request.url), { status: 404 });
+    return NextResponse.redirect(new URL('/404', request.url));
   }
 
   return NextResponse.next();
