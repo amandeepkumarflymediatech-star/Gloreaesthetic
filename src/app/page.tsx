@@ -63,29 +63,30 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* Marquee */}
+      <div className="hero-marquee" aria-label="Glore Aesthetic services">
+        <div className="hero-marquee-track">
+          {HOME_DATA.marqueeItems.map((item) => (
+            <span key={`m1-${item}`} style={{ display: 'contents' }}>
+              <span>{item}</span>
+              <i className="ph ph-sparkle" />
+            </span>
+          ))}
+          {HOME_DATA.marqueeItems.map((item) => (
+            <span key={`m2-${item}`} style={{ display: 'contents' }}>
+              <span aria-hidden="true">{item}</span>
+              <i className="ph ph-sparkle" aria-hidden="true" />
+            </span>
+          ))}
+        </div>
+      </div>
+
       {/* Services */}
       <section className="section">
-        <div className="hero-marquee" aria-label="Glore Aesthetic services">
-          <div className="hero-marquee-track">
-            {HOME_DATA.marqueeItems.map((item) => (
-              <span key={`m1-${item}`} style={{ display: 'contents' }}>
-                <span>{item}</span>
-                <i className="ph ph-sparkle" />
-              </span>
-            ))}
-            {HOME_DATA.marqueeItems.map((item) => (
-              <span key={`m2-${item}`} style={{ display: 'contents' }}>
-                <span aria-hidden="true">{item}</span>
-                <i className="ph ph-sparkle" aria-hidden="true" />
-              </span>
-            ))}
-          </div>
-        </div>
-
         <div className="container">
           <div className="section-header reveal">
             <div>
-              <span className="section-label" style={{ paddingTop: '15px' }}>
+              <span className="section-label">
                 {HOME_DATA.servicesSection.label}
               </span>
               <h2 className="section-title">

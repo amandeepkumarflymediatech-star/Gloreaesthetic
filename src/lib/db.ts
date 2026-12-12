@@ -415,6 +415,34 @@ export async function ensureDatabaseReady(): Promise<void> {
       }
     }
 
+    // Heal legacy broken img.magnific.com blog image paths in existing databases
+    const legacyBlogImageFixes: Array<[string, string]> = [
+      [
+        'why-are-collagen-supplements-popular',
+        '/assets/uploads/blog/collagen-supplements.jpg',
+      ],
+      [
+        'what-is-polynucleotide-treatment-and-its-benefits',
+        '/assets/uploads/blog/polynucleotide-treatment.jpg',
+      ],
+    ];
+    for (const [slug, localImage] of legacyBlogImageFixes) {
+      await pool.query(
+        `UPDATE blog_posts
+         SET featured_image = CASE
+               WHEN featured_image LIKE '%img.magnific.com%' THEN ?
+               ELSE featured_image
+             END,
+             og_image = CASE
+               WHEN og_image LIKE '%img.magnific.com%' THEN ?
+               ELSE og_image
+             END
+         WHERE slug = ?
+           AND (featured_image LIKE '%img.magnific.com%' OR og_image LIKE '%img.magnific.com%')`,
+        [localImage, localImage, slug]
+      );
+    }
+
     // Seed default page SEO rows (INSERT IGNORE preserves admin edits)
     for (const row of DEFAULT_PAGE_SEO_SEED) {
       await pool.query(
