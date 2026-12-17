@@ -5,47 +5,65 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { BUSINESS_INFO, FOOTER_QUICK_LINKS, MAIN_NAV_LINKS } from '@/data/site';
 import { useBookingModal } from './BookingContext';
+import { ChristmasTreeBadge, PineCornerSwag } from './ChristmasDecor';
 
 export function TopBar() {
   const pathname = usePathname();
   if (pathname.startsWith('/admin')) return null;
 
   return (
-    <div className="topbar">
-      <div className="topbar-inner">
-        <div className="topbar-left">
-          <i className="ph ph-map-pin" />
-          <span>{BUSINESS_INFO.address.short}</span>
+    <>
+      <div className="xmas-holiday-bar">
+        <div className="xmas-lights" aria-hidden="true">
+          {Array.from({ length: 24 }).map((_, i) => (
+            <span key={i} />
+          ))}
         </div>
-        <div className="topbar-center">
-          <em>{BUSINESS_INFO.tagline}</em>
+        <div className="xmas-holiday-bar-inner">
+          <ChristmasTreeBadge size={18} />
+          <span>Holiday Glow Season — Gift Yourself Radiant Skin &amp; Brows</span>
+          <Link href="/book-appointment" className="xmas-holiday-link">
+            Book Holiday Visit
+          </Link>
+          <ChristmasTreeBadge size={18} />
         </div>
-        <div className="topbar-right">
-          <a href={BUSINESS_INFO.phoneHref} className="topbar-phone">
-            <i className="ph ph-phone" />
-            <span>{BUSINESS_INFO.phone}</span>
-          </a>
-          <div className="topbar-socials">
-            <a
-              href={BUSINESS_INFO.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Instagram"
-            >
-              <i className="ph ph-instagram-logo" />
+      </div>
+      <div className="topbar">
+        <div className="topbar-inner">
+          <div className="topbar-left">
+            <i className="ph ph-map-pin" />
+            <span>{BUSINESS_INFO.address.short}</span>
+          </div>
+          <div className="topbar-center">
+            <em>Season&apos;s Greetings · {BUSINESS_INFO.tagline}</em>
+          </div>
+          <div className="topbar-right">
+            <a href={BUSINESS_INFO.phoneHref} className="topbar-phone">
+              <i className="ph ph-phone" />
+              <span>{BUSINESS_INFO.phone}</span>
             </a>
-            <a
-              href={BUSINESS_INFO.facebook}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Facebook"
-            >
-              <i className="ph ph-facebook-logo" />
-            </a>
+            <div className="topbar-socials">
+              <a
+                href={BUSINESS_INFO.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <i className="ph ph-instagram-logo" />
+              </a>
+              <a
+                href={BUSINESS_INFO.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+              >
+                <i className="ph ph-facebook-logo" />
+              </a>
+            </div>
           </div>
         </div>
       </div>
-    </div>
+    </>
   );
 }
 
@@ -122,7 +140,7 @@ export function Header() {
           </nav>
 
           <Link href="/book-appointment" className="btn btn-dark btn-book">
-            Book Appointment
+            <i className="ph ph-snowflake" aria-hidden="true" /> Book Appointment
           </Link>
 
           <button
@@ -136,6 +154,17 @@ export function Header() {
             <span />
             <span />
           </button>
+        </div>
+
+        <div className="xmas-header-garland" aria-hidden="true">
+          <PineCornerSwag />
+          <PineCornerSwag flip />
+          <div className="xmas-garland-wire" />
+          <div className="xmas-garland-bulbs">
+            {Array.from({ length: 28 }).map((_, i) => (
+              <span key={i} className="xmas-bulb" />
+            ))}
+          </div>
         </div>
       </header>
 
@@ -191,10 +220,13 @@ export function Footer() {
       <div className="footer-top">
         <div className="container footer-grid">
           <div className="footer-col footer-brand">
-            <div className="footer-logo">
-              <span className="logo-glore">GLORE</span>
-              <span className="logo-divider" />
-              <span className="logo-aesthetic">AESTHETIC</span>
+            <div className="footer-logo-row">
+              <div className="footer-logo">
+                <span className="logo-glore">GLORE</span>
+                <span className="logo-divider" />
+                <span className="logo-aesthetic">AESTHETIC</span>
+              </div>
+              <ChristmasTreeBadge size={28} />
             </div>
             <p className="footer-tagline">{BUSINESS_INFO.footerTagline}</p>
             <div className="footer-socials">

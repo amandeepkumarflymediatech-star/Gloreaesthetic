@@ -3,6 +3,7 @@ import { unstable_noStore as noStore } from 'next/cache';
 import Script from 'next/script';
 import { BookingProvider } from '@/components/BookingContext';
 import { BookingModal } from '@/components/BookingModal';
+import { ChristmasEffects } from '@/components/ChristmasEffects';
 import { GlobalFooterScripts, GlobalHeadScripts } from '@/components/GlobalScripts';
 import { ScrollRevealInit } from '@/components/ScrollRevealInit';
 import { Footer, Header, TopBar } from '@/components/SiteChrome';
@@ -49,6 +50,7 @@ export default async function RootLayout({
       </head>
       <body>
         <UrlGuard />
+        <ChristmasEffects />
         <BookingProvider>
           <TopBar />
           <Header />
